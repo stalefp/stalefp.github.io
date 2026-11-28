@@ -6,8 +6,8 @@
   "channel": "stable",
   "os": "Android 15 (API 35, x86_64 emulator, system-images;android-35;google_apis_playstore;x86_64)",
   "platform": "android",
-  "captured_at": "2026-11-27T13:10:28-06:00",
-  "chrome_path": "/data/app/~~ShRF7Fp43Lp5clq9aMoamQ==/com.android.chrome-lNSxRfpWNohdTvMo5hCVYA==",
+  "captured_at": "2026-11-28T11:47:01-06:00",
+  "chrome_path": "/data/app/~~bzvnioUl0nBefQ-qY9W9BQ==/com.android.chrome-mb-_tLFJTFhYiss2IR43og==",
   "chrome_version_string": "Google Chrome 124.0.6367.219 (com.android.chrome)",
   "capture_server": "local (lib/server.py): TLS/h2 on 127.0.0.1:18543 via adb reverse, QUIC/h3 on 127.0.0.1:18544 via the emulator's 10.0.2.2 host alias, SNI capture.test",
   "current_stable": {
@@ -236,7 +236,7 @@
   },
   "is_current_linux_stable": null,
   "is_current_platform_stable": false,
-  "ci_run": "https://github.com/stalefp/stalefp.github.io/actions/runs/46054591431",
+  "ci_run": "https://github.com/stalefp/stalefp.github.io/actions/runs/46172144633",
   "reference_config": "default-headed",
   "finch_network_studies": null,
   "configs": [
@@ -250,45 +250,45 @@
       "ja4_resumed": "t13d1517h2_8daaf6152771_b0da82dd1658",
       "ja4_r": "t13d1517h2_002f,0035,009c,009d,1301,1302,1303,c013,c014,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0012,0015,0017,001b,0023,002b,002d,0033,4469,fe0d,ff01_0403,0804,0401,0503,0805,0501,0806,0601",
       "ja4_r_resumed": "t13d1517h2_002f,0035,009c,009d,1301,1302,1303,c013,c014,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0012,0017,001b,0023,0029,002b,002d,0033,4469,fe0d,ff01_0403,0804,0401,0503,0805,0501,0806,0601",
-      "ja3": "be7229bdf726a7378cb2d9d7c97cc554",
-      "ja3_string": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,23-5-11-10-51-65281-0-65037-35-13-17513-18-45-16-27-43-21,29-23-24,0",
+      "ja3": "a8c2718097e656743d1a080c19511025",
+      "ja3_string": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,43-27-35-16-10-13-0-51-65281-65037-23-5-18-17513-45-11-21,29-23-24,0",
       "ja3n": "8a9ee1d3c6f0f892b4d43cabcf554150",
       "extensions": [
-        "0x0017",
-        "0x0005",
-        "0x000b",
+        "0x002b",
+        "0x001b",
+        "0x0023",
+        "0x0010",
         "0x000a",
+        "0x000d",
+        "0x0000",
         "0x0033",
         "0xff01",
-        "0x0000",
         "0xfe0d",
-        "0x0023",
-        "0x000d",
-        "0x4469",
+        "0x0017",
+        "0x0005",
         "0x0012",
+        "0x4469",
         "0x002d",
-        "0x0010",
-        "0x001b",
-        "0x002b",
+        "0x000b",
         "0x0015"
       ],
       "extensions_resumed": [
-        "0x0000",
-        "0x0033",
-        "0x000a",
-        "0xff01",
-        "0x002d",
-        "0x0017",
-        "0x0012",
-        "0x002b",
-        "0x000d",
-        "0x4469",
-        "0xfe0d",
         "0x0023",
-        "0x000b",
+        "0x0017",
+        "0xff01",
+        "0x0012",
+        "0x000d",
+        "0x000a",
+        "0x0033",
+        "0x002d",
         "0x001b",
+        "0x0000",
+        "0x000b",
         "0x0005",
+        "0x002b",
         "0x0010",
+        "0xfe0d",
+        "0x4469",
         "0x0029"
       ],
       "extensions_sorted": [
@@ -431,17 +431,17 @@
         "ja4_resumed": "q13d0313h3_55b375c5d22e_c7319ce65786",
         "ja4_r": "q13d0311h3_1301,1302,1303_000a,000d,001b,002b,002d,0033,0039,4469,fe0d_0403,0804,0401,0503,0805,0501,0806,0601,0201",
         "extensions": [
-          "0x001b",
-          "0x0033",
-          "0x002b",
           "0x0010",
-          "0x000a",
+          "0x000d",
           "0x002d",
           "0x0000",
-          "0x0039",
-          "0xfe0d",
+          "0x002b",
           "0x4469",
-          "0x000d"
+          "0xfe0d",
+          "0x0033",
+          "0x001b",
+          "0x0039",
+          "0x000a"
         ],
         "has_trust_anchors": false,
         "ciphers": [
@@ -480,10 +480,22 @@
         ],
         "transport_params": [
           {
-            "id": "0x7",
-            "name": "initial_max_stream_data_uni",
+            "id": "0x6",
+            "name": "initial_max_stream_data_bidi_remote",
             "len": 4,
             "value": 6291456
+          },
+          {
+            "id": "0xf",
+            "name": "initial_source_connection_id",
+            "len": 0,
+            "hex": ""
+          },
+          {
+            "id": "0x1efde69875b8d92a",
+            "name": "grease",
+            "len": 3,
+            "value": 15299
           },
           {
             "id": "0x8",
@@ -492,10 +504,28 @@
             "value": 100
           },
           {
-            "id": "0xf",
-            "name": "initial_source_connection_id",
-            "len": 0,
-            "hex": ""
+            "id": "0x9",
+            "name": "initial_max_streams_uni",
+            "len": 2,
+            "value": 103
+          },
+          {
+            "id": "0x20",
+            "name": "max_datagram_frame_size",
+            "len": 4,
+            "value": 65536
+          },
+          {
+            "id": "0x4752",
+            "name": "google_user_agent_id",
+            "len": 4,
+            "hex": "00000001"
+          },
+          {
+            "id": "0x1",
+            "name": "max_idle_timeout",
+            "len": 4,
+            "value": 30000
           },
           {
             "id": "0x5",
@@ -510,10 +540,10 @@
             "value": 15728640
           },
           {
-            "id": "0xff73db",
-            "name": "version_information_draft",
-            "len": 12,
-            "hex": "00000001000000013a8a4a7a"
+            "id": "0x7",
+            "name": "initial_max_stream_data_uni",
+            "len": 4,
+            "value": 6291456
           },
           {
             "id": "0x3",
@@ -522,40 +552,10 @@
             "value": 1472
           },
           {
-            "id": "0x6",
-            "name": "initial_max_stream_data_bidi_remote",
-            "len": 4,
-            "value": 6291456
-          },
-          {
-            "id": "0x20",
-            "name": "max_datagram_frame_size",
-            "len": 4,
-            "value": 65536
-          },
-          {
-            "id": "0x9",
-            "name": "initial_max_streams_uni",
-            "len": 2,
-            "value": 103
-          },
-          {
-            "id": "0x4752",
-            "name": "google_user_agent_id",
-            "len": 4,
-            "hex": "00000001"
-          },
-          {
-            "id": "0x227625a042a9dd0c",
-            "name": "grease",
-            "len": 4,
-            "value": 54
-          },
-          {
-            "id": "0x1",
-            "name": "max_idle_timeout",
-            "len": 4,
-            "value": 30000
+            "id": "0xff73db",
+            "name": "version_information_draft",
+            "len": 12,
+            "hex": "000000010adafa7a00000001"
           }
         ],
         "h3_settings": {
@@ -590,160 +590,160 @@
       "notes": [],
       "extension_orders": [
         [
-          "0x0017",
-          "0x0005",
-          "0x000b",
+          "0x002b",
+          "0x001b",
+          "0x0023",
+          "0x0010",
           "0x000a",
+          "0x000d",
+          "0x0000",
           "0x0033",
           "0xff01",
-          "0x0000",
           "0xfe0d",
-          "0x0023",
-          "0x000d",
-          "0x4469",
+          "0x0017",
+          "0x0005",
           "0x0012",
+          "0x4469",
           "0x002d",
-          "0x0010",
-          "0x001b",
-          "0x002b",
+          "0x000b",
           "0x0015"
         ],
         [
-          "0x0000",
-          "0x0033",
-          "0x000a",
-          "0xff01",
-          "0x002d",
-          "0x0017",
-          "0x0012",
-          "0x002b",
-          "0x000d",
-          "0x4469",
-          "0xfe0d",
           "0x0023",
+          "0x0017",
+          "0xff01",
+          "0x0012",
+          "0x000d",
+          "0x000a",
+          "0x0033",
+          "0x002d",
+          "0x001b",
+          "0x0000",
           "0x000b",
+          "0x0005",
+          "0x002b",
+          "0x0010",
+          "0xfe0d",
+          "0x4469",
+          "0x0029"
+        ],
+        [
+          "0x0017",
+          "0x0000",
+          "0x000a",
+          "0x0033",
+          "0x0023",
+          "0x000d",
           "0x001b",
           "0x0005",
+          "0x4469",
+          "0x0012",
+          "0xff01",
+          "0x000b",
+          "0xfe0d",
+          "0x002d",
+          "0x002b",
+          "0x0010",
+          "0x0029"
+        ],
+        [
+          "0x000a",
+          "0x0000",
+          "0xff01",
+          "0x0012",
+          "0x002d",
+          "0x0010",
+          "0xfe0d",
+          "0x0033",
+          "0x0023",
+          "0x001b",
+          "0x0005",
+          "0x000d",
+          "0x0017",
+          "0x000b",
+          "0x002b",
+          "0x4469",
+          "0x0029"
+        ],
+        [
+          "0x000a",
+          "0x0033",
+          "0x0000",
+          "0x0012",
+          "0x0023",
+          "0x0017",
+          "0xfe0d",
+          "0x0005",
+          "0x001b",
+          "0xff01",
+          "0x000b",
+          "0x0010",
+          "0x4469",
+          "0x002d",
+          "0x000d",
+          "0x002b",
+          "0x0029"
+        ],
+        [
+          "0x0000",
+          "0x002d",
+          "0x0005",
+          "0x0023",
+          "0x000b",
+          "0xfe0d",
+          "0x4469",
+          "0xff01",
+          "0x000d",
+          "0x0017",
+          "0x0033",
+          "0x000a",
+          "0x001b",
+          "0x0012",
+          "0x002b",
           "0x0010",
           "0x0029"
         ],
         [
           "0x002d",
-          "0x0023",
           "0x0033",
-          "0x0010",
-          "0x0005",
-          "0x000a",
-          "0x001b",
-          "0xfe0d",
           "0x4469",
-          "0x0017",
-          "0x0000",
+          "0x0005",
           "0xff01",
+          "0x001b",
+          "0x0000",
+          "0xfe0d",
           "0x000b",
+          "0x0017",
+          "0x0010",
+          "0x000a",
           "0x0012",
-          "0x002b",
+          "0x0023",
           "0x000d",
+          "0x002b",
           "0x0029"
         ],
         [
-          "0x002b",
-          "0x0000",
+          "0x4469",
+          "0x0010",
           "0x001b",
-          "0x0005",
-          "0x0023",
-          "0xff01",
-          "0x000d",
           "0x0033",
-          "0x0017",
+          "0x000b",
+          "0xff01",
           "0x000a",
-          "0x002d",
           "0xfe0d",
           "0x0012",
-          "0x000b",
-          "0x4469",
-          "0x0010",
-          "0x0029"
-        ],
-        [
-          "0x0010",
-          "0xff01",
-          "0x0033",
-          "0xfe0d",
           "0x002d",
-          "0x001b",
-          "0x0023",
-          "0x000a",
-          "0x002b",
-          "0x4469",
-          "0x0000",
-          "0x0017",
-          "0x000d",
-          "0x0005",
-          "0x000b",
-          "0x0012",
-          "0x0029"
-        ],
-        [
-          "0x0005",
-          "0x0017",
-          "0xff01",
-          "0x0033",
-          "0xfe0d",
-          "0x0000",
-          "0x000b",
-          "0x000a",
-          "0x0010",
-          "0x002b",
-          "0x002d",
-          "0x0012",
-          "0x4469",
-          "0x000d",
-          "0x001b",
-          "0x0023",
-          "0x0029"
-        ],
-        [
-          "0x0012",
-          "0x0005",
-          "0x000a",
-          "0x002d",
-          "0x002b",
-          "0x0017",
-          "0x0000",
-          "0x000b",
-          "0x0010",
-          "0xff01",
-          "0x001b",
-          "0x4469",
-          "0x0023",
-          "0x000d",
-          "0x0033",
-          "0xfe0d",
-          "0x0029"
-        ],
-        [
-          "0x002d",
-          "0x0012",
-          "0x000b",
-          "0xff01",
-          "0x0005",
-          "0x0010",
-          "0x001b",
-          "0x002b",
-          "0x0033",
-          "0x000a",
-          "0x4469",
-          "0x0000",
           "0x000d",
           "0x0023",
           "0x0017",
-          "0xfe0d",
+          "0x0000",
+          "0x0005",
+          "0x002b",
           "0x0029"
         ]
       ],
       "connections": 8,
-      "command_line_file": "_ \"--host-resolver-rules=MAP capture.test 127.0.0.1\" --ignore-certificate-errors-spki-list=8EyRGt68iOF4zYZqzjgro5sOqCU9adoIOP440dkRE4M= --disable-fre --no-default-browser-check --no-first-run"
+      "command_line_file": "_ \"--host-resolver-rules=MAP capture.test 127.0.0.1\" --ignore-certificate-errors-spki-list=Dm2E02PVeco90dzSu+FuH7BrTH4FrKrY4HQqNPjwHoM= --disable-fre --no-default-browser-check --no-first-run"
     },
     {
       "name": "disable-field-trial-config-headed",
@@ -757,44 +757,44 @@
       "ja4_resumed": "t13d1517h2_8daaf6152771_b0da82dd1658",
       "ja4_r": "t13d1516h2_002f,0035,009c,009d,1301,1302,1303,c013,c014,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0012,0017,001b,0023,002b,002d,0033,4469,fe0d,ff01_0403,0804,0401,0503,0805,0501,0806,0601",
       "ja4_r_resumed": "t13d1517h2_002f,0035,009c,009d,1301,1302,1303,c013,c014,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0012,0017,001b,0023,0029,002b,002d,0033,4469,fe0d,ff01_0403,0804,0401,0503,0805,0501,0806,0601",
-      "ja3": "298ab370e373685ffcfb8c0b20e5688f",
-      "ja3_string": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,18-51-35-23-17513-65037-0-65281-27-5-11-16-10-43-13-45,29-23-24,0",
+      "ja3": "944f15c0f529daf9602a01bfdc52371c",
+      "ja3_string": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,16-10-51-5-18-13-23-27-35-0-45-43-65281-17513-11-65037,29-23-24,0",
       "ja3n": "473f0e7c0b6a0f7b049072f4e683068b",
       "extensions": [
-        "0x0012",
-        "0x0033",
-        "0x0023",
-        "0x0017",
-        "0x4469",
-        "0xfe0d",
-        "0x0000",
-        "0xff01",
-        "0x001b",
-        "0x0005",
-        "0x000b",
         "0x0010",
         "0x000a",
-        "0x002b",
-        "0x000d",
-        "0x002d"
-      ],
-      "extensions_resumed": [
-        "0x0012",
-        "0x001b",
-        "0xfe0d",
-        "0x000d",
+        "0x0033",
         "0x0005",
-        "0x4469",
+        "0x0012",
+        "0x000d",
+        "0x0017",
+        "0x001b",
+        "0x0023",
+        "0x0000",
         "0x002d",
         "0x002b",
-        "0x0033",
-        "0x0010",
-        "0x000b",
-        "0x0017",
-        "0x0023",
-        "0x0000",
         "0xff01",
+        "0x4469",
+        "0x000b",
+        "0xfe0d"
+      ],
+      "extensions_resumed": [
         "0x000a",
+        "0x0010",
+        "0x002b",
+        "0x000b",
+        "0x000d",
+        "0x0017",
+        "0x002d",
+        "0xfe0d",
+        "0x001b",
+        "0x0005",
+        "0x0012",
+        "0x4469",
+        "0x0033",
+        "0x0000",
+        "0x0023",
+        "0xff01",
         "0x0029"
       ],
       "extensions_sorted": [
@@ -911,15 +911,15 @@
       "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36",
       "sec_ch_ua": "\"Chromium\";v=\"124\", \"Google Chrome\";v=\"124\", \"Not-A.Brand\";v=\"99\"",
       "variations_source": null,
-      "command_line_variations": "--force-fieldtrials=\"*MetricsAndCrashSampling/OutOfReportingSample/*PostFREFixMetricsAndCrashSampling/InReportingSample/UkmSamplingRate/Sampled_NoSeed_Stable\" --force-fieldtrial-params=\"MetricsAndCrashSampling.OutOfReportingSample:sampling_rate_per_mille/947,PostFREFixMetricsAndCrashSampling.InReportingSample:sampling_rate_per_mille/100,UkmSamplingRate.Sampled_NoSeed_Stable:_default_sampling/1000000\" --enable-features=\"PostFREFixMetricsReporting<PostFREFixMetricsAndCrashSampling,UkmSamplingRate<UkmSamplingRate\" --disable-features=\"MetricsReporting<MetricsAndCrashSampling\" --disable-field-trial-config",
+      "command_line_variations": "--force-fieldtrials=\"*MetricsAndCrashSampling/OutOfReportingSample/*PostFREFixMetricsAndCrashSampling/OutOfReportingSample/UkmSamplingRate/Sampled_NoSeed_Stable\" --force-fieldtrial-params=\"MetricsAndCrashSampling.OutOfReportingSample:sampling_rate_per_mille/947,PostFREFixMetricsAndCrashSampling.OutOfReportingSample:sampling_rate_per_mille/900,UkmSamplingRate.Sampled_NoSeed_Stable:_default_sampling/1000000\" --enable-features=\"UkmSamplingRate<UkmSamplingRate\" --disable-features=\"MetricsReporting<MetricsAndCrashSampling,PostFREFixMetricsReporting<PostFREFixMetricsAndCrashSampling\" --disable-field-trial-config",
       "active_variations_count": 2,
       "active_variations": [
         "5e3a236d-4113a79e",
-        "62e82091-59e286d0"
+        "62e82091-4113a79e"
       ],
       "field_trials": {
         "MetricsAndCrashSampling": "OutOfReportingSample",
-        "PostFREFixMetricsAndCrashSampling": "InReportingSample",
+        "PostFREFixMetricsAndCrashSampling": "OutOfReportingSample",
         "UkmSamplingRate": "Sampled_NoSeed_Stable"
       },
       "seed_present_at_exit": null,
@@ -937,17 +937,17 @@
         "ja4_resumed": "q13d0313h3_55b375c5d22e_c7319ce65786",
         "ja4_r": "q13d0311h3_1301,1302,1303_000a,000d,001b,002b,002d,0033,0039,4469,fe0d_0403,0804,0401,0503,0805,0501,0806,0601,0201",
         "extensions": [
-          "0x0039",
-          "0x002d",
           "0x0033",
-          "0x002b",
-          "0x000d",
+          "0x001b",
           "0x0010",
-          "0x000a",
+          "0x0039",
           "0x4469",
-          "0x0000",
+          "0x002d",
+          "0x000a",
+          "0x000d",
           "0xfe0d",
-          "0x001b"
+          "0x0000",
+          "0x002b"
         ],
         "has_trust_anchors": false,
         "ciphers": [
@@ -986,64 +986,16 @@
         ],
         "transport_params": [
           {
+            "id": "0x6",
+            "name": "initial_max_stream_data_bidi_remote",
+            "len": 4,
+            "value": 6291456
+          },
+          {
             "id": "0x3",
             "name": "max_udp_payload_size",
             "len": 2,
             "value": 1472
-          },
-          {
-            "id": "0x4752",
-            "name": "google_user_agent_id",
-            "len": 4,
-            "hex": "00000001"
-          },
-          {
-            "id": "0x7",
-            "name": "initial_max_stream_data_uni",
-            "len": 4,
-            "value": 6291456
-          },
-          {
-            "id": "0xf",
-            "name": "initial_source_connection_id",
-            "len": 0,
-            "hex": ""
-          },
-          {
-            "id": "0x9",
-            "name": "initial_max_streams_uni",
-            "len": 2,
-            "value": 103
-          },
-          {
-            "id": "0x5",
-            "name": "initial_max_stream_data_bidi_local",
-            "len": 4,
-            "value": 6291456
-          },
-          {
-            "id": "0x20",
-            "name": "max_datagram_frame_size",
-            "len": 4,
-            "value": 65536
-          },
-          {
-            "id": "0xff73db",
-            "name": "version_information_draft",
-            "len": 12,
-            "hex": "000000017aeabaaa00000001"
-          },
-          {
-            "id": "0x1",
-            "name": "max_idle_timeout",
-            "len": 4,
-            "value": 30000
-          },
-          {
-            "id": "0x8",
-            "name": "initial_max_streams_bidi",
-            "len": 2,
-            "value": 100
           },
           {
             "id": "0x4",
@@ -1052,16 +1004,64 @@
             "value": 15728640
           },
           {
-            "id": "0x2ae016c2d6205d9e",
-            "name": "grease",
-            "len": 2,
-            "value": 9255
+            "id": "0x20",
+            "name": "max_datagram_frame_size",
+            "len": 4,
+            "value": 65536
           },
           {
-            "id": "0x6",
-            "name": "initial_max_stream_data_bidi_remote",
+            "id": "0x7",
+            "name": "initial_max_stream_data_uni",
             "len": 4,
             "value": 6291456
+          },
+          {
+            "id": "0x329316281a248917",
+            "name": "grease",
+            "len": 5,
+            "value": 13807
+          },
+          {
+            "id": "0xff73db",
+            "name": "version_information_draft",
+            "len": 12,
+            "hex": "00000001000000016afa4a4a"
+          },
+          {
+            "id": "0x8",
+            "name": "initial_max_streams_bidi",
+            "len": 2,
+            "value": 100
+          },
+          {
+            "id": "0x1",
+            "name": "max_idle_timeout",
+            "len": 4,
+            "value": 30000
+          },
+          {
+            "id": "0x9",
+            "name": "initial_max_streams_uni",
+            "len": 2,
+            "value": 103
+          },
+          {
+            "id": "0xf",
+            "name": "initial_source_connection_id",
+            "len": 0,
+            "hex": ""
+          },
+          {
+            "id": "0x5",
+            "name": "initial_max_stream_data_bidi_local",
+            "len": 4,
+            "value": 6291456
+          },
+          {
+            "id": "0x4752",
+            "name": "google_user_agent_id",
+            "len": 4,
+            "hex": "00000001"
           }
         ],
         "h3_settings": {
@@ -1094,7 +1094,7 @@
         "notes": []
       },
       "notes": [],
-      "command_line_file": "_ \"--host-resolver-rules=MAP capture.test 127.0.0.1\" --ignore-certificate-errors-spki-list=8EyRGt68iOF4zYZqzjgro5sOqCU9adoIOP440dkRE4M= --disable-fre --no-default-browser-check --no-first-run --disable-field-trial-config"
+      "command_line_file": "_ \"--host-resolver-rules=MAP capture.test 127.0.0.1\" --ignore-certificate-errors-spki-list=Dm2E02PVeco90dzSu+FuH7BrTH4FrKrY4HQqNPjwHoM= --disable-fre --no-default-browser-check --no-first-run --disable-field-trial-config"
     },
     {
       "name": "disable-TLSTrustAnchorIDs-headed",
@@ -1105,49 +1105,31 @@
       ],
       "relaunch_of": null,
       "ja4": "t13d1516h2_8daaf6152771_02713d6af862",
-      "ja4_resumed": "t13d1517h2_8daaf6152771_b0da82dd1658",
+      "ja4_resumed": null,
       "ja4_r": "t13d1516h2_002f,0035,009c,009d,1301,1302,1303,c013,c014,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0012,0017,001b,0023,002b,002d,0033,4469,fe0d,ff01_0403,0804,0401,0503,0805,0501,0806,0601",
-      "ja4_r_resumed": "t13d1517h2_002f,0035,009c,009d,1301,1302,1303,c013,c014,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0012,0017,001b,0023,0029,002b,002d,0033,4469,fe0d,ff01_0403,0804,0401,0503,0805,0501,0806,0601",
-      "ja3": "53f7510812b1c09ed87743f2ae750c65",
-      "ja3_string": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,43-35-5-65281-0-18-16-11-65037-17513-45-27-13-51-23-10,29-23-24,0",
+      "ja4_r_resumed": null,
+      "ja3": "40bd6ef5b61849e1a70447bbe9f1600f",
+      "ja3_string": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,13-11-65281-51-16-10-65037-27-43-17513-0-23-5-45-35-18,29-23-24,0",
       "ja3n": "473f0e7c0b6a0f7b049072f4e683068b",
       "extensions": [
-        "0x002b",
-        "0x0023",
-        "0x0005",
-        "0xff01",
-        "0x0000",
-        "0x0012",
-        "0x0010",
-        "0x000b",
-        "0xfe0d",
-        "0x4469",
-        "0x002d",
-        "0x001b",
         "0x000d",
-        "0x0033",
-        "0x0017",
-        "0x000a"
-      ],
-      "extensions_resumed": [
-        "0x0017",
-        "0x002d",
-        "0x002b",
-        "0x4469",
-        "0xff01",
-        "0x000d",
-        "0xfe0d",
         "0x000b",
+        "0xff01",
         "0x0033",
         "0x0010",
-        "0x0000",
         "0x000a",
-        "0x0005",
+        "0xfe0d",
         "0x001b",
-        "0x0012",
+        "0x002b",
+        "0x4469",
+        "0x0000",
+        "0x0017",
+        "0x0005",
+        "0x002d",
         "0x0023",
-        "0x0029"
+        "0x0012"
       ],
+      "extensions_resumed": [],
       "extensions_sorted": [
         "0x0000",
         "0x0005",
@@ -1167,7 +1149,7 @@
         "0xff01"
       ],
       "has_trust_anchors": false,
-      "has_trust_anchors_resumed": false,
+      "has_trust_anchors_resumed": null,
       "trust_anchors_len": null,
       "ciphers": [
         "0x1301",
@@ -1224,7 +1206,7 @@
       "cert_compression": [
         2
       ],
-      "resumption_accepted_by_server": true,
+      "resumption_accepted_by_server": false,
       "h2_akamai": "1:65536;2:0;4:6291456;6:262144|15663105|0|m,a,s,p",
       "h2_settings": {
         "1": 65536,
@@ -1288,17 +1270,17 @@
         "ja4_resumed": "q13d0313h3_55b375c5d22e_c7319ce65786",
         "ja4_r": "q13d0311h3_1301,1302,1303_000a,000d,001b,002b,002d,0033,0039,4469,fe0d_0403,0804,0401,0503,0805,0501,0806,0601,0201",
         "extensions": [
-          "0x0000",
-          "0x002d",
-          "0x0010",
-          "0xfe0d",
-          "0x001b",
           "0x0039",
-          "0x000d",
-          "0x000a",
-          "0x0033",
+          "0xfe0d",
           "0x4469",
-          "0x002b"
+          "0x001b",
+          "0x002d",
+          "0x002b",
+          "0x0000",
+          "0x0010",
+          "0x000d",
+          "0x0033",
+          "0x000a"
         ],
         "has_trust_anchors": false,
         "ciphers": [
@@ -1337,40 +1319,10 @@
         ],
         "transport_params": [
           {
-            "id": "0xff73db",
-            "name": "version_information_draft",
-            "len": 12,
-            "hex": "000000018a8a7a5a00000001"
-          },
-          {
-            "id": "0xf",
-            "name": "initial_source_connection_id",
-            "len": 0,
-            "hex": ""
-          },
-          {
-            "id": "0x4752",
-            "name": "google_user_agent_id",
-            "len": 4,
-            "hex": "00000001"
-          },
-          {
-            "id": "0x8",
-            "name": "initial_max_streams_bidi",
+            "id": "0x9",
+            "name": "initial_max_streams_uni",
             "len": 2,
-            "value": 100
-          },
-          {
-            "id": "0x1",
-            "name": "max_idle_timeout",
-            "len": 4,
-            "value": 30000
-          },
-          {
-            "id": "0x4",
-            "name": "initial_max_data",
-            "len": 4,
-            "value": 15728640
+            "value": 103
           },
           {
             "id": "0x7",
@@ -1379,10 +1331,28 @@
             "value": 6291456
           },
           {
-            "id": "0x9",
-            "name": "initial_max_streams_uni",
-            "len": 2,
-            "value": 103
+            "id": "0x1862e4fa3e90d99f",
+            "name": "grease",
+            "len": 10,
+            "hex": "2b2e2ee0930a52a00209"
+          },
+          {
+            "id": "0xf",
+            "name": "initial_source_connection_id",
+            "len": 0,
+            "hex": ""
+          },
+          {
+            "id": "0x4",
+            "name": "initial_max_data",
+            "len": 4,
+            "value": 15728640
+          },
+          {
+            "id": "0xff73db",
+            "name": "version_information_draft",
+            "len": 12,
+            "hex": "00000001000000017a6a6afa"
           },
           {
             "id": "0x6",
@@ -1397,10 +1367,16 @@
             "value": 6291456
           },
           {
-            "id": "0x20",
-            "name": "max_datagram_frame_size",
+            "id": "0x1",
+            "name": "max_idle_timeout",
             "len": 4,
-            "value": 65536
+            "value": 30000
+          },
+          {
+            "id": "0x4752",
+            "name": "google_user_agent_id",
+            "len": 4,
+            "hex": "00000001"
           },
           {
             "id": "0x3",
@@ -1409,10 +1385,16 @@
             "value": 1472
           },
           {
-            "id": "0x2c71133ad9e7eaaa",
-            "name": "grease",
-            "len": 12,
-            "hex": "e4c44f5e6c07b5c3821d2a54"
+            "id": "0x8",
+            "name": "initial_max_streams_bidi",
+            "len": 2,
+            "value": 100
+          },
+          {
+            "id": "0x20",
+            "name": "max_datagram_frame_size",
+            "len": 4,
+            "value": 65536
           }
         ],
         "h3_settings": {
@@ -1444,8 +1426,10 @@
         ],
         "notes": []
       },
-      "notes": [],
-      "command_line_file": "_ \"--host-resolver-rules=MAP capture.test 127.0.0.1\" --ignore-certificate-errors-spki-list=8EyRGt68iOF4zYZqzjgro5sOqCU9adoIOP440dkRE4M= --disable-fre --no-default-browser-check --no-first-run --disable-features=TLSTrustAnchorIDs"
+      "notes": [
+        "no resumed (PSK) TCP ClientHello captured"
+      ],
+      "command_line_file": "_ \"--host-resolver-rules=MAP capture.test 127.0.0.1\" --ignore-certificate-errors-spki-list=Dm2E02PVeco90dzSu+FuH7BrTH4FrKrY4HQqNPjwHoM= --disable-fre --no-default-browser-check --no-first-run --disable-features=TLSTrustAnchorIDs"
     },
     {
       "name": "finch-AddTLSServerHandshakePadding-headed",
@@ -1455,48 +1439,49 @@
         "--enable-features=AddTLSServerHandshakePadding:AddTLSServerHandshakePaddingBytes/9000"
       ],
       "relaunch_of": null,
-      "ja4": "t13d1516h2_8daaf6152771_02713d6af862",
+      "ja4": "t13d1517h2_8daaf6152771_b1ff8ab2d16f",
       "ja4_resumed": "t13d1517h2_8daaf6152771_b0da82dd1658",
-      "ja4_r": "t13d1516h2_002f,0035,009c,009d,1301,1302,1303,c013,c014,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0012,0017,001b,0023,002b,002d,0033,4469,fe0d,ff01_0403,0804,0401,0503,0805,0501,0806,0601",
+      "ja4_r": "t13d1517h2_002f,0035,009c,009d,1301,1302,1303,c013,c014,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0012,0015,0017,001b,0023,002b,002d,0033,4469,fe0d,ff01_0403,0804,0401,0503,0805,0501,0806,0601",
       "ja4_r_resumed": "t13d1517h2_002f,0035,009c,009d,1301,1302,1303,c013,c014,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0012,0017,001b,0023,0029,002b,002d,0033,4469,fe0d,ff01_0403,0804,0401,0503,0805,0501,0806,0601",
-      "ja3": "90c6b5e25c2e558ac75da6535703bfb2",
-      "ja3_string": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,17513-35-0-65037-5-13-11-27-23-51-10-16-65281-45-43-18,29-23-24,0",
-      "ja3n": "473f0e7c0b6a0f7b049072f4e683068b",
+      "ja3": "cb5e5a8454daef639a4c02f0550bbf3e",
+      "ja3_string": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,65281-43-65037-10-5-16-35-18-13-23-11-27-0-45-51-17513-21,29-23-24,0",
+      "ja3n": "8a9ee1d3c6f0f892b4d43cabcf554150",
       "extensions": [
-        "0x4469",
-        "0x0023",
-        "0x0000",
+        "0xff01",
+        "0x002b",
         "0xfe0d",
+        "0x000a",
         "0x0005",
+        "0x0010",
+        "0x0023",
+        "0x0012",
         "0x000d",
+        "0x0017",
         "0x000b",
         "0x001b",
-        "0x0017",
-        "0x0033",
-        "0x000a",
-        "0x0010",
-        "0xff01",
+        "0x0000",
         "0x002d",
-        "0x002b",
-        "0x0012"
+        "0x0033",
+        "0x4469",
+        "0x0015"
       ],
       "extensions_resumed": [
         "0x0000",
-        "0x000a",
-        "0x0010",
-        "0x4469",
-        "0x002d",
-        "0x0005",
-        "0x001b",
+        "0x000d",
         "0x0012",
+        "0x0033",
+        "0x000a",
+        "0x002d",
+        "0x4469",
         "0xfe0d",
+        "0x0017",
         "0x002b",
         "0x0023",
+        "0x001b",
         "0x000b",
-        "0x0033",
-        "0x000d",
-        "0x0017",
+        "0x0010",
         "0xff01",
+        "0x0005",
         "0x0029"
       ],
       "extensions_sorted": [
@@ -1507,6 +1492,7 @@
         "0x000d",
         "0x0010",
         "0x0012",
+        "0x0015",
         "0x0017",
         "0x001b",
         "0x0023",
@@ -1640,17 +1626,17 @@
         "ja4_resumed": "q13d0313h3_55b375c5d22e_c7319ce65786",
         "ja4_r": "q13d0311h3_1301,1302,1303_000a,000d,001b,002b,002d,0033,0039,4469,fe0d_0403,0804,0401,0503,0805,0501,0806,0601,0201",
         "extensions": [
-          "0x000a",
-          "0x002b",
-          "0x0039",
-          "0x001b",
-          "0x000d",
-          "0x002d",
           "0x0033",
-          "0x0000",
+          "0x000d",
+          "0xfe0d",
+          "0x000a",
+          "0x002d",
+          "0x0039",
           "0x0010",
-          "0x4469",
-          "0xfe0d"
+          "0x0000",
+          "0x002b",
+          "0x001b",
+          "0x4469"
         ],
         "has_trust_anchors": false,
         "ciphers": [
@@ -1689,40 +1675,16 @@
         ],
         "transport_params": [
           {
-            "id": "0x4752",
-            "name": "google_user_agent_id",
-            "len": 4,
-            "hex": "00000001"
-          },
-          {
             "id": "0x8",
             "name": "initial_max_streams_bidi",
             "len": 2,
             "value": 100
           },
           {
-            "id": "0x6",
-            "name": "initial_max_stream_data_bidi_remote",
-            "len": 4,
-            "value": 6291456
-          },
-          {
-            "id": "0x20",
-            "name": "max_datagram_frame_size",
-            "len": 4,
-            "value": 65536
-          },
-          {
-            "id": "0x4",
-            "name": "initial_max_data",
-            "len": 4,
-            "value": 15728640
-          },
-          {
-            "id": "0x1",
-            "name": "max_idle_timeout",
-            "len": 4,
-            "value": 30000
+            "id": "0x2c82c97fb7000f28",
+            "name": "grease",
+            "len": 12,
+            "hex": "504cc5676ab2ee534b0c73c5"
           },
           {
             "id": "0x5",
@@ -1731,28 +1693,28 @@
             "value": 6291456
           },
           {
-            "id": "0xf",
-            "name": "initial_source_connection_id",
-            "len": 0,
-            "hex": ""
-          },
-          {
-            "id": "0xff73db",
-            "name": "version_information_draft",
-            "len": 12,
-            "hex": "000000018aca5afa00000001"
-          },
-          {
-            "id": "0x7",
-            "name": "initial_max_stream_data_uni",
+            "id": "0x4",
+            "name": "initial_max_data",
             "len": 4,
-            "value": 6291456
+            "value": 15728640
           },
           {
-            "id": "0x34b3569fabf084c1",
-            "name": "grease",
-            "len": 1,
-            "hex": "4b"
+            "id": "0x4752",
+            "name": "google_user_agent_id",
+            "len": 4,
+            "hex": "00000001"
+          },
+          {
+            "id": "0x20",
+            "name": "max_datagram_frame_size",
+            "len": 4,
+            "value": 65536
+          },
+          {
+            "id": "0x3",
+            "name": "max_udp_payload_size",
+            "len": 2,
+            "value": 1472
           },
           {
             "id": "0x9",
@@ -1761,10 +1723,34 @@
             "value": 103
           },
           {
-            "id": "0x3",
-            "name": "max_udp_payload_size",
-            "len": 2,
-            "value": 1472
+            "id": "0x6",
+            "name": "initial_max_stream_data_bidi_remote",
+            "len": 4,
+            "value": 6291456
+          },
+          {
+            "id": "0xff73db",
+            "name": "version_information_draft",
+            "len": 12,
+            "hex": "0000000100000001cafa5a5a"
+          },
+          {
+            "id": "0xf",
+            "name": "initial_source_connection_id",
+            "len": 0,
+            "hex": ""
+          },
+          {
+            "id": "0x7",
+            "name": "initial_max_stream_data_uni",
+            "len": 4,
+            "value": 6291456
+          },
+          {
+            "id": "0x1",
+            "name": "max_idle_timeout",
+            "len": 4,
+            "value": 30000
           }
         ],
         "h3_settings": {
@@ -1797,7 +1783,7 @@
         "notes": []
       },
       "notes": [],
-      "command_line_file": "_ \"--host-resolver-rules=MAP capture.test 127.0.0.1\" --ignore-certificate-errors-spki-list=8EyRGt68iOF4zYZqzjgro5sOqCU9adoIOP440dkRE4M= --disable-fre --no-default-browser-check --no-first-run --enable-features=AddTLSServerHandshakePadding:AddTLSServerHandshakePaddingBytes/9000"
+      "command_line_file": "_ \"--host-resolver-rules=MAP capture.test 127.0.0.1\" --ignore-certificate-errors-spki-list=Dm2E02PVeco90dzSu+FuH7BrTH4FrKrY4HQqNPjwHoM= --disable-fre --no-default-browser-check --no-first-run --enable-features=AddTLSServerHandshakePadding:AddTLSServerHandshakePaddingBytes/9000"
     }
   ],
   "baseline_comparisons": [],
@@ -1891,7 +1877,7 @@
   "android": {
     "package": "com.android.chrome",
     "version_code": "636771938",
-    "code_path": "/data/app/~~ShRF7Fp43Lp5clq9aMoamQ==/com.android.chrome-lNSxRfpWNohdTvMo5hCVYA==",
+    "code_path": "/data/app/~~bzvnioUl0nBefQ-qY9W9BQ==/com.android.chrome-mb-_tLFJTFhYiss2IR43og==",
     "source": "preinstalled",
     "source_detail": "Chrome preinstalled in the Google system image (not updated: no Play sign-in)",
     "apk_sha256": null,
