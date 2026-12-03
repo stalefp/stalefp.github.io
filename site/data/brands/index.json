@@ -7,7 +7,7 @@
    "version": "158.0.4370.45",
    "brand_version": "158.0.4370.45",
    "chromium_major": 158,
-   "captured_at": "2026-12-02T01:21:57-06:00",
+   "captured_at": "2026-12-03T06:08:26-06:00",
    "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1018-aws)",
    "package": {
     "version": "158.0.4370.45-1",
@@ -66,7 +66,7 @@
      "version": "158.0.4370.45",
      "brand_version": "158.0.4370.45",
      "chromium_major": 158,
-     "captured_at": "2026-12-02T01:21:57-06:00",
+     "captured_at": "2026-12-03T06:08:26-06:00",
      "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1018-aws)",
      "package": {
       "version": "158.0.4370.45-1",
@@ -125,7 +125,7 @@
      "version": "158.0.4370.45",
      "brand_version": "158.0.4370.45",
      "chromium_major": 158,
-     "captured_at": "2026-12-02T01:24:27-06:00",
+     "captured_at": "2026-12-03T06:11:21-06:00",
      "os": "Windows 2025Server (AMD64, build 10.0.26100)",
      "package": {
       "version": "158.0.4370.45",
@@ -183,15 +183,15 @@
   "brave": {
    "status": "captured",
    "browser": "Brave Browser",
-   "version": "158.1.100.59",
-   "brand_version": "1.100.59",
+   "version": "158.1.100.62",
+   "brand_version": "1.100.62",
    "chromium_major": 158,
-   "captured_at": "2026-12-02T01:22:24-06:00",
+   "captured_at": "2026-12-03T06:08:54-06:00",
    "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1018-aws)",
    "package": {
-    "version": "1.100.59",
+    "version": "1.100.62",
     "repo": "https://brave-browser-apt-release.s3.brave.com",
-    "sha256": "eff29257c56974a79d74aa8c168d5062557da36c0c82c8c2412de70fdcb17861",
+    "sha256": "e27933119cbdea1effe55b03177bb83909a414a9776144bd2dd4a2e8ca137155",
     "signing_key": "DBF1A116C220B8C7164F98230686B78420038257",
     "kind": "signed apt repo .deb"
    },
@@ -243,15 +243,15 @@
     "linux": {
      "status": "captured",
      "browser": "Brave Browser",
-     "version": "158.1.100.59",
-     "brand_version": "1.100.59",
+     "version": "158.1.100.62",
+     "brand_version": "1.100.62",
      "chromium_major": 158,
-     "captured_at": "2026-12-02T01:22:24-06:00",
+     "captured_at": "2026-12-03T06:08:54-06:00",
      "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1018-aws)",
      "package": {
-      "version": "1.100.59",
+      "version": "1.100.62",
       "repo": "https://brave-browser-apt-release.s3.brave.com",
-      "sha256": "eff29257c56974a79d74aa8c168d5062557da36c0c82c8c2412de70fdcb17861",
+      "sha256": "e27933119cbdea1effe55b03177bb83909a414a9776144bd2dd4a2e8ca137155",
       "signing_key": "DBF1A116C220B8C7164F98230686B78420038257",
       "kind": "signed apt repo .deb"
      },
@@ -303,15 +303,15 @@
     "windows": {
      "status": "captured",
      "browser": "Brave Browser",
-     "version": "158.1.100.59",
-     "brand_version": "1.100.59",
+     "version": "158.1.100.62",
+     "brand_version": "1.100.62",
      "chromium_major": 158,
-     "captured_at": "2026-12-02T01:25:49-06:00",
+     "captured_at": "2026-12-03T06:12:44-06:00",
      "os": "Windows 2025Server (AMD64, build 10.0.26100)",
      "package": {
-      "version": "158.1.100.59",
-      "repo": "github.com/brave/brave-browser v1.100.59 BraveBrowserStandaloneSilentSetup.exe",
-      "sha256": "5a16bc8523b5c6b53f8184320804cd5578ed2e2c813e617fb73b8f1d6a080922",
+      "version": "158.1.100.62",
+      "repo": "github.com/brave/brave-browser v1.100.62 BraveBrowserStandaloneSilentSetup.exe",
+      "sha256": "0714ed0c3d0476a9eb5ebc46acde5b31c0bcec997d59d5a941af850712adf705",
       "signing_key": "Brave Software, Inc.",
       "kind": "windows installer (SHA256 + Authenticode checked)"
      },

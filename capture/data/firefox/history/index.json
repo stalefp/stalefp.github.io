@@ -294,6 +294,12 @@
    "firefox_version": "161.0",
    "captured_at": "2026-12-02T01:21:40-06:00",
    "ja4": "t13d1517h2_8daaf6152771_3cbfd9057e0d"
+  },
+  {
+   "file": "firefox-161.0.1-2026-12-03.json",
+   "firefox_version": "161.0.1",
+   "captured_at": "2026-12-03T06:08:09-06:00",
+   "ja4": "t13d1517h2_8daaf6152771_3cbfd9057e0d"
   }
  ]
 }

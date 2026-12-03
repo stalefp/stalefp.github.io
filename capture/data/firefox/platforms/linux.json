@@ -2,10 +2,10 @@
  "schema": "firefox-capture-2",
  "browser": "Mozilla Firefox",
  "channel": "release",
- "version": "161.0",
+ "version": "161.0.1",
  "platform": "linux",
  "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1018-aws)",
- "captured_at": "2026-12-02T01:21:40-06:00",
+ "captured_at": "2026-12-03T06:08:09-06:00",
  "mode": "headless",
  "source": "official Mozilla release build (archive.mozilla.org, SHA512 verified by the workflow)",
  "ja4": "t13d1517h2_8daaf6152771_3cbfd9057e0d",
@@ -209,13 +209,13 @@
     "id": "0xf",
     "name": "initial_source_connection_id",
     "len": 3,
-    "hex": "418017"
+    "hex": "839708"
    },
    {
     "id": "0x11",
     "name": "version_information",
     "len": 16,
-    "hex": "00000001ba7a7aaa6b3343cf00000001"
+    "hex": "00000001da2a2ada6b3343cf00000001"
    },
    {
     "id": "0x1d",
