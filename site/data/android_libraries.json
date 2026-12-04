@@ -1,11 +1,11 @@
 {
  "schema_version": "android-leaderboard-1",
- "generated_at": "2026-12-03T12:17:39Z",
+ "generated_at": "2026-12-04T18:37:34Z",
  "reference": {
   "browser": "Google Chrome (Android)",
   "android_version": "124.0.6367.219",
   "android_major": 124,
-  "captured_at": "2026-12-03T06:00:10-06:00",
+  "captured_at": "2026-12-04T12:19:19-06:00",
   "os": "Android 15 (API 35, x86_64 emulator, system-images;android-35;google_apis_playstore;x86_64)",
   "ja4_fresh": "t13d1516h2_8daaf6152771_02713d6af862",
   "http2_akamai": "1:65536;2:0;4:6291456;6:262144|15663105|0|m,a,s,p",
@@ -27,10 +27,10 @@
    "profile": "chrome131_android",
    "note": null,
    "version": "0.16.3",
-   "tested_at": "2026-12-03T12:17:38Z",
+   "tested_at": "2026-12-04T18:37:33Z",
    "endpoint": "https://tls.peet.ws/api/all",
    "sources": {
-    "fresh": "leaderboard/raw/android-20261203T121738Z/py/curl_cffi_chrome131_android.json"
+    "fresh": "leaderboard/raw/android-20261204T183733Z/py/curl_cffi_chrome131_android.json"
    },
    "verdict": "exact",
    "verdict_reason": "Every counted TLS and HTTP/2 field matches Chrome for Android's default fingerprint (with ca34).",
@@ -255,14 +255,14 @@
       "counted_mismatches": []
      },
      "no_ca34": {
+      "ja4_fresh": true,
+      "counted_mismatches": []
+     },
+     "pq": {
       "ja4_fresh": false,
       "counted_mismatches": [
        "extensions"
       ]
-     },
-     "pq": {
-      "ja4_fresh": true,
-      "counted_mismatches": []
      }
     }
    },
@@ -292,10 +292,10 @@
    "profile": "chrome99_android",
    "note": null,
    "version": "0.16.3",
-   "tested_at": "2026-12-03T12:17:38Z",
+   "tested_at": "2026-12-04T18:37:33Z",
    "endpoint": "https://tls.peet.ws/api/all",
    "sources": {
-    "fresh": "leaderboard/raw/android-20261203T121738Z/py/curl_cffi_chrome99_android.json"
+    "fresh": "leaderboard/raw/android-20261204T183733Z/py/curl_cffi_chrome99_android.json"
    },
    "verdict": "behind",
    "verdict_reason": "2 counted fields differ from Chrome for Android's default fingerprint: extensions, http2_akamai.",
@@ -591,10 +591,10 @@
    "profile": "chrome_146 (os android)",
    "note": "desktop Chrome 146 profile with impersonate_os=\"android\"",
    "version": "2.0.1",
-   "tested_at": "2026-12-03T12:17:38Z",
+   "tested_at": "2026-12-04T18:37:33Z",
    "endpoint": "https://tls.peet.ws/api/all",
    "sources": {
-    "fresh": "leaderboard/raw/android-20261203T121738Z/py/primp_chrome_146_android.json"
+    "fresh": "leaderboard/raw/android-20261204T183733Z/py/primp_chrome_146_android.json"
    },
    "verdict": "behind",
    "verdict_reason": "3 counted fields differ from Chrome for Android's default fingerprint: supported_groups, key_shares, alps.",
@@ -839,7 +839,6 @@
      "no_ca34": {
       "ja4_fresh": false,
       "counted_mismatches": [
-       "extensions",
        "supported_groups",
        "key_shares",
        "alps"
@@ -848,6 +847,7 @@
      "pq": {
       "ja4_fresh": false,
       "counted_mismatches": [
+       "extensions",
        "supported_groups",
        "key_shares",
        "alps"
@@ -891,10 +891,10 @@
    "profile": "Chrome145 (EmulationOS.Android)",
    "note": "desktop Chrome 145 emulation with emulation_os=Android",
    "version": "3.0.0rc22",
-   "tested_at": "2026-12-03T12:17:38Z",
+   "tested_at": "2026-12-04T18:37:33Z",
    "endpoint": "https://tls.peet.ws/api/all",
    "sources": {
-    "fresh": "leaderboard/raw/android-20261203T121738Z/py/rnet_Chrome145_Android.json"
+    "fresh": "leaderboard/raw/android-20261204T183733Z/py/rnet_Chrome145_Android.json"
    },
    "verdict": "behind",
    "verdict_reason": "3 counted fields differ from Chrome for Android's default fingerprint: supported_groups, key_shares, alps.",
@@ -1137,7 +1137,6 @@
      "no_ca34": {
       "ja4_fresh": false,
       "counted_mismatches": [
-       "extensions",
        "supported_groups",
        "key_shares",
        "alps"
@@ -1146,6 +1145,7 @@
      "pq": {
       "ja4_fresh": false,
       "counted_mismatches": [
+       "extensions",
        "supported_groups",
        "key_shares",
        "alps"
