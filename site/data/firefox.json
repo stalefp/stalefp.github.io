@@ -4,8 +4,8 @@
  "channel": "release",
  "version": "161.0.1",
  "platform": "linux",
- "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1020-azure)",
- "captured_at": "2026-12-06T12:18:32-06:00",
+ "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1018-aws)",
+ "captured_at": "2026-12-07T17:21:57-06:00",
  "mode": "headless",
  "source": "official Mozilla release build (archive.mozilla.org, SHA512 verified by the workflow)",
  "ja4": "t13d1517h2_8daaf6152771_3cbfd9057e0d",
@@ -209,13 +209,13 @@
     "id": "0xf",
     "name": "initial_source_connection_id",
     "len": 3,
-    "hex": "b516d1"
+    "hex": "0a68e3"
    },
    {
     "id": "0x11",
     "name": "version_information",
     "len": 16,
-    "hex": "000000019aaa6a6a6b3343cf00000001"
+    "hex": "000000010acaca4a6b3343cf00000001"
    },
    {
     "id": "0x1d",
