@@ -7,8 +7,8 @@
    "version": "158.0.4370.61",
    "brand_version": "158.0.4370.61",
    "chromium_major": 158,
-   "captured_at": "2026-12-07T17:22:15-06:00",
-   "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1018-aws)",
+   "captured_at": "2026-12-08T15:41:44-06:00",
+   "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1020-azure)",
    "package": {
     "version": "158.0.4370.61-1",
     "repo": "https://packages.microsoft.com/repos/edge",
@@ -48,7 +48,7 @@
     "51": 1
    },
    "vs_chrome": {
-    "chrome_version": "158.0.8127.107",
+    "chrome_version": "159.0.8154.58",
     "ja4": false,
     "ja4_resumed": false,
     "h2_akamai": true,
@@ -66,8 +66,8 @@
      "version": "158.0.4370.61",
      "brand_version": "158.0.4370.61",
      "chromium_major": 158,
-     "captured_at": "2026-12-07T17:22:15-06:00",
-     "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1018-aws)",
+     "captured_at": "2026-12-08T15:41:44-06:00",
+     "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1020-azure)",
      "package": {
       "version": "158.0.4370.61-1",
       "repo": "https://packages.microsoft.com/repos/edge",
@@ -107,7 +107,7 @@
       "51": 1
      },
      "vs_chrome": {
-      "chrome_version": "158.0.8127.107",
+      "chrome_version": "159.0.8154.58",
       "ja4": false,
       "ja4_resumed": false,
       "h2_akamai": true,
@@ -125,7 +125,7 @@
      "version": "158.0.4370.61",
      "brand_version": "158.0.4370.61",
      "chromium_major": 158,
-     "captured_at": "2026-12-07T17:25:45-06:00",
+     "captured_at": "2026-12-08T15:45:11-06:00",
      "os": "Windows 2025Server (AMD64, build 10.0.26100)",
      "package": {
       "version": "158.0.4370.61",
@@ -166,7 +166,7 @@
       "51": 1
      },
      "vs_chrome": {
-      "chrome_version": "158.0.8127.108",
+      "chrome_version": "159.0.8154.59",
       "ja4": false,
       "ja4_resumed": false,
       "h2_akamai": true,
@@ -186,8 +186,8 @@
    "version": "158.1.100.62",
    "brand_version": "1.100.62",
    "chromium_major": 158,
-   "captured_at": "2026-12-07T17:22:42-06:00",
-   "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1018-aws)",
+   "captured_at": "2026-12-08T15:42:15-06:00",
+   "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1020-azure)",
    "package": {
     "version": "1.100.62",
     "repo": "https://brave-browser-apt-release.s3.brave.com",
@@ -228,7 +228,7 @@
     "51": 1
    },
    "vs_chrome": {
-    "chrome_version": "158.0.8127.107",
+    "chrome_version": "159.0.8154.58",
     "ja4": false,
     "ja4_resumed": false,
     "h2_akamai": true,
@@ -246,8 +246,8 @@
      "version": "158.1.100.62",
      "brand_version": "1.100.62",
      "chromium_major": 158,
-     "captured_at": "2026-12-07T17:22:42-06:00",
-     "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1018-aws)",
+     "captured_at": "2026-12-08T15:42:15-06:00",
+     "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1020-azure)",
      "package": {
       "version": "1.100.62",
       "repo": "https://brave-browser-apt-release.s3.brave.com",
@@ -288,7 +288,7 @@
       "51": 1
      },
      "vs_chrome": {
-      "chrome_version": "158.0.8127.107",
+      "chrome_version": "159.0.8154.58",
       "ja4": false,
       "ja4_resumed": false,
       "h2_akamai": true,
@@ -306,7 +306,7 @@
      "version": "158.1.100.62",
      "brand_version": "1.100.62",
      "chromium_major": 158,
-     "captured_at": "2026-12-07T17:27:11-06:00",
+     "captured_at": "2026-12-08T15:46:42-06:00",
      "os": "Windows 2025Server (AMD64, build 10.0.26100)",
      "package": {
       "version": "158.1.100.62",
@@ -340,21 +340,16 @@
      ],
      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
      "sec_ch_ua": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Brave\";v=\"158\"",
-     "quic_ja4": "q13d0311h3_55b375c5d22e_653d80c3fe9d",
-     "h3_settings": {
-      "1": 65536,
-      "6": 262144,
-      "7": 100,
-      "51": 1
-     },
+     "quic_ja4": null,
+     "h3_settings": null,
      "vs_chrome": {
-      "chrome_version": "158.0.8127.108",
+      "chrome_version": "159.0.8154.59",
       "ja4": false,
       "ja4_resumed": false,
       "h2_akamai": true,
       "header_order": false,
-      "quic_ja4": false,
-      "h3_settings": true
+      "quic_ja4": null,
+      "h3_settings": null
      },
      "id": "brave",
      "platform": "windows",

@@ -2,10 +2,10 @@
  "schema": "firefox-capture-2",
  "browser": "Mozilla Firefox",
  "channel": "release",
- "version": "161.0.1",
+ "version": "162.0",
  "platform": "linux",
- "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1018-aws)",
- "captured_at": "2026-12-07T17:21:57-06:00",
+ "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1020-azure)",
+ "captured_at": "2026-12-08T15:41:23-06:00",
  "mode": "headless",
  "source": "official Mozilla release build (archive.mozilla.org, SHA512 verified by the workflow)",
  "ja4": "t13d1517h2_8daaf6152771_3cbfd9057e0d",
@@ -209,13 +209,13 @@
     "id": "0xf",
     "name": "initial_source_connection_id",
     "len": 3,
-    "hex": "0a68e3"
+    "hex": "4a9268"
    },
    {
     "id": "0x11",
     "name": "version_information",
     "len": 16,
-    "hex": "000000010acaca4a6b3343cf00000001"
+    "hex": "000000015a9a5a3a6b3343cf00000001"
    },
    {
     "id": "0x1d",
@@ -264,7 +264,7 @@
   "request_over_h3": true,
   "errors": []
  },
- "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0",
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0",
  "protocol": "h2",
  "errors": []
 }
