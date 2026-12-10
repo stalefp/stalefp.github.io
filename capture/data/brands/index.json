@@ -7,7 +7,7 @@
    "version": "158.0.4370.61",
    "brand_version": "158.0.4370.61",
    "chromium_major": 158,
-   "captured_at": "2026-12-08T15:41:44-06:00",
+   "captured_at": "2026-12-09T18:28:32-06:00",
    "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1020-azure)",
    "package": {
     "version": "158.0.4370.61-1",
@@ -66,7 +66,7 @@
      "version": "158.0.4370.61",
      "brand_version": "158.0.4370.61",
      "chromium_major": 158,
-     "captured_at": "2026-12-08T15:41:44-06:00",
+     "captured_at": "2026-12-09T18:28:32-06:00",
      "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1020-azure)",
      "package": {
       "version": "158.0.4370.61-1",
@@ -125,7 +125,7 @@
      "version": "158.0.4370.61",
      "brand_version": "158.0.4370.61",
      "chromium_major": 158,
-     "captured_at": "2026-12-08T15:45:11-06:00",
+     "captured_at": "2026-12-09T18:32:22-06:00",
      "os": "Windows 2025Server (AMD64, build 10.0.26100)",
      "package": {
       "version": "158.0.4370.61",
@@ -183,15 +183,15 @@
   "brave": {
    "status": "captured",
    "browser": "Brave Browser",
-   "version": "158.1.100.62",
-   "brand_version": "1.100.62",
-   "chromium_major": 158,
-   "captured_at": "2026-12-08T15:42:15-06:00",
+   "version": "159.1.101.63",
+   "brand_version": "1.101.63",
+   "chromium_major": 159,
+   "captured_at": "2026-12-09T18:29:03-06:00",
    "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1020-azure)",
    "package": {
-    "version": "1.100.62",
+    "version": "1.101.63",
     "repo": "https://brave-browser-apt-release.s3.brave.com",
-    "sha256": "e27933119cbdea1effe55b03177bb83909a414a9776144bd2dd4a2e8ca137155",
+    "sha256": "8db33b1a10e22976d1f5fd5f10de43c9b9c8dc45a2de7fcd271e20e6de650396",
     "signing_key": "DBF1A116C220B8C7164F98230686B78420038257",
     "kind": "signed apt repo .deb"
    },
@@ -218,8 +218,8 @@
     "accept-language",
     "priority"
    ],
-   "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-   "sec_ch_ua": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Brave\";v=\"158\"",
+   "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+   "sec_ch_ua": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\"",
    "quic_ja4": "q13d0311h3_55b375c5d22e_653d80c3fe9d",
    "h3_settings": {
     "1": 65536,
@@ -243,15 +243,15 @@
     "linux": {
      "status": "captured",
      "browser": "Brave Browser",
-     "version": "158.1.100.62",
-     "brand_version": "1.100.62",
-     "chromium_major": 158,
-     "captured_at": "2026-12-08T15:42:15-06:00",
+     "version": "159.1.101.63",
+     "brand_version": "1.101.63",
+     "chromium_major": 159,
+     "captured_at": "2026-12-09T18:29:03-06:00",
      "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1020-azure)",
      "package": {
-      "version": "1.100.62",
+      "version": "1.101.63",
       "repo": "https://brave-browser-apt-release.s3.brave.com",
-      "sha256": "e27933119cbdea1effe55b03177bb83909a414a9776144bd2dd4a2e8ca137155",
+      "sha256": "8db33b1a10e22976d1f5fd5f10de43c9b9c8dc45a2de7fcd271e20e6de650396",
       "signing_key": "DBF1A116C220B8C7164F98230686B78420038257",
       "kind": "signed apt repo .deb"
      },
@@ -278,8 +278,8 @@
       "accept-language",
       "priority"
      ],
-     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-     "sec_ch_ua": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Brave\";v=\"158\"",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+     "sec_ch_ua": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\"",
      "quic_ja4": "q13d0311h3_55b375c5d22e_653d80c3fe9d",
      "h3_settings": {
       "1": 65536,
@@ -303,15 +303,15 @@
     "windows": {
      "status": "captured",
      "browser": "Brave Browser",
-     "version": "158.1.100.62",
-     "brand_version": "1.100.62",
-     "chromium_major": 158,
-     "captured_at": "2026-12-08T15:46:42-06:00",
+     "version": "159.1.101.63",
+     "brand_version": "1.101.63",
+     "chromium_major": 159,
+     "captured_at": "2026-12-09T18:33:58-06:00",
      "os": "Windows 2025Server (AMD64, build 10.0.26100)",
      "package": {
-      "version": "158.1.100.62",
-      "repo": "github.com/brave/brave-browser v1.100.62 BraveBrowserStandaloneSilentSetup.exe",
-      "sha256": "0714ed0c3d0476a9eb5ebc46acde5b31c0bcec997d59d5a941af850712adf705",
+      "version": "159.1.101.63",
+      "repo": "github.com/brave/brave-browser v1.101.63 BraveBrowserStandaloneSilentSetup.exe",
+      "sha256": "0772f2e73e41dfee649652a9303233667be59c5b77bb4b4ab248cc8fba2bb503",
       "signing_key": "Brave Software, Inc.",
       "kind": "windows installer (SHA256 + Authenticode checked)"
      },
@@ -338,18 +338,23 @@
       "accept-language",
       "priority"
      ],
-     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-     "sec_ch_ua": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Brave\";v=\"158\"",
-     "quic_ja4": null,
-     "h3_settings": null,
+     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+     "sec_ch_ua": "\"Brave\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\"",
+     "quic_ja4": "q13d0311h3_55b375c5d22e_653d80c3fe9d",
+     "h3_settings": {
+      "1": 65536,
+      "6": 262144,
+      "7": 100,
+      "51": 1
+     },
      "vs_chrome": {
       "chrome_version": "159.0.8154.59",
       "ja4": false,
       "ja4_resumed": false,
       "h2_akamai": true,
       "header_order": false,
-      "quic_ja4": null,
-      "h3_settings": null
+      "quic_ja4": false,
+      "h3_settings": true
      },
      "id": "brave",
      "platform": "windows",
