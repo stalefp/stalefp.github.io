@@ -5,7 +5,7 @@
  "version": "162.0",
  "platform": "macos",
  "os": "macOS 26.7.2 (arm64, Darwin 25.6.0)",
- "captured_at": "2026-12-09T18:30:02-06:00",
+ "captured_at": "2026-12-10T21:02:03-06:00",
  "mode": "headless",
  "source": "official Mozilla release build (archive.mozilla.org, SHA512 verified by the workflow)",
  "ja4": "t13d1517h2_8daaf6152771_3cbfd9057e0d",
@@ -209,13 +209,13 @@
     "id": "0xf",
     "name": "initial_source_connection_id",
     "len": 3,
-    "hex": "e7862d"
+    "hex": "2ecead"
    },
    {
     "id": "0x11",
     "name": "version_information",
     "len": 16,
-    "hex": "000000019a6a4a9a6b3343cf00000001"
+    "hex": "000000013a9a5a4a6b3343cf00000001"
    },
    {
     "id": "0x1d",

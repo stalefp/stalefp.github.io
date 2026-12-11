@@ -4,15 +4,15 @@
   "edge": {
    "status": "captured",
    "browser": "Microsoft Edge",
-   "version": "158.0.4370.61",
-   "brand_version": "158.0.4370.61",
-   "chromium_major": 158,
-   "captured_at": "2026-12-09T18:28:32-06:00",
-   "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1020-azure)",
+   "version": "159.0.4402.55",
+   "brand_version": "159.0.4402.55",
+   "chromium_major": 159,
+   "captured_at": "2026-12-10T21:00:42-06:00",
+   "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1018-aws)",
    "package": {
-    "version": "158.0.4370.61-1",
+    "version": "159.0.4402.55-1",
     "repo": "https://packages.microsoft.com/repos/edge",
-    "sha256": "2b4e9c76fbf4031d98141193912763a3df9d7f5aa82fe8c1a10f3f58e1968edf",
+    "sha256": "8795ce60b8125b5d9c8d8a9a2e87553f9fee923de8231ff2eacba2f423f214bb",
     "signing_key": "BC528686B50D79E339D3721CEB3E94ADBE1229CF",
     "kind": "signed apt repo .deb"
    },
@@ -38,8 +38,8 @@
     "accept-language",
     "priority"
    ],
-   "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
-   "sec_ch_ua": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Microsoft Edge\";v=\"158\"",
+   "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+   "sec_ch_ua": "\"Microsoft Edge\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\"",
    "quic_ja4": "q13d0311h3_55b375c5d22e_653d80c3fe9d",
    "h3_settings": {
     "1": 65536,
@@ -63,15 +63,15 @@
     "linux": {
      "status": "captured",
      "browser": "Microsoft Edge",
-     "version": "158.0.4370.61",
-     "brand_version": "158.0.4370.61",
-     "chromium_major": 158,
-     "captured_at": "2026-12-09T18:28:32-06:00",
-     "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1020-azure)",
+     "version": "159.0.4402.55",
+     "brand_version": "159.0.4402.55",
+     "chromium_major": 159,
+     "captured_at": "2026-12-10T21:00:42-06:00",
+     "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1018-aws)",
      "package": {
-      "version": "158.0.4370.61-1",
+      "version": "159.0.4402.55-1",
       "repo": "https://packages.microsoft.com/repos/edge",
-      "sha256": "2b4e9c76fbf4031d98141193912763a3df9d7f5aa82fe8c1a10f3f58e1968edf",
+      "sha256": "8795ce60b8125b5d9c8d8a9a2e87553f9fee923de8231ff2eacba2f423f214bb",
       "signing_key": "BC528686B50D79E339D3721CEB3E94ADBE1229CF",
       "kind": "signed apt repo .deb"
      },
@@ -97,8 +97,8 @@
       "accept-language",
       "priority"
      ],
-     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
-     "sec_ch_ua": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Microsoft Edge\";v=\"158\"",
+     "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+     "sec_ch_ua": "\"Microsoft Edge\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\"",
      "quic_ja4": "q13d0311h3_55b375c5d22e_653d80c3fe9d",
      "h3_settings": {
       "1": 65536,
@@ -122,15 +122,15 @@
     "windows": {
      "status": "captured",
      "browser": "Microsoft Edge",
-     "version": "158.0.4370.61",
-     "brand_version": "158.0.4370.61",
-     "chromium_major": 158,
-     "captured_at": "2026-12-09T18:32:22-06:00",
+     "version": "159.0.4402.55",
+     "brand_version": "159.0.4402.55",
+     "chromium_major": 159,
+     "captured_at": "2026-12-10T21:03:21-06:00",
      "os": "Windows 2025Server (AMD64, build 10.0.26100)",
      "package": {
-      "version": "158.0.4370.61",
+      "version": "159.0.4402.55",
       "repo": "edgeupdates.microsoft.com Stable x64 MSI",
-      "sha256": "e6f4cba7a03701b795195fc4b8b95fc9658f71cf421e1b01580dd6abe609c09e",
+      "sha256": "9c8bfc0a2b32eb8843732d334fae4de72fb6801b5e0f8d45461d4a6244a2ab9c",
       "signing_key": "Microsoft Corporation",
       "kind": "windows installer (SHA256 + Authenticode checked)"
      },
@@ -156,8 +156,8 @@
       "accept-language",
       "priority"
      ],
-     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
-     "sec_ch_ua": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Microsoft Edge\";v=\"158\"",
+     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+     "sec_ch_ua": "\"Microsoft Edge\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\"",
      "quic_ja4": "q13d0311h3_55b375c5d22e_653d80c3fe9d",
      "h3_settings": {
       "1": 65536,
@@ -186,8 +186,8 @@
    "version": "159.1.101.63",
    "brand_version": "1.101.63",
    "chromium_major": 159,
-   "captured_at": "2026-12-09T18:29:03-06:00",
-   "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1020-azure)",
+   "captured_at": "2026-12-10T21:01:09-06:00",
+   "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1018-aws)",
    "package": {
     "version": "1.101.63",
     "repo": "https://brave-browser-apt-release.s3.brave.com",
@@ -246,8 +246,8 @@
      "version": "159.1.101.63",
      "brand_version": "1.101.63",
      "chromium_major": 159,
-     "captured_at": "2026-12-09T18:29:03-06:00",
-     "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1020-azure)",
+     "captured_at": "2026-12-10T21:01:09-06:00",
+     "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1018-aws)",
      "package": {
       "version": "1.101.63",
       "repo": "https://brave-browser-apt-release.s3.brave.com",
@@ -306,7 +306,7 @@
      "version": "159.1.101.63",
      "brand_version": "1.101.63",
      "chromium_major": 159,
-     "captured_at": "2026-12-09T18:33:58-06:00",
+     "captured_at": "2026-12-10T21:04:43-06:00",
      "os": "Windows 2025Server (AMD64, build 10.0.26100)",
      "package": {
       "version": "159.1.101.63",

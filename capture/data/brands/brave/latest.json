@@ -4,13 +4,13 @@
   "browser": "Brave Browser",
   "version": "159.1.101.63",
   "channel": "stable",
-  "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1020-azure)",
+  "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1018-aws)",
   "platform": "linux",
-  "captured_at": "2026-12-09T18:29:03-06:00",
+  "captured_at": "2026-12-10T21:01:09-06:00",
   "chrome_path": "/opt/brave.com/brave/brave",
   "chrome_version_string": "Brave Browser 159.1.101.63 unknown",
   "capture_server": "local (lib/server.py): TLS/h2 on 127.0.0.1:18543, QUIC/h3 (aioquic) on 127.0.0.1:18544, SNI capture.test",
-  "ci_run": "https://github.com/stalefp/stalefp.github.io/actions/runs/48438555055",
+  "ci_run": "https://github.com/stalefp/stalefp.github.io/actions/runs/48701258885",
   "reference_config": "default-headed",
   "finch_network_studies": [
     {
@@ -69,43 +69,43 @@
       "ja4_resumed": "t13d1517h2_8daaf6152771_a87ad97598a9",
       "ja4_r": "t13d1516h2_002f,0035,009c,009d,1301,1302,1303,c013,c014,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0012,0017,001b,0023,002b,002d,0033,44cd,fe0d,ff01_0904,0905,0906,0403,0804,0401,0503,0805,0501,0806,0601",
       "ja4_r_resumed": "t13d1517h2_002f,0035,009c,009d,1301,1302,1303,c013,c014,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0012,0017,001b,0023,0029,002b,002d,0033,44cd,fe0d,ff01_0904,0905,0906,0403,0804,0401,0503,0805,0501,0806,0601",
-      "ja3": "86e3920f8283c5a210413a7520adc3eb",
-      "ja3_string": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,11-35-65281-51-17613-13-45-43-10-5-27-65037-18-16-23-0,4588-29-23-24,0",
+      "ja3": "58105242a92783d27f2b1a7a3a8e5fa2",
+      "ja3_string": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,11-43-18-13-27-17613-51-65037-45-5-10-65281-16-35-0-23,4588-29-23-24,0",
       "ja3n": "8e19337e7524d2573be54efb2b0784c9",
       "extensions": [
         "0x000b",
-        "0x0023",
-        "0xff01",
-        "0x0033",
-        "0x44cd",
-        "0x000d",
-        "0x002d",
         "0x002b",
-        "0x000a",
-        "0x0005",
-        "0x001b",
-        "0xfe0d",
         "0x0012",
+        "0x000d",
+        "0x001b",
+        "0x44cd",
+        "0x0033",
+        "0xfe0d",
+        "0x002d",
+        "0x0005",
+        "0x000a",
+        "0xff01",
         "0x0010",
-        "0x0017",
-        "0x0000"
+        "0x0023",
+        "0x0000",
+        "0x0017"
       ],
       "extensions_resumed": [
-        "0x0010",
-        "0x000a",
-        "0x0017",
-        "0x000b",
-        "0x0005",
-        "0x000d",
-        "0x0012",
-        "0xfe0d",
-        "0x001b",
-        "0x0033",
-        "0x002d",
         "0x44cd",
-        "0x0023",
         "0x002b",
         "0x0000",
+        "0x0033",
+        "0x001b",
+        "0x000b",
+        "0x000a",
+        "0x0017",
+        "0x0010",
+        "0x0005",
+        "0x0012",
+        "0x000d",
+        "0x002d",
+        "0xfe0d",
+        "0x0023",
         "0xff01",
         "0x0029"
       ],
@@ -243,7 +243,7 @@
         "local_state_seed_bytes": 9572,
         "seed_serial_number": "eb5efe39379f5f0a7ae8eb2fc5cdc594",
         "variations_country": "us",
-        "last_fetch_time": "13441336146150766",
+        "last_fetch_time": "13441431672221720",
         "seed_present": true,
         "seed_mentions_TLSTrustAnchorIDs": false,
         "seed_scan_error": null,
@@ -258,16 +258,16 @@
         "ja4_resumed": "q13d0313h3_55b375c5d22e_226f3f127bbe",
         "ja4_r": "q13d0311h3_1301,1302,1303_000a,000d,001b,002b,002d,0033,0039,44cd,fe0d_0403,0804,0401,0503,0805,0501,0806,0601,0201",
         "extensions": [
-          "0x002d",
-          "0x002b",
-          "0x0039",
-          "0x0000",
+          "0x44cd",
           "0x0010",
+          "0x0039",
+          "0x002d",
+          "0x000a",
           "0xfe0d",
           "0x001b",
-          "0x44cd",
           "0x0033",
-          "0x000a",
+          "0x002b",
+          "0x0000",
           "0x000d"
         ],
         "has_trust_anchors": false,
@@ -313,16 +313,10 @@
         ],
         "transport_params": [
           {
-            "id": "0x20",
-            "name": "max_datagram_frame_size",
+            "id": "0x1",
+            "name": "max_idle_timeout",
             "len": 4,
-            "value": 65536
-          },
-          {
-            "id": "0x11",
-            "name": "version_information",
-            "len": 12,
-            "hex": "00000001aaca4a8a00000001"
+            "value": 30000
           },
           {
             "id": "0x9",
@@ -331,41 +325,17 @@
             "value": 103
           },
           {
-            "id": "0x8",
-            "name": "initial_max_streams_bidi",
-            "len": 2,
-            "value": 100
-          },
-          {
-            "id": "0x1",
-            "name": "max_idle_timeout",
-            "len": 4,
-            "value": 30000
-          },
-          {
-            "id": "0x5",
-            "name": "initial_max_stream_data_bidi_local",
-            "len": 4,
-            "value": 6291456
-          },
-          {
-            "id": "0x3",
-            "name": "max_udp_payload_size",
-            "len": 2,
-            "value": 1472
-          },
-          {
-            "id": "0x7",
-            "name": "initial_max_stream_data_uni",
-            "len": 4,
-            "value": 6291456
-          },
-          {
             "id": "0x3128",
             "name": "google_connection_options",
             "len": 4,
             "hex": "4f524947",
             "ascii": "ORIG"
+          },
+          {
+            "id": "0x20",
+            "name": "max_datagram_frame_size",
+            "len": 4,
+            "value": 65536
           },
           {
             "id": "0x6",
@@ -380,10 +350,40 @@
             "hex": ""
           },
           {
-            "id": "0x98a502acba06130",
+            "id": "0x8",
+            "name": "initial_max_streams_bidi",
+            "len": 2,
+            "value": 100
+          },
+          {
+            "id": "0x7",
+            "name": "initial_max_stream_data_uni",
+            "len": 4,
+            "value": 6291456
+          },
+          {
+            "id": "0x26eac0d7c736e956",
             "name": "grease",
-            "len": 5,
-            "value": 49
+            "len": 10,
+            "hex": "0abaec5fe271d390d5f0"
+          },
+          {
+            "id": "0x5",
+            "name": "initial_max_stream_data_bidi_local",
+            "len": 4,
+            "value": 6291456
+          },
+          {
+            "id": "0x11",
+            "name": "version_information",
+            "len": 12,
+            "hex": "00000001da5a7a5a00000001"
+          },
+          {
+            "id": "0x3",
+            "name": "max_udp_payload_size",
+            "len": 2,
+            "value": 1472
           },
           {
             "id": "0x4",

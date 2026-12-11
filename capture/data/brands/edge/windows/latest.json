@@ -2,15 +2,15 @@
   "schema_version": "brand-capture-1",
   "label": null,
   "browser": "Microsoft Edge",
-  "version": "158.0.4370.61",
+  "version": "159.0.4402.55",
   "channel": "stable",
   "os": "Windows 2025Server (AMD64, build 10.0.26100)",
   "platform": "windows",
-  "captured_at": "2026-12-09T18:32:22-06:00",
+  "captured_at": "2026-12-10T21:03:21-06:00",
   "chrome_path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
-  "chrome_version_string": "Microsoft Edge 158.0.4370.61",
+  "chrome_version_string": "Microsoft Edge 159.0.4402.55",
   "capture_server": "local (lib/server.py): TLS/h2 on 127.0.0.1:18543, QUIC/h3 (aioquic) on 127.0.0.1:18544, SNI capture.test",
-  "ci_run": "https://github.com/stalefp/stalefp.github.io/actions/runs/48438555055",
+  "ci_run": "https://github.com/stalefp/stalefp.github.io/actions/runs/48701258885",
   "reference_config": "default-headed",
   "finch_network_studies": null,
   "configs": [
@@ -24,44 +24,44 @@
       "ja4_resumed": "t13d1517h2_8daaf6152771_a87ad97598a9",
       "ja4_r": "t13d1516h2_002f,0035,009c,009d,1301,1302,1303,c013,c014,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0012,0017,001b,0023,002b,002d,0033,44cd,fe0d,ff01_0904,0905,0906,0403,0804,0401,0503,0805,0501,0806,0601",
       "ja4_r_resumed": "t13d1517h2_002f,0035,009c,009d,1301,1302,1303,c013,c014,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0012,0017,001b,0023,0029,002b,002d,0033,44cd,fe0d,ff01_0904,0905,0906,0403,0804,0401,0503,0805,0501,0806,0601",
-      "ja3": "e2c477c0db8a90ff68edcea0fca3c47d",
-      "ja3_string": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,65281-17613-5-18-13-11-27-51-0-43-45-35-10-23-65037-16,4588-29-23-24,0",
+      "ja3": "dcace08b24e3c2d8f599f89bdf849cd4",
+      "ja3_string": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,65281-43-45-51-5-11-35-17613-0-16-10-65037-13-18-23-27,4588-29-23-24,0",
       "ja3n": "8e19337e7524d2573be54efb2b0784c9",
       "extensions": [
         "0xff01",
-        "0x44cd",
-        "0x0005",
-        "0x0012",
-        "0x000d",
-        "0x000b",
-        "0x001b",
-        "0x0033",
-        "0x0000",
         "0x002b",
         "0x002d",
+        "0x0033",
+        "0x0005",
+        "0x000b",
         "0x0023",
+        "0x44cd",
+        "0x0000",
+        "0x0010",
         "0x000a",
-        "0x0017",
         "0xfe0d",
-        "0x0010"
+        "0x000d",
+        "0x0012",
+        "0x0017",
+        "0x001b"
       ],
       "extensions_resumed": [
-        "0x002b",
-        "0x44cd",
-        "0x000d",
-        "0xff01",
-        "0x0012",
-        "0x0010",
         "0x001b",
-        "0xfe0d",
-        "0x0005",
-        "0x0023",
-        "0x000a",
+        "0x002b",
         "0x0000",
+        "0x0012",
+        "0xff01",
+        "0x002d",
+        "0x000a",
+        "0x0005",
+        "0x000d",
+        "0x0023",
+        "0xfe0d",
         "0x0033",
         "0x0017",
-        "0x002d",
+        "0x44cd",
         "0x000b",
+        "0x0010",
         "0x0029"
       ],
       "extensions_sorted": [
@@ -184,11 +184,11 @@
         "accept-language",
         "priority"
       ],
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
-      "sec_ch_ua": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Microsoft Edge\";v=\"158\"",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+      "sec_ch_ua": "\"Microsoft Edge\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\"",
       "variations_source": "default seed",
-      "command_line_variations": "--force-fieldtrials=\"*BackToOpener/triggered/*ConsumerCopilotLabelButtonWithDropdown/triggered/*DefaultBrowserChangedOffline/triggered/*DefaultBrowserVisibleWindow/triggered/*DomStorageSqliteNewDatabases/triggered/EdgeDefaultBlueTheme/Exp/*EdgeFastTextLanguageDetection/triggered/EdgeNewProfileFREImmersiveSoftFRERollout/Exp/EdgeUnifiedFREAB/Exp/EmptyEdgeFirstRunConfig/Default/EmptyEdgeRuntimeConfig/DefaultRuntime/*FeatureGroupHoldoutDefaultBrowser/triggered/*LCPPPrefetchSubresourceTrigger/triggered/MetaOSMidgardVersionConfig/DefaultRuntime/*NewDeviceExperimentation_ChromeInstalled/triggered/PayloadEdgeSoftFREBeacon/Exp/PreLaunchFREWebUI2Migration/Exp/*RenderDocument/triggered/*RequestHeaderIntegrityRollout/DefaultRuntime/*RustBrotliNet/triggered/*SeedFileTrial/SeedFilesLaunched/*SkuPermanentOverrides/Default/*TestFeatureDisabled/triggered/*TestFeatureEnabled/triggered/UACompatibilityFix/ExpRuntime/*ValidateCommitOriginAtCommit/triggered/*msAISearchEnabled/triggered/*msArbitrationServiceBypassDynamicSuppression/triggered/*msArbitrationServiceBypassModelSuppression/triggered/*msArbitrationServiceExperienceDataReset/triggered/*msArbitrationServiceGlobalSuppression/triggered/*msArbitrationServiceNotificationsSuppressLists/triggered/*msArbitrationServiceReady/triggered/*msArbitrationServiceReserveBeforeShow/triggered/*msArbitrationServiceServerSignalFunction/triggered/*msAutoLaunchPredictorComponent/triggered/*msAvoidRedundantSetCursorCalls/triggered/*msBingSearchJumplistTask/triggered/*msBookmarkBarSettingIsDefaultStartup/triggered/*msBrowserHorizontalTabsTrigger/triggered/*msBrowserLaunched/triggered/*msBrowserLightModeTrigger/triggered/*msChildPreReadMainDllTrigger/triggered/*msChromeInstalled/triggered/*msCloudMessagingThreadPool/triggered/*msCompactNeutralThemeAppliedTrigger/triggered/*msComponentUpdaterBridgeArbitrationTrigger/triggered/*msComponentUpdaterBridgeSignalTriggersTrigger/triggered/*msCopilotAndSidebarContextMenuUpdate/triggered/*msCopilotMode2/triggered/*msCopilotNtpMoreMenuToggle/triggered/*msCopilotOmniboxEntryPoint/triggered/*msDefaultThemeEverAppliedTrigger/triggered/*msDeviceCpuCoresLE2Trigger/triggered/*msDeviceHardDriveModernTrigger/triggered/*msDeviceMemoryGT12LE16GB/triggered/*msDisableGwpAsanOnLowMemoryDevices/triggered/*msDisablePopups_CheckedAfterFRESession/triggered/*msDynamicCSPCheckForExtensionAPIs/triggered/*msEEOnnxAutofill/triggered/*msEdgeAccountNameEmailProfile/triggered/*msEdgeAffiliationBackend/triggered/*msEdgeAorakiToolbarDeclutter/triggered/*msEdgeAutofillComplexFormDetection/triggered/*msEdgeAutofillMlUnifiedSettings/triggered/*msEdgeBackgroundRestartManager/triggered/*msEdgeBrowserHasslesCookieStorageTriggerHubAA/triggered/*msEdgeBrowserHasslesExtensionContentScriptTriggerHubAA/triggered/*msEdgeBrowserHasslesExtensionDnrTriggerHubAA/triggered/*msEdgeBrowserHasslesExtensionWebRequestTriggerHubAA/triggered/*msEdgeBrowserHasslesPageInfo/triggered/*msEdgeBrowserHasslesPageInfoExperiment/triggered/*msEdgeBrowserHasslesThirdPartyCookieTriggerHubAA/triggered/*msEdgeBrowserHasslesTriggerHub/triggered/*msEdgeBrowserHasslesTriggeringFramework/triggered/*msEdgeBrowserTypeNormal/triggered/*msEdgeCohortsRunEventSuccessInBackgroundThread/triggered/*msEdgeDsatCollection/triggered/*msEdgeHJEnableChromeBannerDetection/triggered/*msEdgeImportFavBarSetting/triggered/*msEdgeLayoutHorizontalTabStrip/triggered/*msEdgeLens/triggered/*msEdgeLocalFavoriteDetectTrigger/triggered/*msEdgeMetaOSAppService/triggered/*msEdgeMouseGestureDefaultEnabled/triggered/*msEdgeMouseGestureSupported/triggered/*msEdgeNewDeviceFre/triggered/*msEdgeNotDefaultBingDefaultTrigger/triggered/*msEdgeOnRampImport/triggered/*msEdgePartnerCodeActive/triggered/*msEdgePasswordImportCSV/triggered/*msEdgeReadingViewEligibilityModelV2/triggered/*msEdgeSessionZeroTrigger/triggered/*msEdgeShoppingDisableDefaultExperience/triggered/*msEdgeShoppingDisableForAADUsers/triggered/*msEdgeShoppingOmniboxNotificationsENP/triggered/*msEdgeShowHomeButtonByDefault/triggered/*msEdgeSunflowerFavbar/triggered/*msEdgeSuperDragDefaultEnabled/triggered/*msEdgeSuperDragRetentionMetric/triggered/*msEdgeTabSearch/triggered/*msEdgeTools/triggered/*msEdgeToolsBrowserSandbox/triggered/*msEdgeV8ETWTracing/triggered/*msEnableSingleMonitorScreenLookupOptimization/triggered/*msExtensionsGrowthInitiativeHoldout/triggered/*msFastFollowSCFRENotEligibleNonAutolaunchSession/triggered/*msFavoritesBackfillFavicon/triggered/*msFavoritesBarTreatment1/triggered/*msFavoritesToBookmarksTerminology/triggered/*msFeatureGroupEdgeENPDyn/triggered/*msFeatureGroupEdgeMT/triggered/*msFeatureGroupEdgeR01Clean/triggered/*msFeatureGroupRevisitationHoldout/triggered/*msHideCopilotNavigatesToSettings/triggered/*msHistoryActiveVisitDuration/triggered/*msNewDeviceExperimentation_NotSignedIn/triggered/*msNewDevicesRubyNtp_CheckedAfterFRESession/triggered/*msNewDevicesTopSites_CheckedAfterFRESession/triggered/*msNewFRESkippedNonAutolaunchSession/triggered/*msNonCIConsentedNonAutolaunchSession/triggered/*msNonColorThemeAppliedTrigger/triggered/*msNtpMostVisitedSitesIncludedInTopSites/triggered/*msNurturingFeatureBrowserLaunchCooldown/triggered/*msNurturingFeaturePinRecommendationCooldownPolicy/triggered/*msNurturingRecommendedSettingsWsbTrigger/triggered/*msNurturingRecordNTPFCHistory/triggered/*msNurturingServerDrivenENP/triggered/*msNurturingShoppingNotificationUpdateInvoked/triggered/*msNurturingUserAcceptedCountEqualToDismissedCount/triggered/*msNurturingUserAcceptedNoNotification/triggered/*msNurturingUserDismissedNoNotification/triggered/*msOSFirstLogonLE14/triggered/*msPerformanceModeToggle/triggered/*msPreloadTopChromeWebUI/triggered/*msPrerenderEligible/triggered/*msPrerenderEligibleForNtp/triggered/*msPrerenderEligibleForStartPage/triggered/*msPrimaryScreenResolution1024X768/triggered/*msProauthReduceRequestsFromBackground/triggered/*msProcessPooling/triggered/*msProtocolLaunchSessionTracker/triggered/*msSSDPreReadFileTrigger/triggered/*msSanPersonalizationConsentInSCOOBE/triggered/*msSearchBoxInToolbar/triggered/*msSegmentationPlatformDoNotDisturbFeature/triggered/*msSegmentationPlatformNotificationPersonalization/triggered/*msSidebarHidden/triggered/*msSidebarVisibilityPrefDefaultFalse/triggered/*msSidebarVisibilityTurnOnEngagement/triggered/*msSignInStarted/triggered/*msSmartScreenSendReferrerChain/triggered/*msStackSamplingProfiler/triggered/*msSwagM1Google/triggered/*msTabGroupsInFavoriteBar/triggered/*msTestFeatureHoldout/triggered/*msTieUnpackedExtensionsToDevMode/triggered/*msTriggerEdgeLaunch/triggered/*msUseComponentUpdaterBridge/triggered/*msVisualRejuvMicaTrigger/triggered/*msWindowTabManagerPublic/triggered/*msWindowsUserActivities/triggered\" --force-fieldtrial-params=\"EdgeUnifiedFREAB.Exp:screen_order_variant/PersonalizeFirstFlow,MetaOSMidgardVersionConfig.DefaultRuntime:MetaOSMidgardVersion/1%2E20260615%2E8%2E0,RequestHeaderIntegrityRollout.DefaultRuntime:eid/12m%2F3uCbmXSizRyjBRKNEgUsBBU%3D,UACompatibilityFix.ExpRuntime:ApplyUACompatibilityDefaultFix/true\" --enable-features=\"EdgeNewProfileFREImmersiveSoftFRE<EdgeNewProfileFREImmersiveSoftFRERollout,EdgeSoftFREBeacon<PayloadEdgeSoftFREBeacon,EdgeUnifiedFRE<EdgeUnifiedFREAB,FetchMetaOSMidgardVersion<MetaOSMidgardVersionConfig,RequestHeaderIntegrity<RequestHeaderIntegrityRollout,eefrc<EmptyEdgeFirstRunConfig,eerc<EmptyEdgeRuntimeConfig,msEdgeDefaultBlueTheme<EdgeDefaultBlueTheme,msEdgePreLaunchFREWebUI2Migration<PreLaunchFREWebUI2Migration,msUACompatibilityDefaultFix<UACompatibilityFix\" --disable-features=\"EdgeSunflowerBackgroundImport<SkuPermanentOverrides,SegmentationPlatformLiveEventBadgeServiceFeature<SkuPermanentOverrides,msOnHoverSearchInSidebar<SkuPermanentOverrides,msWinPdfOCR<SkuPermanentOverrides\" --disable-field-trial-config",
-      "active_variations_count": 167,
+      "command_line_variations": "--force-fieldtrials=\"*BackToOpener/triggered/*ConsumerCopilotLabelButtonWithDropdown/triggered/*DefaultBrowserChangedOffline/triggered/*DefaultBrowserVisibleWindow/triggered/*DomStorageSqliteNewDatabases/triggered/EdgeDefaultBlueTheme/Exp/*EdgeFastTextLanguageDetection/triggered/EdgeNewProfileFREImmersiveSoftFRERollout/Exp/EdgeUnifiedFREAB/Exp/EmptyEdgeFirstRunConfig/Default/EmptyEdgeRuntimeConfig/DefaultRuntime/*FeatureGroupHoldoutDefaultBrowser/triggered/*LCPPPrefetchSubresourceTrigger/triggered/MetaOSMidgardVersionConfig/DefaultRuntime/*NewDeviceExperimentation_ChromeInstalled/triggered/PayloadEdgeSoftFREBeacon/Exp/PreLaunchFREWebUI2Migration/Exp/*RenderDocument/triggered/*RequestHeaderIntegrityRollout/DefaultRuntime/*RustBrotliNet/triggered/*SeedFileTrial/SeedFilesLaunched/*SkuPermanentOverrides/Default/UACompatibilityFix/ExpRuntime/*ValidateCommitOriginAtCommit/triggered/*msAISearchEnabled/triggered/*msArbitrationServiceBypassDynamicSuppression/triggered/*msArbitrationServiceBypassModelSuppression/triggered/*msArbitrationServiceExperienceDataReset/triggered/*msArbitrationServiceGlobalSuppression/triggered/*msArbitrationServiceNotificationsSuppressLists/triggered/*msArbitrationServiceReady/triggered/*msArbitrationServiceReserveBeforeShow/triggered/*msArbitrationServiceServerSignalFunction/triggered/*msAutoLaunchPredictorComponent/triggered/*msAvoidRedundantSetCursorCalls/triggered/*msBingSearchJumplistTask/triggered/*msBookmarkBarSettingIsDefaultStartup/triggered/*msBrowserHorizontalTabsTrigger/triggered/*msBrowserLaunched/triggered/*msBrowserLightModeTrigger/triggered/*msChildPreReadMainDllTrigger/triggered/*msChromeInstalled/triggered/*msCloudMessagingThreadPool/triggered/*msComponentUpdaterBridgeArbitrationTrigger/triggered/*msComponentUpdaterBridgeSignalTriggersTrigger/triggered/*msCopilotAndSidebarContextMenuUpdate/triggered/*msCopilotMode2/triggered/*msCopilotNtpMoreMenuToggle/triggered/*msCopilotOmniboxEntryPoint/triggered/*msDefaultBlueThemeAppliedTrigger/triggered/*msDefaultThemeEverAppliedTrigger/triggered/*msDeviceCpuCoresLE2Trigger/triggered/*msDeviceHardDriveModernTrigger/triggered/*msDeviceMemoryGT12LE16GB/triggered/*msDisableGwpAsanOnLowMemoryDevices/triggered/*msDisablePopups_CheckedAfterFRESession/triggered/*msDynamicCSPCheckForExtensionAPIs/triggered/*msEEOnnxAutofill/triggered/*msEdgeAccountNameEmailProfile/triggered/*msEdgeAffiliationBackend/triggered/*msEdgeAorakiToolbarDeclutter/triggered/*msEdgeAutofillComplexFormDetection/triggered/*msEdgeAutofillMlUnifiedSettings/triggered/*msEdgeBackgroundRestartManager/triggered/*msEdgeBrowserHasslesCookieStorageTriggerHubAA/triggered/*msEdgeBrowserHasslesExtensionContentScriptTriggerHubAA/triggered/*msEdgeBrowserHasslesExtensionDnrTriggerHubAA/triggered/*msEdgeBrowserHasslesExtensionWebRequestTriggerHubAA/triggered/*msEdgeBrowserHasslesPageInfo/triggered/*msEdgeBrowserHasslesPageInfoExperiment/triggered/*msEdgeBrowserHasslesThirdPartyCookieTriggerHubAA/triggered/*msEdgeBrowserHasslesTriggerHub/triggered/*msEdgeBrowserHasslesTriggeringFramework/triggered/*msEdgeBrowserTypeNormal/triggered/*msEdgeCohortsRunEventSuccessInBackgroundThread/triggered/*msEdgeCopilotBridgeRateLimiting/triggered/*msEdgeDsatCollection/triggered/*msEdgeHJEnableChromeBannerDetection/triggered/*msEdgeHJPageOutLinks/triggered/*msEdgeImportFavBarSetting/triggered/*msEdgeLayoutHorizontalTabStrip/triggered/*msEdgeLens/triggered/*msEdgeLocalFavoriteDetectTrigger/triggered/*msEdgeMetaOSAppService/triggered/*msEdgeMouseGestureDefaultEnabled/triggered/*msEdgeMouseGestureSupported/triggered/*msEdgeNewDeviceFre/triggered/*msEdgeNotDefaultBingDefaultTrigger/triggered/*msEdgeOnRampImport/triggered/*msEdgePartnerCodeActive/triggered/*msEdgePasswordImportCSV/triggered/*msEdgeReadingViewEligibilityModelV2/triggered/*msEdgeSessionZeroTrigger/triggered/*msEdgeShoppingDisableDefaultExperience/triggered/*msEdgeShoppingDisableForAADUsers/triggered/*msEdgeShoppingOmniboxNotificationsENP/triggered/*msEdgeShowHomeButtonByDefault/triggered/*msEdgeSunflowerFavbar/triggered/*msEdgeSuperDragDefaultEnabled/triggered/*msEdgeSuperDragRetentionMetric/triggered/*msEdgeTabSearch/triggered/*msEdgeTools/triggered/*msEdgeV8ETWTracing/triggered/*msEnableSingleMonitorScreenLookupOptimization/triggered/*msExtensionsGrowthInitiativeHoldout/triggered/*msFastFollowSCFRENotEligibleNonAutolaunchSession/triggered/*msFavoritesBackfillFavicon/triggered/*msFavoritesBarTreatment1/triggered/*msFeatureGroupEdgeENPDyn/triggered/*msFeatureGroupEdgeMT/triggered/*msFeatureGroupEdgeR01Clean/triggered/*msFeatureGroupRevisitationHoldout/triggered/*msHideCopilotNavigatesToSettings/triggered/*msHistoryActiveVisitDuration/triggered/*msNewDeviceExperimentation_NotSignedIn/triggered/*msNewDevicesRubyNtp_CheckedAfterFRESession/triggered/*msNewDevicesTopSites_CheckedAfterFRESession/triggered/*msNewFRESkippedNonAutolaunchSession/triggered/*msNonCIConsentedNonAutolaunchSession/triggered/*msNonColorThemeAppliedTrigger/triggered/*msNtpMostVisitedSitesIncludedInTopSites/triggered/*msNurturingFeatureBrowserLaunchCooldown/triggered/*msNurturingFeaturePinRecommendationCooldownPolicy/triggered/*msNurturingRecommendedSettingsWsbTrigger/triggered/*msNurturingRecordNTPFCHistory/triggered/*msNurturingServerDrivenENP/triggered/*msNurturingShoppingNotificationUpdateInvoked/triggered/*msNurturingUserAcceptedCountEqualToDismissedCount/triggered/*msNurturingUserAcceptedNoNotification/triggered/*msNurturingUserDismissedNoNotification/triggered/*msOSFirstLogonLE14/triggered/*msPerformanceModeToggle/triggered/*msPreloadTopChromeWebUI/triggered/*msPrerenderEligible/triggered/*msPrerenderEligibleForNtp/triggered/*msPrerenderEligibleForStartPage/triggered/*msPrimaryScreenResolution1024X768/triggered/*msProauthReduceRequestsFromBackground/triggered/*msProcessPooling/triggered/*msProtocolLaunchSessionTracker/triggered/*msSSDPreReadFileTrigger/triggered/*msSanPersonalizationConsentInSCOOBE/triggered/*msSearchBoxInToolbar/triggered/*msSegmentationPlatformDoNotDisturbFeature/triggered/*msSegmentationPlatformNotificationPersonalization/triggered/*msSidebarHidden/triggered/*msSidebarVisibilityPrefDefaultFalse/triggered/*msSidebarVisibilityTurnOnEngagement/triggered/*msSignInStarted/triggered/*msSmartScreenSendReferrerChain/triggered/*msStackSamplingProfiler/triggered/*msSwagM1Google/triggered/*msTabGroupsInFavoriteBar/triggered/*msTieUnpackedExtensionsToDevMode/triggered/*msTriggerEdgeLaunch/triggered/*msUseComponentUpdaterBridge/triggered/*msVisualRejuvMicaTrigger/triggered/*msWindowTabManagerPublic/triggered/*msWindowsUserActivities/triggered\" --force-fieldtrial-params=\"EdgeUnifiedFREAB.Exp:screen_order_variant/PersonalizeFirstFlow,MetaOSMidgardVersionConfig.DefaultRuntime:MetaOSMidgardVersion/1%2E20260615%2E8%2E0,RequestHeaderIntegrityRollout.DefaultRuntime:eid/12m%2F3uCbmXSizRyjBRKNEgUsBBU%3D,UACompatibilityFix.ExpRuntime:ApplyUACompatibilityDefaultFix/true\" --enable-features=\"EdgeNewProfileFREImmersiveSoftFRE<EdgeNewProfileFREImmersiveSoftFRERollout,EdgeSoftFREBeacon<PayloadEdgeSoftFREBeacon,EdgeUnifiedFRE<EdgeUnifiedFREAB,FetchMetaOSMidgardVersion<MetaOSMidgardVersionConfig,RequestHeaderIntegrity<RequestHeaderIntegrityRollout,eefrc<EmptyEdgeFirstRunConfig,eerc<EmptyEdgeRuntimeConfig,msEdgeDefaultBlueTheme<EdgeDefaultBlueTheme,msEdgePreLaunchFREWebUI2Migration<PreLaunchFREWebUI2Migration,msUACompatibilityDefaultFix<UACompatibilityFix\" --disable-features=\"EdgeSunflowerBackgroundImport<SkuPermanentOverrides,SegmentationPlatformLiveEventBadgeServiceFeature<SkuPermanentOverrides,msOnHoverSearchInSidebar<SkuPermanentOverrides,msWinPdfOCR<SkuPermanentOverrides\" --disable-field-trial-config",
+      "active_variations_count": 164,
       "active_variations": [
         "7b46cc51-d8d26f5e",
         "ac656a17-d8d26f5e",
@@ -204,8 +204,6 @@
         "c2f0b521-d8d26f5e",
         "b6f29041-9af5ba90",
         "ee9166f7-ca7d8d80",
-        "cd4e78d9-d8d26f5e",
-        "3abb3b6c-d8d26f5e",
         "2dc7d034-d8d26f5e",
         "549b23b0-d8d26f5e",
         "2bb9db2e-d8d26f5e",
@@ -226,13 +224,13 @@
         "c48f9c61-d8d26f5e",
         "c3ba599a-d8d26f5e",
         "bfaa011e-d8d26f5e",
-        "280a79c-d8d26f5e",
         "7976a6ce-d8d26f5e",
         "ff35c681-d8d26f5e",
         "50dccc31-d8d26f5e",
         "336bf3b9-d8d26f5e",
         "cc22d948-d8d26f5e",
         "e02b01a7-d8d26f5e",
+        "319ebb5f-d8d26f5e",
         "fc5c65f0-d8d26f5e",
         "8f63b308-d8d26f5e",
         "af89d238-d8d26f5e",
@@ -258,8 +256,10 @@
         "5e3e5cc5-d8d26f5e",
         "2dab07dc-d8d26f5e",
         "7accdcfa-d8d26f5e",
+        "3d6d0458-d8d26f5e",
         "ae3d2259-d8d26f5e",
         "7894d47e-d8d26f5e",
+        "62bab85e-d8d26f5e",
         "e467da42-d8d26f5e",
         "7e3f43-d8d26f5e",
         "2f8275db-d8d26f5e",
@@ -283,14 +283,12 @@
         "46475fb6-d8d26f5e",
         "33340c1-d8d26f5e",
         "6c0dbab5-d8d26f5e",
-        "1f3df2fa-d8d26f5e",
         "4d4c330-d8d26f5e",
         "b4176e95-d8d26f5e",
         "4c4ff1f2-d8d26f5e",
         "876a9b71-d8d26f5e",
         "a9ca1042-d8d26f5e",
         "d59dcb6d-d8d26f5e",
-        "88229a4a-d8d26f5e",
         "4805b918-d8d26f5e",
         "b952aee9-d8d26f5e",
         "49439df5-d8d26f5e",
@@ -336,7 +334,6 @@
         "3fabe990-d8d26f5e",
         "83111eb6-d8d26f5e",
         "b7f872a4-d8d26f5e",
-        "6e613b43-d8d26f5e",
         "b5b6b712-d8d26f5e",
         "1e70429b-d8d26f5e",
         "ab9d8f79-d8d26f5e",
@@ -361,11 +358,11 @@
       "seed_present_at_exit": true,
       "seed": {
         "seed_file": "VariationsSeedV2",
-        "seed_file_bytes": 14972,
+        "seed_file_bytes": 14970,
         "local_state_seed_bytes": null,
         "seed_serial_number": "\"cbog5zhJvfSkIlscYZF4nA1QKBUkqev8LsfrZH4YR7s=\"",
         "variations_country": "US",
-        "last_fetch_time": "13441336347831607",
+        "last_fetch_time": "13441431808101521",
         "seed_present": true,
         "seed_mentions_TLSTrustAnchorIDs": false,
         "seed_scan_error": null,
@@ -380,17 +377,17 @@
         "ja4_resumed": "q13d0313h3_55b375c5d22e_226f3f127bbe",
         "ja4_r": "q13d0311h3_1301,1302,1303_000a,000d,001b,002b,002d,0033,0039,44cd,fe0d_0403,0804,0401,0503,0805,0501,0806,0601,0201",
         "extensions": [
-          "0x0010",
-          "0x002d",
-          "0xfe0d",
-          "0x44cd",
-          "0x0039",
-          "0x0033",
-          "0x002b",
-          "0x001b",
-          "0x000d",
           "0x0000",
-          "0x000a"
+          "0x000d",
+          "0x44cd",
+          "0x001b",
+          "0x002d",
+          "0x0033",
+          "0xfe0d",
+          "0x0010",
+          "0x000a",
+          "0x0039",
+          "0x002b"
         ],
         "has_trust_anchors": false,
         "ciphers": [
@@ -435,10 +432,11 @@
         ],
         "transport_params": [
           {
-            "id": "0x5",
-            "name": "initial_max_stream_data_bidi_local",
+            "id": "0x3128",
+            "name": "google_connection_options",
             "len": 4,
-            "value": 6291456
+            "hex": "4f524947",
+            "ascii": "ORIG"
           },
           {
             "id": "0x20",
@@ -447,10 +445,10 @@
             "value": 65536
           },
           {
-            "id": "0x6",
-            "name": "initial_max_stream_data_bidi_remote",
+            "id": "0x1",
+            "name": "max_idle_timeout",
             "len": 4,
-            "value": 6291456
+            "value": 30000
           },
           {
             "id": "0x4",
@@ -459,23 +457,10 @@
             "value": 15728640
           },
           {
-            "id": "0x3",
-            "name": "max_udp_payload_size",
-            "len": 2,
-            "value": 1472
-          },
-          {
-            "id": "0x11",
-            "name": "version_information",
-            "len": 12,
-            "hex": "00000001000000015acada0a"
-          },
-          {
-            "id": "0x3128",
-            "name": "google_connection_options",
-            "len": 4,
-            "hex": "4f524947",
-            "ascii": "ORIG"
+            "id": "0x3bbf5fa021e0617",
+            "name": "grease",
+            "len": 8,
+            "value": 798457523
           },
           {
             "id": "0xf",
@@ -484,16 +469,16 @@
             "hex": ""
           },
           {
-            "id": "0x8",
-            "name": "initial_max_streams_bidi",
-            "len": 2,
-            "value": 100
+            "id": "0x11",
+            "name": "version_information",
+            "len": 12,
+            "hex": "00000001da0a7a3a00000001"
           },
           {
-            "id": "0x9",
-            "name": "initial_max_streams_uni",
-            "len": 2,
-            "value": 103
+            "id": "0x6",
+            "name": "initial_max_stream_data_bidi_remote",
+            "len": 4,
+            "value": 6291456
           },
           {
             "id": "0x7",
@@ -502,16 +487,28 @@
             "value": 6291456
           },
           {
-            "id": "0x1c50da5b55c86956",
-            "name": "grease",
-            "len": 7,
-            "value": 10730
+            "id": "0x8",
+            "name": "initial_max_streams_bidi",
+            "len": 2,
+            "value": 100
           },
           {
-            "id": "0x1",
-            "name": "max_idle_timeout",
+            "id": "0x5",
+            "name": "initial_max_stream_data_bidi_local",
             "len": 4,
-            "value": 30000
+            "value": 6291456
+          },
+          {
+            "id": "0x3",
+            "name": "max_udp_payload_size",
+            "len": 2,
+            "value": 1472
+          },
+          {
+            "id": "0x9",
+            "name": "initial_max_streams_uni",
+            "len": 2,
+            "value": 103
           }
         ],
         "h3_settings": {
@@ -631,16 +628,16 @@
   },
   "notes": [
     "Chrome randomizes TLS extension order per connection: 'extensions' and 'ja3' reflect one observed connection; use 'ja4' / 'ja3n' / 'extensions_sorted' for stable comparison.",
-    "default-headed: fresh profile (Variations Source 'default seed', 167 active variations) has 0xca34=False; seed downloaded during the run: True; that seed does NOT mention TrustAnchor",
+    "default-headed: fresh profile (Variations Source 'default seed', 164 active variations) has 0xca34=False; seed downloaded during the run: True; that seed does NOT mention TrustAnchor",
     "Only the default profile was captured (headed, no relaunch). 'Current' = newest Microsoft Edge from the vendor's Windows release feed at capture time."
   ],
   "brand": "edge",
-  "chromium_major": 158,
-  "brand_version": "158.0.4370.61",
+  "chromium_major": 159,
+  "brand_version": "159.0.4402.55",
   "package": {
-    "version": "158.0.4370.61",
+    "version": "159.0.4402.55",
     "repo": "edgeupdates.microsoft.com Stable x64 MSI",
-    "sha256": "e6f4cba7a03701b795195fc4b8b95fc9658f71cf421e1b01580dd6abe609c09e",
+    "sha256": "9c8bfc0a2b32eb8843732d334fae4de72fb6801b5e0f8d45461d4a6244a2ab9c",
     "signing_key": "Microsoft Corporation",
     "kind": "windows installer (SHA256 + Authenticode checked)"
   }
