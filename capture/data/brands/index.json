@@ -7,7 +7,7 @@
    "version": "159.0.4402.55",
    "brand_version": "159.0.4402.55",
    "chromium_major": 159,
-   "captured_at": "2026-12-13T19:27:04-06:00",
+   "captured_at": "2026-12-15T01:08:05-06:00",
    "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1020-azure)",
    "package": {
     "version": "159.0.4402.55-1",
@@ -66,7 +66,7 @@
      "version": "159.0.4402.55",
      "brand_version": "159.0.4402.55",
      "chromium_major": 159,
-     "captured_at": "2026-12-13T19:27:04-06:00",
+     "captured_at": "2026-12-15T01:08:05-06:00",
      "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1020-azure)",
      "package": {
       "version": "159.0.4402.55-1",
@@ -125,7 +125,7 @@
      "version": "159.0.4402.55",
      "brand_version": "159.0.4402.55",
      "chromium_major": 159,
-     "captured_at": "2026-12-13T19:30:49-06:00",
+     "captured_at": "2026-12-15T01:10:56-06:00",
      "os": "Windows 2025Server (AMD64, build 10.0.26100)",
      "package": {
       "version": "159.0.4402.55",
@@ -186,7 +186,7 @@
    "version": "159.1.101.63",
    "brand_version": "1.101.63",
    "chromium_major": 159,
-   "captured_at": "2026-12-13T19:27:32-06:00",
+   "captured_at": "2026-12-15T01:08:36-06:00",
    "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1020-azure)",
    "package": {
     "version": "1.101.63",
@@ -246,7 +246,7 @@
      "version": "159.1.101.63",
      "brand_version": "1.101.63",
      "chromium_major": 159,
-     "captured_at": "2026-12-13T19:27:32-06:00",
+     "captured_at": "2026-12-15T01:08:36-06:00",
      "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1020-azure)",
      "package": {
       "version": "1.101.63",
@@ -306,7 +306,7 @@
      "version": "159.1.101.63",
      "brand_version": "1.101.63",
      "chromium_major": 159,
-     "captured_at": "2026-12-13T19:32:12-06:00",
+     "captured_at": "2026-12-15T01:12:17-06:00",
      "os": "Windows 2025Server (AMD64, build 10.0.26100)",
      "package": {
       "version": "159.1.101.63",
