@@ -2,7 +2,7 @@
  "note": "Captures of other Chromium-based browsers on Linux and Windows (capture/lib/capture_brand.py). The top-level fields of each brand are the Linux capture (unchanged layout); platforms.<os> holds every OS. vs_chrome compares the default profile with the Chrome capture from the same OS (true = identical).",
  "brands": {
   "edge": {
-   "status": "captured",
+   "status": "previous (today's capture failed)",
    "browser": "Microsoft Edge",
    "version": "159.0.4402.55",
    "brand_version": "159.0.4402.55",
@@ -61,7 +61,7 @@
    "label": "Linux",
    "platforms": {
     "linux": {
-     "status": "captured",
+     "status": "previous (today's capture failed)",
      "browser": "Microsoft Edge",
      "version": "159.0.4402.55",
      "brand_version": "159.0.4402.55",
@@ -125,7 +125,7 @@
      "version": "159.0.4402.55",
      "brand_version": "159.0.4402.55",
      "chromium_major": 159,
-     "captured_at": "2026-12-15T01:10:56-06:00",
+     "captured_at": "2026-12-15T22:42:56-06:00",
      "os": "Windows 2025Server (AMD64, build 10.0.26100)",
      "package": {
       "version": "159.0.4402.55",
@@ -166,7 +166,7 @@
       "51": 1
      },
      "vs_chrome": {
-      "chrome_version": "159.0.8154.59",
+      "chrome_version": "159.0.8154.108",
       "ja4": false,
       "ja4_resumed": false,
       "h2_akamai": true,
@@ -181,7 +181,7 @@
    }
   },
   "brave": {
-   "status": "captured",
+   "status": "previous (today's capture failed)",
    "browser": "Brave Browser",
    "version": "159.1.101.63",
    "brand_version": "1.101.63",
@@ -241,7 +241,7 @@
    "label": "Linux",
    "platforms": {
     "linux": {
-     "status": "captured",
+     "status": "previous (today's capture failed)",
      "browser": "Brave Browser",
      "version": "159.1.101.63",
      "brand_version": "1.101.63",
@@ -306,7 +306,7 @@
      "version": "159.1.101.63",
      "brand_version": "1.101.63",
      "chromium_major": 159,
-     "captured_at": "2026-12-15T01:12:17-06:00",
+     "captured_at": "2026-12-15T22:44:21-06:00",
      "os": "Windows 2025Server (AMD64, build 10.0.26100)",
      "package": {
       "version": "159.1.101.63",
@@ -348,7 +348,7 @@
       "51": 1
      },
      "vs_chrome": {
-      "chrome_version": "159.0.8154.59",
+      "chrome_version": "159.0.8154.108",
       "ja4": false,
       "ja4_resumed": false,
       "h2_akamai": true,

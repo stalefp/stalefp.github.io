@@ -1,6 +1,6 @@
 {
  "note": "Per-platform branded Google Chrome captures (capture/merge_platforms.py). Full data: linux = latest.json, others = platforms/<os>.json (capture/SCHEMA.md layout).",
- "generated_at": "2026-12-15T07:16:49Z",
+ "generated_at": "2026-12-16T04:49:10Z",
  "platforms": {
   "linux": {
    "status": "captured",
@@ -287,13 +287,13 @@
    "platform": "windows",
    "label": "Windows",
    "browser": "Google Chrome",
-   "version": "159.0.8154.59",
+   "version": "159.0.8154.108",
    "channel": "stable",
    "os": "Windows 2025Server (AMD64, build 10.0.26100)",
-   "captured_at": "2026-12-15T00:59:21-06:00",
-   "ci_run": "https://github.com/stalefp/stalefp.github.io/actions/runs/49483755471",
+   "captured_at": "2026-12-15T22:31:16-06:00",
+   "ci_run": "https://github.com/stalefp/stalefp.github.io/actions/runs/49718697273",
    "platform_stable_newest": "160.0.8195.19",
-   "platform_stable_full_rollout": "159.0.8154.59",
+   "platform_stable_full_rollout": "159.0.8154.108",
    "reference_config": "default-headed",
    "variants": {
     "default": {
@@ -566,13 +566,13 @@
    "platform": "macos",
    "label": "macOS",
    "browser": "Google Chrome",
-   "version": "159.0.8154.59",
+   "version": "159.0.8154.108",
    "channel": "stable",
    "os": "macOS 26.7.3 (arm64, Darwin 25.6.0)",
-   "captured_at": "2026-12-15T00:59:12-06:00",
-   "ci_run": "https://github.com/stalefp/stalefp.github.io/actions/runs/49483755471",
+   "captured_at": "2026-12-15T22:31:37-06:00",
+   "ci_run": "https://github.com/stalefp/stalefp.github.io/actions/runs/49718697273",
    "platform_stable_newest": "160.0.8195.19",
-   "platform_stable_full_rollout": "159.0.8154.59",
+   "platform_stable_full_rollout": "159.0.8154.108",
    "reference_config": "default-headed",
    "variants": {
     "default": {
@@ -848,17 +848,17 @@
    "version": "124.0.6367.219",
    "channel": "stable",
    "os": "Android 15 (API 35, x86_64 emulator, system-images;android-35;google_apis_playstore;x86_64)",
-   "captured_at": "2026-12-15T00:59:46-06:00",
-   "ci_run": "https://github.com/stalefp/stalefp.github.io/actions/runs/49483755471",
+   "captured_at": "2026-12-15T22:31:42-06:00",
+   "ci_run": "https://github.com/stalefp/stalefp.github.io/actions/runs/49718697273",
    "platform_stable_newest": "160.0.8195.35",
    "platform_stable_full_rollout": null,
    "reference_config": "default-headed",
    "variants": {
     "default": {
      "config": "default-headed",
-     "ja4": "t13d1517h2_8daaf6152771_b1ff8ab2d16f",
+     "ja4": "t13d1516h2_8daaf6152771_02713d6af862",
      "ja4_resumed": "t13d1517h2_8daaf6152771_b0da82dd1658",
-     "ja4_r": "t13d1517h2_002f,0035,009c,009d,1301,1302,1303,c013,c014,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0012,0015,0017,001b,0023,002b,002d,0033,4469,fe0d,ff01_0403,0804,0401,0503,0805,0501,0806,0601",
+     "ja4_r": "t13d1516h2_002f,0035,009c,009d,1301,1302,1303,c013,c014,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0012,0017,001b,0023,002b,002d,0033,4469,fe0d,ff01_0403,0804,0401,0503,0805,0501,0806,0601",
      "quic_ja4": "q13d0311h3_55b375c5d22e_5a1f323ef56d",
      "quic_ja4_resumed": "q13d0313h3_55b375c5d22e_c7319ce65786",
      "h2_akamai": "1:65536;2:0;4:6291456;6:262144|15663105|0|m,a,s,p",
@@ -877,7 +877,6 @@
       "0x000d",
       "0x0010",
       "0x0012",
-      "0x0015",
       "0x0017",
       "0x001b",
       "0x0023",
@@ -939,9 +938,9 @@
     },
     "no_ca34": {
      "config": "disable-TLSTrustAnchorIDs-headed",
-     "ja4": "t13d1517h2_8daaf6152771_b1ff8ab2d16f",
+     "ja4": "t13d1516h2_8daaf6152771_02713d6af862",
      "ja4_resumed": "t13d1517h2_8daaf6152771_b0da82dd1658",
-     "ja4_r": "t13d1517h2_002f,0035,009c,009d,1301,1302,1303,c013,c014,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0012,0015,0017,001b,0023,002b,002d,0033,4469,fe0d,ff01_0403,0804,0401,0503,0805,0501,0806,0601",
+     "ja4_r": "t13d1516h2_002f,0035,009c,009d,1301,1302,1303,c013,c014,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0012,0017,001b,0023,002b,002d,0033,4469,fe0d,ff01_0403,0804,0401,0503,0805,0501,0806,0601",
      "quic_ja4": "q13d0311h3_55b375c5d22e_5a1f323ef56d",
      "quic_ja4_resumed": "q13d0313h3_55b375c5d22e_c7319ce65786",
      "h2_akamai": "1:65536;2:0;4:6291456;6:262144|15663105|0|m,a,s,p",
@@ -960,7 +959,6 @@
       "0x000d",
       "0x0010",
       "0x0012",
-      "0x0015",
       "0x0017",
       "0x001b",
       "0x0023",
@@ -1022,9 +1020,9 @@
     },
     "pq": {
      "config": "finch-AddTLSServerHandshakePadding-headed",
-     "ja4": "t13d1517h2_8daaf6152771_b1ff8ab2d16f",
+     "ja4": "t13d1516h2_8daaf6152771_02713d6af862",
      "ja4_resumed": "t13d1517h2_8daaf6152771_b0da82dd1658",
-     "ja4_r": "t13d1517h2_002f,0035,009c,009d,1301,1302,1303,c013,c014,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0012,0015,0017,001b,0023,002b,002d,0033,4469,fe0d,ff01_0403,0804,0401,0503,0805,0501,0806,0601",
+     "ja4_r": "t13d1516h2_002f,0035,009c,009d,1301,1302,1303,c013,c014,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0012,0017,001b,0023,002b,002d,0033,4469,fe0d,ff01_0403,0804,0401,0503,0805,0501,0806,0601",
      "quic_ja4": "q13d0311h3_55b375c5d22e_5a1f323ef56d",
      "quic_ja4_resumed": "q13d0313h3_55b375c5d22e_c7319ce65786",
      "h2_akamai": "1:65536;2:0;4:6291456;6:262144|15663105|0|m,a,s,p",
@@ -1043,7 +1041,6 @@
       "0x000d",
       "0x0010",
       "0x0012",
-      "0x0015",
       "0x0017",
       "0x001b",
       "0x0023",
@@ -1118,8 +1115,10 @@
     "serving_share": null,
     "android_stable_serving": {
      "160.0.8195.35": 0.0025,
+     "159.0.8154.107": 0.24875,
+     "159.0.8154.81": 0.24875,
      "159.0.8154.80": 0.0025,
-     "159.0.8154.58": 0.995
+     "159.0.8154.58": 0.4975
     },
     "apk_sha256": null,
     "signer_cert_sha256": "f0fd6c5b410f25cb25c3b53346c8972fae30f8ee7411df910480ad6b2d60db83",
@@ -1132,8 +1131,8 @@
      "model": "sdk_gphone64_x86_64",
      "image": "system-images;android-35;google_apis_playstore;x86_64"
     },
-    "connections": 9,
-    "distinct_extension_orders": 9
+    "connections": 10,
+    "distinct_extension_orders": 10
    }
   }
  },
@@ -1329,27 +1328,27 @@
  },
  "last_attempt": {
   "linux": {
-   "at": "2026-12-15T07:13:14Z",
-   "ok": true,
-   "run": "https://github.com/stalefp/stalefp.github.io/actions/runs/49483755471",
-   "detail": null
+   "at": "2026-12-16T04:45:20Z",
+   "ok": false,
+   "run": "https://github.com/stalefp/stalefp.github.io/actions/runs/49718697273",
+   "detail": "no capture artifact"
   },
   "windows": {
-   "at": "2026-12-15T07:13:14Z",
+   "at": "2026-12-16T04:45:20Z",
    "ok": true,
-   "run": "https://github.com/stalefp/stalefp.github.io/actions/runs/49483755471",
+   "run": "https://github.com/stalefp/stalefp.github.io/actions/runs/49718697273",
    "detail": null
   },
   "macos": {
-   "at": "2026-12-15T07:13:14Z",
+   "at": "2026-12-16T04:45:20Z",
    "ok": true,
-   "run": "https://github.com/stalefp/stalefp.github.io/actions/runs/49483755471",
+   "run": "https://github.com/stalefp/stalefp.github.io/actions/runs/49718697273",
    "detail": null
   },
   "android": {
-   "at": "2026-12-15T07:13:14Z",
+   "at": "2026-12-16T04:45:20Z",
    "ok": true,
-   "run": "https://github.com/stalefp/stalefp.github.io/actions/runs/49483755471",
+   "run": "https://github.com/stalefp/stalefp.github.io/actions/runs/49718697273",
    "detail": null
   }
  }
