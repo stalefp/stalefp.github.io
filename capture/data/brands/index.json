@@ -2,13 +2,13 @@
  "note": "Captures of other Chromium-based browsers on Linux and Windows (capture/lib/capture_brand.py). The top-level fields of each brand are the Linux capture (unchanged layout); platforms.<os> holds every OS. vs_chrome compares the default profile with the Chrome capture from the same OS (true = identical).",
  "brands": {
   "edge": {
-   "status": "previous (today's capture failed)",
+   "status": "captured",
    "browser": "Microsoft Edge",
    "version": "159.0.4402.55",
    "brand_version": "159.0.4402.55",
    "chromium_major": 159,
-   "captured_at": "2026-12-15T01:08:05-06:00",
-   "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1020-azure)",
+   "captured_at": "2026-12-16T13:45:46-06:00",
+   "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1018-aws)",
    "package": {
     "version": "159.0.4402.55-1",
     "repo": "https://packages.microsoft.com/repos/edge",
@@ -48,7 +48,7 @@
     "51": 1
    },
    "vs_chrome": {
-    "chrome_version": "159.0.8154.58",
+    "chrome_version": "159.0.8154.107",
     "ja4": false,
     "ja4_resumed": false,
     "h2_akamai": true,
@@ -61,13 +61,13 @@
    "label": "Linux",
    "platforms": {
     "linux": {
-     "status": "previous (today's capture failed)",
+     "status": "captured",
      "browser": "Microsoft Edge",
      "version": "159.0.4402.55",
      "brand_version": "159.0.4402.55",
      "chromium_major": 159,
-     "captured_at": "2026-12-15T01:08:05-06:00",
-     "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1020-azure)",
+     "captured_at": "2026-12-16T13:45:46-06:00",
+     "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1018-aws)",
      "package": {
       "version": "159.0.4402.55-1",
       "repo": "https://packages.microsoft.com/repos/edge",
@@ -107,7 +107,7 @@
       "51": 1
      },
      "vs_chrome": {
-      "chrome_version": "159.0.8154.58",
+      "chrome_version": "159.0.8154.107",
       "ja4": false,
       "ja4_resumed": false,
       "h2_akamai": true,
@@ -125,7 +125,7 @@
      "version": "159.0.4402.55",
      "brand_version": "159.0.4402.55",
      "chromium_major": 159,
-     "captured_at": "2026-12-15T22:42:56-06:00",
+     "captured_at": "2026-12-16T13:48:39-06:00",
      "os": "Windows 2025Server (AMD64, build 10.0.26100)",
      "package": {
       "version": "159.0.4402.55",
@@ -181,17 +181,17 @@
    }
   },
   "brave": {
-   "status": "previous (today's capture failed)",
+   "status": "captured",
    "browser": "Brave Browser",
-   "version": "159.1.101.63",
-   "brand_version": "1.101.63",
+   "version": "159.1.101.66",
+   "brand_version": "1.101.66",
    "chromium_major": 159,
-   "captured_at": "2026-12-15T01:08:36-06:00",
-   "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1020-azure)",
+   "captured_at": "2026-12-16T13:46:13-06:00",
+   "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1018-aws)",
    "package": {
-    "version": "1.101.63",
+    "version": "1.101.66",
     "repo": "https://brave-browser-apt-release.s3.brave.com",
-    "sha256": "8db33b1a10e22976d1f5fd5f10de43c9b9c8dc45a2de7fcd271e20e6de650396",
+    "sha256": "3b0c6aceb730f6dc9345a5b26d13fb68759dc687ca42dda3af52fe27f7675b04",
     "signing_key": "DBF1A116C220B8C7164F98230686B78420038257",
     "kind": "signed apt repo .deb"
    },
@@ -228,7 +228,7 @@
     "51": 1
    },
    "vs_chrome": {
-    "chrome_version": "159.0.8154.58",
+    "chrome_version": "159.0.8154.107",
     "ja4": false,
     "ja4_resumed": false,
     "h2_akamai": true,
@@ -241,17 +241,17 @@
    "label": "Linux",
    "platforms": {
     "linux": {
-     "status": "previous (today's capture failed)",
+     "status": "captured",
      "browser": "Brave Browser",
-     "version": "159.1.101.63",
-     "brand_version": "1.101.63",
+     "version": "159.1.101.66",
+     "brand_version": "1.101.66",
      "chromium_major": 159,
-     "captured_at": "2026-12-15T01:08:36-06:00",
-     "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1020-azure)",
+     "captured_at": "2026-12-16T13:46:13-06:00",
+     "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1018-aws)",
      "package": {
-      "version": "1.101.63",
+      "version": "1.101.66",
       "repo": "https://brave-browser-apt-release.s3.brave.com",
-      "sha256": "8db33b1a10e22976d1f5fd5f10de43c9b9c8dc45a2de7fcd271e20e6de650396",
+      "sha256": "3b0c6aceb730f6dc9345a5b26d13fb68759dc687ca42dda3af52fe27f7675b04",
       "signing_key": "DBF1A116C220B8C7164F98230686B78420038257",
       "kind": "signed apt repo .deb"
      },
@@ -288,7 +288,7 @@
       "51": 1
      },
      "vs_chrome": {
-      "chrome_version": "159.0.8154.58",
+      "chrome_version": "159.0.8154.107",
       "ja4": false,
       "ja4_resumed": false,
       "h2_akamai": true,
@@ -303,15 +303,15 @@
     "windows": {
      "status": "captured",
      "browser": "Brave Browser",
-     "version": "159.1.101.63",
-     "brand_version": "1.101.63",
+     "version": "159.1.101.66",
+     "brand_version": "1.101.66",
      "chromium_major": 159,
-     "captured_at": "2026-12-15T22:44:21-06:00",
+     "captured_at": "2026-12-16T13:50:05-06:00",
      "os": "Windows 2025Server (AMD64, build 10.0.26100)",
      "package": {
-      "version": "159.1.101.63",
-      "repo": "github.com/brave/brave-browser v1.101.63 BraveBrowserStandaloneSilentSetup.exe",
-      "sha256": "0772f2e73e41dfee649652a9303233667be59c5b77bb4b4ab248cc8fba2bb503",
+      "version": "159.1.101.66",
+      "repo": "github.com/brave/brave-browser v1.101.66 BraveBrowserStandaloneSilentSetup.exe",
+      "sha256": "95645bc3e4bedbfa774cd6af6507c5c5c51e06d40c2fd82439aed430e2e28c76",
       "signing_key": "Brave Software, Inc.",
       "kind": "windows installer (SHA256 + Authenticode checked)"
      },
