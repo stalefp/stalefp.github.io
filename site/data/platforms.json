@@ -1,6 +1,6 @@
 {
  "note": "Per-platform branded Google Chrome captures (capture/merge_platforms.py). Full data: linux = latest.json, others = platforms/<os>.json (capture/SCHEMA.md layout).",
- "generated_at": "2026-12-17T16:17:15Z",
+ "generated_at": "2026-12-18T16:15:20Z",
  "platforms": {
   "linux": {
    "status": "captured",
@@ -8,13 +8,13 @@
    "platform": "linux",
    "label": "Linux",
    "browser": "Google Chrome",
-   "version": "159.0.8154.107",
+   "version": "159.0.8154.112",
    "channel": "stable",
    "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1018-aws)",
-   "captured_at": "2026-12-17T10:00:30-06:00",
-   "ci_run": "https://github.com/stalefp/stalefp.github.io/actions/runs/50095295823",
-   "platform_stable_newest": "159.0.8154.107",
-   "platform_stable_full_rollout": "159.0.8154.107",
+   "captured_at": "2026-12-18T09:55:46-06:00",
+   "ci_run": "https://github.com/stalefp/stalefp.github.io/actions/runs/50331917449",
+   "platform_stable_newest": "159.0.8154.112",
+   "platform_stable_full_rollout": "159.0.8154.112",
    "reference_config": "default-headed",
    "variants": {
     "default": {
@@ -287,13 +287,13 @@
    "platform": "windows",
    "label": "Windows",
    "browser": "Google Chrome",
-   "version": "159.0.8154.108",
+   "version": "159.0.8154.113",
    "channel": "stable",
    "os": "Windows 2025Server (AMD64, build 10.0.26100)",
-   "captured_at": "2026-12-17T10:00:41-06:00",
-   "ci_run": "https://github.com/stalefp/stalefp.github.io/actions/runs/50095295823",
+   "captured_at": "2026-12-18T09:56:18-06:00",
+   "ci_run": "https://github.com/stalefp/stalefp.github.io/actions/runs/50331917449",
    "platform_stable_newest": "160.0.8195.45",
-   "platform_stable_full_rollout": "159.0.8154.108",
+   "platform_stable_full_rollout": "159.0.8154.113",
    "reference_config": "default-headed",
    "variants": {
     "default": {
@@ -848,8 +848,8 @@
    "version": "124.0.6367.219",
    "channel": "stable",
    "os": "Android 15 (API 35, x86_64 emulator, system-images;android-35;google_apis_playstore;x86_64)",
-   "captured_at": "2026-12-17T10:01:27-06:00",
-   "ci_run": "https://github.com/stalefp/stalefp.github.io/actions/runs/50095295823",
+   "captured_at": "2026-12-18T09:56:43-06:00",
+   "ci_run": "https://github.com/stalefp/stalefp.github.io/actions/runs/50331917449",
    "platform_stable_newest": "160.0.8195.60",
    "platform_stable_full_rollout": null,
    "reference_config": "default-headed",
@@ -1115,10 +1115,10 @@
     "serving_share": null,
     "android_stable_serving": {
      "160.0.8195.60": 0.0025,
+     "159.0.8154.112": 0.24875,
+     "159.0.8154.109": 0.24875,
      "159.0.8154.108": 0.0025,
-     "159.0.8154.107": 0.24875,
-     "159.0.8154.81": 0.24875,
-     "159.0.8154.58": 0.4975
+     "159.0.8154.107": 0.4975
     },
     "apk_sha256": null,
     "signer_cert_sha256": "f0fd6c5b410f25cb25c3b53346c8972fae30f8ee7411df910480ad6b2d60db83",
@@ -1131,8 +1131,8 @@
      "model": "sdk_gphone64_x86_64",
      "image": "system-images;android-35;google_apis_playstore;x86_64"
     },
-    "connections": 8,
-    "distinct_extension_orders": 8
+    "connections": 9,
+    "distinct_extension_orders": 9
    }
   }
  },
@@ -1328,27 +1328,27 @@
  },
  "last_attempt": {
   "linux": {
-   "at": "2026-12-17T16:12:57Z",
+   "at": "2026-12-18T16:10:37Z",
    "ok": true,
-   "run": "https://github.com/stalefp/stalefp.github.io/actions/runs/50095295823",
+   "run": "https://github.com/stalefp/stalefp.github.io/actions/runs/50331917449",
    "detail": null
   },
   "windows": {
-   "at": "2026-12-17T16:12:57Z",
+   "at": "2026-12-18T16:10:37Z",
    "ok": true,
-   "run": "https://github.com/stalefp/stalefp.github.io/actions/runs/50095295823",
+   "run": "https://github.com/stalefp/stalefp.github.io/actions/runs/50331917449",
    "detail": null
   },
   "macos": {
-   "at": "2026-12-17T16:12:57Z",
-   "ok": true,
-   "run": "https://github.com/stalefp/stalefp.github.io/actions/runs/50095295823",
-   "detail": null
+   "at": "2026-12-18T16:10:37Z",
+   "ok": false,
+   "run": "https://github.com/stalefp/stalefp.github.io/actions/runs/50331917449",
+   "detail": "no capture artifact"
   },
   "android": {
-   "at": "2026-12-17T16:12:57Z",
+   "at": "2026-12-18T16:10:37Z",
    "ok": true,
-   "run": "https://github.com/stalefp/stalefp.github.io/actions/runs/50095295823",
+   "run": "https://github.com/stalefp/stalefp.github.io/actions/runs/50331917449",
    "detail": null
   }
  }

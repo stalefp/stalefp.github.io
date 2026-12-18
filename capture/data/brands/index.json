@@ -4,15 +4,15 @@
   "edge": {
    "status": "captured",
    "browser": "Microsoft Edge",
-   "version": "159.0.4402.55",
-   "brand_version": "159.0.4402.55",
+   "version": "159.0.4402.70",
+   "brand_version": "159.0.4402.70",
    "chromium_major": 159,
-   "captured_at": "2026-12-17T10:09:51-06:00",
+   "captured_at": "2026-12-18T10:05:04-06:00",
    "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1018-aws)",
    "package": {
-    "version": "159.0.4402.55-1",
+    "version": "159.0.4402.70-1",
     "repo": "https://packages.microsoft.com/repos/edge",
-    "sha256": "8795ce60b8125b5d9c8d8a9a2e87553f9fee923de8231ff2eacba2f423f214bb",
+    "sha256": "959cac8989098f7b4c303189ffd3c5d43ee5b87b412979f7f5e3fc1af0e8a742",
     "signing_key": "BC528686B50D79E339D3721CEB3E94ADBE1229CF",
     "kind": "signed apt repo .deb"
    },
@@ -48,7 +48,7 @@
     "51": 1
    },
    "vs_chrome": {
-    "chrome_version": "159.0.8154.107",
+    "chrome_version": "159.0.8154.112",
     "ja4": false,
     "ja4_resumed": false,
     "h2_akamai": true,
@@ -63,15 +63,15 @@
     "linux": {
      "status": "captured",
      "browser": "Microsoft Edge",
-     "version": "159.0.4402.55",
-     "brand_version": "159.0.4402.55",
+     "version": "159.0.4402.70",
+     "brand_version": "159.0.4402.70",
      "chromium_major": 159,
-     "captured_at": "2026-12-17T10:09:51-06:00",
+     "captured_at": "2026-12-18T10:05:04-06:00",
      "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1018-aws)",
      "package": {
-      "version": "159.0.4402.55-1",
+      "version": "159.0.4402.70-1",
       "repo": "https://packages.microsoft.com/repos/edge",
-      "sha256": "8795ce60b8125b5d9c8d8a9a2e87553f9fee923de8231ff2eacba2f423f214bb",
+      "sha256": "959cac8989098f7b4c303189ffd3c5d43ee5b87b412979f7f5e3fc1af0e8a742",
       "signing_key": "BC528686B50D79E339D3721CEB3E94ADBE1229CF",
       "kind": "signed apt repo .deb"
      },
@@ -107,7 +107,7 @@
       "51": 1
      },
      "vs_chrome": {
-      "chrome_version": "159.0.8154.107",
+      "chrome_version": "159.0.8154.112",
       "ja4": false,
       "ja4_resumed": false,
       "h2_akamai": true,
@@ -122,15 +122,15 @@
     "windows": {
      "status": "captured",
      "browser": "Microsoft Edge",
-     "version": "159.0.4402.55",
-     "brand_version": "159.0.4402.55",
+     "version": "159.0.4402.70",
+     "brand_version": "159.0.4402.70",
      "chromium_major": 159,
-     "captured_at": "2026-12-17T10:10:38-06:00",
+     "captured_at": "2026-12-18T10:08:17-06:00",
      "os": "Windows 2025Server (AMD64, build 10.0.26100)",
      "package": {
-      "version": "159.0.4402.55",
-      "repo": "preinstalled on the runner image",
-      "sha256": "",
+      "version": "159.0.4402.70",
+      "repo": "edgeupdates.microsoft.com Stable x64 MSI",
+      "sha256": "6c6096d6b599bc4d1b7b4b7eadc6ff8b727c7b3f31f2c01fe153e4467b9df261",
       "signing_key": "Microsoft Corporation",
       "kind": "windows installer (SHA256 + Authenticode checked)"
      },
@@ -166,7 +166,7 @@
       "51": 1
      },
      "vs_chrome": {
-      "chrome_version": "159.0.8154.108",
+      "chrome_version": "159.0.8154.113",
       "ja4": false,
       "ja4_resumed": false,
       "h2_akamai": true,
@@ -186,7 +186,7 @@
    "version": "159.1.101.66",
    "brand_version": "1.101.66",
    "chromium_major": 159,
-   "captured_at": "2026-12-17T10:10:19-06:00",
+   "captured_at": "2026-12-18T10:05:32-06:00",
    "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1018-aws)",
    "package": {
     "version": "1.101.66",
@@ -228,7 +228,7 @@
     "51": 1
    },
    "vs_chrome": {
-    "chrome_version": "159.0.8154.107",
+    "chrome_version": "159.0.8154.112",
     "ja4": false,
     "ja4_resumed": false,
     "h2_akamai": true,
@@ -246,7 +246,7 @@
      "version": "159.1.101.66",
      "brand_version": "1.101.66",
      "chromium_major": 159,
-     "captured_at": "2026-12-17T10:10:19-06:00",
+     "captured_at": "2026-12-18T10:05:32-06:00",
      "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1018-aws)",
      "package": {
       "version": "1.101.66",
@@ -288,7 +288,7 @@
       "51": 1
      },
      "vs_chrome": {
-      "chrome_version": "159.0.8154.107",
+      "chrome_version": "159.0.8154.112",
       "ja4": false,
       "ja4_resumed": false,
       "h2_akamai": true,
@@ -306,7 +306,7 @@
      "version": "159.1.101.66",
      "brand_version": "1.101.66",
      "chromium_major": 159,
-     "captured_at": "2026-12-17T10:11:58-06:00",
+     "captured_at": "2026-12-18T10:09:43-06:00",
      "os": "Windows 2025Server (AMD64, build 10.0.26100)",
      "package": {
       "version": "159.1.101.66",
@@ -348,7 +348,7 @@
       "51": 1
      },
      "vs_chrome": {
-      "chrome_version": "159.0.8154.108",
+      "chrome_version": "159.0.8154.113",
       "ja4": false,
       "ja4_resumed": false,
       "h2_akamai": true,
