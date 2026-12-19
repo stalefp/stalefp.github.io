@@ -2,15 +2,15 @@
   "schema_version": "brand-capture-1",
   "label": null,
   "browser": "Brave Browser",
-  "version": "159.1.101.66",
+  "version": "159.1.101.67",
   "channel": "stable",
   "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1018-aws)",
   "platform": "linux",
-  "captured_at": "2026-12-18T10:05:32-06:00",
+  "captured_at": "2026-12-19T09:18:02-06:00",
   "chrome_path": "/opt/brave.com/brave/brave",
-  "chrome_version_string": "Brave Browser 159.1.101.66 unknown",
+  "chrome_version_string": "Brave Browser 159.1.101.67 unknown",
   "capture_server": "local (lib/server.py): TLS/h2 on 127.0.0.1:18543, QUIC/h3 (aioquic) on 127.0.0.1:18544, SNI capture.test",
-  "ci_run": "https://github.com/stalefp/stalefp.github.io/actions/runs/50331917449",
+  "ci_run": "https://github.com/stalefp/stalefp.github.io/actions/runs/50502871286",
   "reference_config": "default-headed",
   "finch_network_studies": [
     {
@@ -69,42 +69,42 @@
       "ja4_resumed": "t13d1517h2_8daaf6152771_a87ad97598a9",
       "ja4_r": "t13d1516h2_002f,0035,009c,009d,1301,1302,1303,c013,c014,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0012,0017,001b,0023,002b,002d,0033,44cd,fe0d,ff01_0904,0905,0906,0403,0804,0401,0503,0805,0501,0806,0601",
       "ja4_r_resumed": "t13d1517h2_002f,0035,009c,009d,1301,1302,1303,c013,c014,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0012,0017,001b,0023,0029,002b,002d,0033,44cd,fe0d,ff01_0904,0905,0906,0403,0804,0401,0503,0805,0501,0806,0601",
-      "ja3": "d95c3f49aa5f1265048a731e5b4f2414",
-      "ja3_string": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,65281-35-0-43-45-51-16-5-13-23-65037-10-17613-27-18-11,4588-29-23-24,0",
+      "ja3": "b56b6eb875b020b993178e8a9f2d842a",
+      "ja3_string": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,18-13-0-65037-43-5-11-27-10-51-65281-16-35-23-17613-45,4588-29-23-24,0",
       "ja3n": "8e19337e7524d2573be54efb2b0784c9",
       "extensions": [
-        "0xff01",
-        "0x0023",
-        "0x0000",
-        "0x002b",
-        "0x002d",
-        "0x0033",
-        "0x0010",
-        "0x0005",
-        "0x000d",
-        "0x0017",
-        "0xfe0d",
-        "0x000a",
-        "0x44cd",
-        "0x001b",
         "0x0012",
-        "0x000b"
+        "0x000d",
+        "0x0000",
+        "0xfe0d",
+        "0x002b",
+        "0x0005",
+        "0x000b",
+        "0x001b",
+        "0x000a",
+        "0x0033",
+        "0xff01",
+        "0x0010",
+        "0x0023",
+        "0x0017",
+        "0x44cd",
+        "0x002d"
       ],
       "extensions_resumed": [
-        "0x0005",
-        "0xfe0d",
-        "0x000a",
-        "0xff01",
-        "0x000d",
-        "0x002b",
         "0x002d",
-        "0x0010",
-        "0x0012",
-        "0x44cd",
-        "0x001b",
-        "0x000b",
-        "0x0000",
         "0x0033",
+        "0x0012",
+        "0x0000",
+        "0x000a",
+        "0x0005",
+        "0x000d",
+        "0x0010",
+        "0x001b",
+        "0xff01",
+        "0xfe0d",
+        "0x002b",
+        "0x44cd",
+        "0x000b",
         "0x0023",
         "0x0017",
         "0x0029"
@@ -240,14 +240,14 @@
       "seed": {
         "seed_file": null,
         "seed_file_bytes": null,
-        "local_state_seed_bytes": 9688,
-        "seed_serial_number": "0287860eeba220ed85e13b91c888414f",
+        "local_state_seed_bytes": 9708,
+        "seed_serial_number": "e6ba55098aab57da0f4a6e83294c7db7",
         "variations_country": "us",
-        "last_fetch_time": "13442083534593602",
+        "last_fetch_time": "13442167085383549",
         "seed_present": true,
         "seed_mentions_TLSTrustAnchorIDs": false,
         "seed_scan_error": null,
-        "seed_decompressed_bytes": 25866
+        "seed_decompressed_bytes": 25887
       },
       "quic": {
         "flags": [
@@ -258,17 +258,17 @@
         "ja4_resumed": "q13d0313h3_55b375c5d22e_226f3f127bbe",
         "ja4_r": "q13d0311h3_1301,1302,1303_000a,000d,001b,002b,002d,0033,0039,44cd,fe0d_0403,0804,0401,0503,0805,0501,0806,0601,0201",
         "extensions": [
-          "0x002d",
-          "0x002b",
           "0xfe0d",
-          "0x000d",
-          "0x0033",
+          "0x0010",
           "0x0000",
+          "0x001b",
+          "0x002b",
+          "0x44cd",
+          "0x0033",
           "0x000a",
           "0x0039",
-          "0x44cd",
-          "0x0010",
-          "0x001b"
+          "0x002d",
+          "0x000d"
         ],
         "has_trust_anchors": false,
         "ciphers": [
@@ -313,58 +313,16 @@
         ],
         "transport_params": [
           {
-            "id": "0x26a593e298415c4f",
+            "id": "0x2f6e155d21ee16ef",
             "name": "grease",
             "len": 15,
-            "hex": "e8915f5a843686f27012650f3aa1fd"
-          },
-          {
-            "id": "0x6",
-            "name": "initial_max_stream_data_bidi_remote",
-            "len": 4,
-            "value": 6291456
+            "hex": "f2b2f704f3d764c5cf47ed35d380bf"
           },
           {
             "id": "0x11",
             "name": "version_information",
             "len": 12,
-            "hex": "000000013a7aca9a00000001"
-          },
-          {
-            "id": "0x3",
-            "name": "max_udp_payload_size",
-            "len": 2,
-            "value": 1472
-          },
-          {
-            "id": "0x9",
-            "name": "initial_max_streams_uni",
-            "len": 2,
-            "value": 103
-          },
-          {
-            "id": "0x4",
-            "name": "initial_max_data",
-            "len": 4,
-            "value": 15728640
-          },
-          {
-            "id": "0xf",
-            "name": "initial_source_connection_id",
-            "len": 0,
-            "hex": ""
-          },
-          {
-            "id": "0x5",
-            "name": "initial_max_stream_data_bidi_local",
-            "len": 4,
-            "value": 6291456
-          },
-          {
-            "id": "0x1",
-            "name": "max_idle_timeout",
-            "len": 4,
-            "value": 30000
+            "hex": "000000011a4aaa6a00000001"
           },
           {
             "id": "0x8",
@@ -373,10 +331,34 @@
             "value": 100
           },
           {
+            "id": "0x6",
+            "name": "initial_max_stream_data_bidi_remote",
+            "len": 4,
+            "value": 6291456
+          },
+          {
+            "id": "0x5",
+            "name": "initial_max_stream_data_bidi_local",
+            "len": 4,
+            "value": 6291456
+          },
+          {
+            "id": "0x9",
+            "name": "initial_max_streams_uni",
+            "len": 2,
+            "value": 103
+          },
+          {
             "id": "0x7",
             "name": "initial_max_stream_data_uni",
             "len": 4,
             "value": 6291456
+          },
+          {
+            "id": "0xf",
+            "name": "initial_source_connection_id",
+            "len": 0,
+            "hex": ""
           },
           {
             "id": "0x3128",
@@ -386,10 +368,28 @@
             "ascii": "ORIG"
           },
           {
+            "id": "0x4",
+            "name": "initial_max_data",
+            "len": 4,
+            "value": 15728640
+          },
+          {
             "id": "0x20",
             "name": "max_datagram_frame_size",
             "len": 4,
             "value": 65536
+          },
+          {
+            "id": "0x1",
+            "name": "max_idle_timeout",
+            "len": 4,
+            "value": 30000
+          },
+          {
+            "id": "0x3",
+            "name": "max_udp_payload_size",
+            "len": 2,
+            "value": 1472
           }
         ],
         "h3_settings": {
@@ -515,11 +515,11 @@
   ],
   "brand": "brave",
   "chromium_major": 159,
-  "brand_version": "1.101.66",
+  "brand_version": "1.101.67",
   "package": {
-    "version": "1.101.66",
+    "version": "1.101.67",
     "repo": "https://brave-browser-apt-release.s3.brave.com",
-    "sha256": "3b0c6aceb730f6dc9345a5b26d13fb68759dc687ca42dda3af52fe27f7675b04",
+    "sha256": "2c065f91a147dd2aedda38e45e29d485a11bbf1f50f41e64407b4f4075496a36",
     "signing_key": "DBF1A116C220B8C7164F98230686B78420038257",
     "kind": "signed apt repo .deb"
   }
