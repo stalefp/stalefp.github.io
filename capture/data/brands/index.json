@@ -7,8 +7,8 @@
    "version": "159.0.4402.72",
    "brand_version": "159.0.4402.72",
    "chromium_major": 159,
-   "captured_at": "2026-12-19T09:17:36-06:00",
-   "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1018-aws)",
+   "captured_at": "2026-12-20T09:34:46-06:00",
+   "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1020-azure)",
    "package": {
     "version": "159.0.4402.72-1",
     "repo": "https://packages.microsoft.com/repos/edge",
@@ -66,8 +66,8 @@
      "version": "159.0.4402.72",
      "brand_version": "159.0.4402.72",
      "chromium_major": 159,
-     "captured_at": "2026-12-19T09:17:36-06:00",
-     "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1018-aws)",
+     "captured_at": "2026-12-20T09:34:46-06:00",
+     "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1020-azure)",
      "package": {
       "version": "159.0.4402.72-1",
       "repo": "https://packages.microsoft.com/repos/edge",
@@ -125,7 +125,7 @@
      "version": "159.0.4402.72",
      "brand_version": "159.0.4402.72",
      "chromium_major": 159,
-     "captured_at": "2026-12-19T09:20:42-06:00",
+     "captured_at": "2026-12-20T09:37:54-06:00",
      "os": "Windows 2025Server (AMD64, build 10.0.26100)",
      "package": {
       "version": "159.0.4402.72",
@@ -186,8 +186,8 @@
    "version": "159.1.101.67",
    "brand_version": "1.101.67",
    "chromium_major": 159,
-   "captured_at": "2026-12-19T09:18:02-06:00",
-   "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1018-aws)",
+   "captured_at": "2026-12-20T09:35:15-06:00",
+   "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1020-azure)",
    "package": {
     "version": "1.101.67",
     "repo": "https://brave-browser-apt-release.s3.brave.com",
@@ -246,8 +246,8 @@
      "version": "159.1.101.67",
      "brand_version": "1.101.67",
      "chromium_major": 159,
-     "captured_at": "2026-12-19T09:18:02-06:00",
-     "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1018-aws)",
+     "captured_at": "2026-12-20T09:35:15-06:00",
+     "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1020-azure)",
      "package": {
       "version": "1.101.67",
       "repo": "https://brave-browser-apt-release.s3.brave.com",
@@ -306,7 +306,7 @@
      "version": "159.1.101.67",
      "brand_version": "1.101.67",
      "chromium_major": 159,
-     "captured_at": "2026-12-19T09:22:20-06:00",
+     "captured_at": "2026-12-20T09:39:18-06:00",
      "os": "Windows 2025Server (AMD64, build 10.0.26100)",
      "package": {
       "version": "159.1.101.67",
