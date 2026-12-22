@@ -6,11 +6,11 @@
   "channel": "stable",
   "os": "Windows 2025Server (AMD64, build 10.0.26100)",
   "platform": "windows",
-  "captured_at": "2026-12-21T13:36:54-06:00",
+  "captured_at": "2026-12-22T11:22:48-06:00",
   "chrome_path": "C:\\Users\\runneradmin\\AppData\\Local\\BraveSoftware\\Brave-Browser\\Application\\brave.exe",
   "chrome_version_string": "Brave Browser 159.1.101.67",
   "capture_server": "local (lib/server.py): TLS/h2 on 127.0.0.1:18543, QUIC/h3 (aioquic) on 127.0.0.1:18544, SNI capture.test",
-  "ci_run": "https://github.com/stalefp/stalefp.github.io/actions/runs/50879671627",
+  "ci_run": "https://github.com/stalefp/stalefp.github.io/actions/runs/51118818881",
   "reference_config": "default-headed",
   "finch_network_studies": [
     {
@@ -69,44 +69,44 @@
       "ja4_resumed": "t13d1517h2_8daaf6152771_a87ad97598a9",
       "ja4_r": "t13d1516h2_002f,0035,009c,009d,1301,1302,1303,c013,c014,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0012,0017,001b,0023,002b,002d,0033,44cd,fe0d,ff01_0904,0905,0906,0403,0804,0401,0503,0805,0501,0806,0601",
       "ja4_r_resumed": "t13d1517h2_002f,0035,009c,009d,1301,1302,1303,c013,c014,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0012,0017,001b,0023,0029,002b,002d,0033,44cd,fe0d,ff01_0904,0905,0906,0403,0804,0401,0503,0805,0501,0806,0601",
-      "ja3": "157ba4dba2ab3a11d6eaf84376f8f097",
-      "ja3_string": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,17613-10-45-65281-27-18-43-35-65037-51-16-23-13-11-5-0,4588-29-23-24,0",
+      "ja3": "ab3d659060c225a8f529c82b424677b5",
+      "ja3_string": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,0-27-35-16-10-23-13-17613-65037-65281-5-11-45-51-18-43,4588-29-23-24,0",
       "ja3n": "8e19337e7524d2573be54efb2b0784c9",
       "extensions": [
-        "0x44cd",
-        "0x000a",
-        "0x002d",
-        "0xff01",
+        "0x0000",
         "0x001b",
-        "0x0012",
-        "0x002b",
         "0x0023",
-        "0xfe0d",
-        "0x0033",
         "0x0010",
+        "0x000a",
         "0x0017",
         "0x000d",
-        "0x000b",
+        "0x44cd",
+        "0xfe0d",
+        "0xff01",
         "0x0005",
-        "0x0000"
+        "0x000b",
+        "0x002d",
+        "0x0033",
+        "0x0012",
+        "0x002b"
       ],
       "extensions_resumed": [
-        "0x0000",
-        "0xfe0d",
-        "0x000a",
-        "0x002d",
-        "0x0023",
-        "0x002b",
-        "0x0033",
-        "0x0010",
-        "0x001b",
         "0x44cd",
-        "0x0012",
-        "0x000b",
-        "0x000d",
+        "0x002b",
         "0xff01",
-        "0x0017",
+        "0x0023",
+        "0x002d",
+        "0x000a",
+        "0x0010",
         "0x0005",
+        "0x0033",
+        "0x001b",
+        "0xfe0d",
+        "0x0017",
+        "0x0000",
+        "0x0012",
+        "0x000d",
+        "0x000b",
         "0x0029"
       ],
       "extensions_sorted": [
@@ -245,7 +245,7 @@
         "local_state_seed_bytes": null,
         "seed_serial_number": "e6ba55098aab57da0f4a6e83294c7db7",
         "variations_country": "us",
-        "last_fetch_time": "13442355418822081",
+        "last_fetch_time": "13442433773492183",
         "seed_present": true,
         "seed_mentions_TLSTrustAnchorIDs": false,
         "seed_scan_error": null,
@@ -260,17 +260,17 @@
         "ja4_resumed": "q13d0313h3_55b375c5d22e_226f3f127bbe",
         "ja4_r": "q13d0311h3_1301,1302,1303_000a,000d,001b,002b,002d,0033,0039,44cd,fe0d_0403,0804,0401,0503,0805,0501,0806,0601,0201",
         "extensions": [
-          "0x000a",
-          "0xfe0d",
-          "0x002b",
-          "0x0010",
-          "0x0033",
           "0x44cd",
-          "0x000d",
+          "0x0039",
           "0x001b",
+          "0x000d",
+          "0x002b",
           "0x0000",
+          "0x0033",
           "0x002d",
-          "0x0039"
+          "0xfe0d",
+          "0x000a",
+          "0x0010"
         ],
         "has_trust_anchors": false,
         "ciphers": [
@@ -315,10 +315,46 @@
         ],
         "transport_params": [
           {
-            "id": "0x7",
-            "name": "initial_max_stream_data_uni",
+            "id": "0x11",
+            "name": "version_information",
+            "len": 12,
+            "hex": "000000013a5a1a1a00000001"
+          },
+          {
+            "id": "0xf",
+            "name": "initial_source_connection_id",
+            "len": 0,
+            "hex": ""
+          },
+          {
+            "id": "0x6",
+            "name": "initial_max_stream_data_bidi_remote",
             "len": 4,
             "value": 6291456
+          },
+          {
+            "id": "0x4",
+            "name": "initial_max_data",
+            "len": 4,
+            "value": 15728640
+          },
+          {
+            "id": "0x8",
+            "name": "initial_max_streams_bidi",
+            "len": 2,
+            "value": 100
+          },
+          {
+            "id": "0x104cab86f9a17cca",
+            "name": "grease",
+            "len": 7,
+            "value": 49
+          },
+          {
+            "id": "0x9",
+            "name": "initial_max_streams_uni",
+            "len": 2,
+            "value": 103
           },
           {
             "id": "0x3128",
@@ -326,12 +362,6 @@
             "len": 4,
             "hex": "4f524947",
             "ascii": "ORIG"
-          },
-          {
-            "id": "0x6",
-            "name": "initial_max_stream_data_bidi_remote",
-            "len": 4,
-            "value": 6291456
           },
           {
             "id": "0x3",
@@ -346,52 +376,22 @@
             "value": 30000
           },
           {
-            "id": "0x9",
-            "name": "initial_max_streams_uni",
-            "len": 2,
-            "value": 103
-          },
-          {
-            "id": "0x22e3ee3b3cf149a9",
-            "name": "grease",
-            "len": 9,
-            "hex": "4d7597bf0395925eac"
-          },
-          {
             "id": "0x5",
             "name": "initial_max_stream_data_bidi_local",
             "len": 4,
             "value": 6291456
           },
           {
-            "id": "0x11",
-            "name": "version_information",
-            "len": 12,
-            "hex": "000000012ada8afa00000001"
+            "id": "0x7",
+            "name": "initial_max_stream_data_uni",
+            "len": 4,
+            "value": 6291456
           },
           {
             "id": "0x20",
             "name": "max_datagram_frame_size",
             "len": 4,
             "value": 65536
-          },
-          {
-            "id": "0x4",
-            "name": "initial_max_data",
-            "len": 4,
-            "value": 15728640
-          },
-          {
-            "id": "0xf",
-            "name": "initial_source_connection_id",
-            "len": 0,
-            "hex": ""
-          },
-          {
-            "id": "0x8",
-            "name": "initial_max_streams_bidi",
-            "len": 2,
-            "value": 100
           }
         ],
         "h3_settings": {
