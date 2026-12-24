@@ -1,6 +1,6 @@
 {
  "schema_version": "leaderboard-0.2",
- "generated_at": "2026-12-23T17:12:19Z",
+ "generated_at": "2026-12-24T17:07:26Z",
  "reference": {
   "source": "capture/data/latest.json",
   "schema": "capture/SCHEMA.md v1",
@@ -10,8 +10,8 @@
   "browser": "Google Chrome",
   "branded": true,
   "channel": "stable",
-  "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1020-azure)",
-  "captured_at": "2026-12-23T10:50:07-06:00",
+  "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1018-aws)",
+  "captured_at": "2026-12-24T10:48:55-06:00",
   "reference_config": "default-headed",
   "is_current_linux_stable": true,
   "variations_source": "default seed",
@@ -125,10 +125,10 @@
    "h3_grease_settings": 1,
    "transport_params": [
     {
-     "id": "0x9",
-     "name": "initial_max_streams_uni",
-     "len": 2,
-     "value": 103
+     "id": "0x4",
+     "name": "initial_max_data",
+     "len": 4,
+     "value": 15728640
     },
     {
      "id": "0x7",
@@ -137,46 +137,10 @@
      "value": 6291456
     },
     {
-     "id": "0x4",
-     "name": "initial_max_data",
+     "id": "0x20",
+     "name": "max_datagram_frame_size",
      "len": 4,
-     "value": 15728640
-    },
-    {
-     "id": "0x8",
-     "name": "initial_max_streams_bidi",
-     "len": 2,
-     "value": 100
-    },
-    {
-     "id": "0x3",
-     "name": "max_udp_payload_size",
-     "len": 2,
-     "value": 1472
-    },
-    {
-     "id": "0x5",
-     "name": "initial_max_stream_data_bidi_local",
-     "len": 4,
-     "value": 6291456
-    },
-    {
-     "id": "0x6",
-     "name": "initial_max_stream_data_bidi_remote",
-     "len": 4,
-     "value": 6291456
-    },
-    {
-     "id": "0x1",
-     "name": "max_idle_timeout",
-     "len": 4,
-     "value": 30000
-    },
-    {
-     "id": "0x13f79085504e05e8",
-     "name": "grease",
-     "len": 8,
-     "value": 222316894
+     "value": 65536
     },
     {
      "id": "0x3128",
@@ -186,10 +150,16 @@
      "ascii": "ORIG"
     },
     {
-     "id": "0x11",
-     "name": "version_information",
-     "len": 12,
-     "hex": "00000001daea9a7a00000001"
+     "id": "0x1",
+     "name": "max_idle_timeout",
+     "len": 4,
+     "value": 30000
+    },
+    {
+     "id": "0x3",
+     "name": "max_udp_payload_size",
+     "len": 2,
+     "value": 1472
     },
     {
      "id": "0xf",
@@ -198,10 +168,40 @@
      "hex": ""
     },
     {
-     "id": "0x20",
-     "name": "max_datagram_frame_size",
+     "id": "0x6",
+     "name": "initial_max_stream_data_bidi_remote",
      "len": 4,
-     "value": 65536
+     "value": 6291456
+    },
+    {
+     "id": "0x5",
+     "name": "initial_max_stream_data_bidi_local",
+     "len": 4,
+     "value": 6291456
+    },
+    {
+     "id": "0x8",
+     "name": "initial_max_streams_bidi",
+     "len": 2,
+     "value": 100
+    },
+    {
+     "id": "0xf85f847bbc2821a",
+     "name": "grease",
+     "len": 12,
+     "hex": "5c1428652eeb141fa47ce286"
+    },
+    {
+     "id": "0x11",
+     "name": "version_information",
+     "len": 12,
+     "hex": "00000001000000017a8a8a0a"
+    },
+    {
+     "id": "0x9",
+     "name": "initial_max_streams_uni",
+     "len": 2,
+     "value": 103
     }
    ],
    "header_order": [
@@ -342,7 +342,7 @@
  },
  "caveats": [
   "Chrome sends more than one real fingerprint. The default (branded Chrome 159.0.8154.112, fresh profile, no flags) includes the trust-anchors extension ca34; --disable-features=TLSTrustAnchorIDs removes it; and an unmeasured share of ? stable clients are in Google's PqcBandwidthExperiment, which adds extension 0x12e0. Every library is compared against all three; the verdict uses the default.",
-  "Reference: branded Google Chrome 159.0.8154.112 (stable), captured Dec 23, 2026 on Linux x86_64 against a local capture server (capture/lib/server.py).",
+  "Reference: branded Google Chrome 159.0.8154.112 (stable), captured Dec 24, 2026 on Linux x86_64 against a local capture server (capture/lib/server.py).",
   "No population figure exists in the capture for Chrome without ca34 (no Finch study in the seed toggles it), so none is shown.",
   "HTTP/3: 8 library profiles were tested over QUIC against the same local aioquic endpoint that captured Chrome's QUIC fingerprint; libraries without an HTTP/3 client are marked 'no HTTP/3 support'.",
   "Resumption, extension-order shuffling and header order come from the behaviour probe (leaderboard/harness/probe.py): 8 requests per row on one client against our local capture server, which closes each connection, with the browser's captured header set passed in the browser's order. Header order counts toward the verdict only where the exact header set arrived in the same order on every request.",
@@ -350,7 +350,7 @@
  ],
  "harness": {
   "runs_used": [
-   "20261223T170606Z"
+   "20261224T170350Z"
   ],
   "endpoints": [
    "https://tls.peet.ws/api/all"
@@ -368,8 +368,8 @@
    "profile": "Chrome_152",
    "note": null,
    "http3": {
-    "source": "leaderboard/raw/20261223T170606Z/h3/tls-client(go)_Chrome_152.json",
-    "tested_at": "2026-12-23T17:12:06Z",
+    "source": "leaderboard/raw/20261224T170350Z/h3/tls-client(go)_Chrome_152.json",
+    "tested_at": "2026-12-24T17:07:13Z",
     "endpoint": "local capture/lib/server.py QUICServer (aioquic) on UDP 28544, SNI localhost",
     "client": {
      "case": "tls-client:Chrome_152",
@@ -665,14 +665,14 @@
     }
    },
    "version": "v1.16.0",
-   "tested_at": "2026-12-23T17:06:06Z",
+   "tested_at": "2026-12-24T17:03:50Z",
    "endpoint": "https://tls.peet.ws/api/all",
    "sources": {
-    "fresh": "leaderboard/raw/20261223T170606Z/go/out/tls-client(go)_Chrome_152.json",
-    "http3": "leaderboard/raw/20261223T170606Z/h3/tls-client(go)_Chrome_152.json",
+    "fresh": "leaderboard/raw/20261224T170350Z/go/out/tls-client(go)_Chrome_152.json",
+    "http3": "leaderboard/raw/20261224T170350Z/h3/tls-client(go)_Chrome_152.json",
     "resumed": [
-     "leaderboard/raw/20261223T170606Z/resume/tls-client(go)_Chrome_152_req2.json",
-     "leaderboard/raw/20261223T170606Z/resume/tls-client(go)_Chrome_152_req3.json"
+     "leaderboard/raw/20261224T170350Z/resume/tls-client(go)_Chrome_152_req2.json",
+     "leaderboard/raw/20261224T170350Z/resume/tls-client(go)_Chrome_152_req3.json"
     ]
    },
    "fingerprint": {
@@ -1063,8 +1063,8 @@
    "profile": "Chrome_152_PSK",
    "note": null,
    "http3": {
-    "source": "leaderboard/raw/20261223T170606Z/h3/tls-client(go)_Chrome_152_PSK.json",
-    "tested_at": "2026-12-23T17:12:08Z",
+    "source": "leaderboard/raw/20261224T170350Z/h3/tls-client(go)_Chrome_152_PSK.json",
+    "tested_at": "2026-12-24T17:07:15Z",
     "endpoint": "local capture/lib/server.py QUICServer (aioquic) on UDP 28544, SNI localhost",
     "client": {
      "case": "tls-client:Chrome_152_PSK",
@@ -1362,14 +1362,14 @@
     }
    },
    "version": "v1.16.0",
-   "tested_at": "2026-12-23T17:06:06Z",
+   "tested_at": "2026-12-24T17:03:50Z",
    "endpoint": "https://tls.peet.ws/api/all",
    "sources": {
-    "fresh": "leaderboard/raw/20261223T170606Z/resume/tls-client(go)_Chrome_152_PSK_req1.json",
-    "http3": "leaderboard/raw/20261223T170606Z/h3/tls-client(go)_Chrome_152_PSK.json",
+    "fresh": "leaderboard/raw/20261224T170350Z/resume/tls-client(go)_Chrome_152_PSK_req1.json",
+    "http3": "leaderboard/raw/20261224T170350Z/h3/tls-client(go)_Chrome_152_PSK.json",
     "resumed": [
-     "leaderboard/raw/20261223T170606Z/resume/tls-client(go)_Chrome_152_PSK_req2.json",
-     "leaderboard/raw/20261223T170606Z/resume/tls-client(go)_Chrome_152_PSK_req3.json"
+     "leaderboard/raw/20261224T170350Z/resume/tls-client(go)_Chrome_152_PSK_req2.json",
+     "leaderboard/raw/20261224T170350Z/resume/tls-client(go)_Chrome_152_PSK_req3.json"
     ]
    },
    "fingerprint": {
@@ -1728,8 +1728,8 @@
    "profile": "Chrome_150",
    "note": null,
    "http3": {
-    "source": "leaderboard/raw/20261223T170606Z/h3/tls-client(go)_Chrome_150.json",
-    "tested_at": "2026-12-23T17:12:09Z",
+    "source": "leaderboard/raw/20261224T170350Z/h3/tls-client(go)_Chrome_150.json",
+    "tested_at": "2026-12-24T17:07:16Z",
     "endpoint": "local capture/lib/server.py QUICServer (aioquic) on UDP 28544, SNI localhost",
     "client": {
      "case": "tls-client:Chrome_150",
@@ -2025,11 +2025,11 @@
     }
    },
    "version": "v1.16.0",
-   "tested_at": "2026-12-23T17:06:06Z",
+   "tested_at": "2026-12-24T17:03:50Z",
    "endpoint": "https://tls.peet.ws/api/all",
    "sources": {
-    "fresh": "leaderboard/raw/20261223T170606Z/go/out/tls-client(go)_Chrome_150.json",
-    "http3": "leaderboard/raw/20261223T170606Z/h3/tls-client(go)_Chrome_150.json"
+    "fresh": "leaderboard/raw/20261224T170350Z/go/out/tls-client(go)_Chrome_150.json",
+    "http3": "leaderboard/raw/20261224T170350Z/h3/tls-client(go)_Chrome_150.json"
    },
    "fingerprint": {
     "ja4_fresh": "t13d1516h2_8daaf6152771_806a8c22fdea",
@@ -2423,8 +2423,8 @@
    "profile": "chrome150",
    "note": "binds curl-impersonate (C/BoringSSL)",
    "http3": {
-    "source": "leaderboard/raw/20261223T170606Z/h3/curl_cffi_chrome150.json",
-    "tested_at": "2026-12-23T17:12:12Z",
+    "source": "leaderboard/raw/20261224T170350Z/h3/curl_cffi_chrome150.json",
+    "tested_at": "2026-12-24T17:07:19Z",
     "endpoint": "local capture/lib/server.py QUICServer (aioquic) on UDP 28544, SNI localhost",
     "client": {
      "ok": true,
@@ -2462,19 +2462,19 @@
      "priority"
     ],
     "transport_params": [
-     "max_idle_timeout",
      "initial_max_stream_data_bidi_remote",
-     "initial_max_stream_data_bidi_local",
-     "google_connection_options",
-     "initial_max_stream_data_uni",
      "grease",
-     "initial_max_streams_bidi",
-     "max_datagram_frame_size",
-     "max_udp_payload_size",
-     "version_information",
-     "initial_max_data",
      "initial_source_connection_id",
-     "initial_max_streams_uni"
+     "initial_max_streams_uni",
+     "initial_max_stream_data_uni",
+     "initial_max_streams_bidi",
+     "max_udp_payload_size",
+     "initial_max_data",
+     "google_connection_options",
+     "initial_max_stream_data_bidi_local",
+     "max_datagram_frame_size",
+     "version_information",
+     "max_idle_timeout"
     ],
     "ja4_matches": {
      "default": false,
@@ -2701,11 +2701,11 @@
     }
    },
    "version": "0.16.3",
-   "tested_at": "2026-12-23T17:06:06Z",
+   "tested_at": "2026-12-24T17:03:50Z",
    "endpoint": "https://tls.peet.ws/api/all",
    "sources": {
-    "fresh": "leaderboard/raw/20261223T170606Z/py/curl_cffi_chrome150.json",
-    "http3": "leaderboard/raw/20261223T170606Z/h3/curl_cffi_chrome150.json"
+    "fresh": "leaderboard/raw/20261224T170350Z/py/curl_cffi_chrome150.json",
+    "http3": "leaderboard/raw/20261224T170350Z/h3/curl_cffi_chrome150.json"
    },
    "fingerprint": {
     "ja4_fresh": "t13d1516h2_8daaf6152771_806a8c22fdea",
@@ -3093,8 +3093,8 @@
    "profile": "chrome_146",
    "note": "wraps Go tls-client",
    "http3": {
-    "source": "leaderboard/raw/20261223T170606Z/h3/noble-tls_chrome_146.json",
-    "tested_at": "2026-12-23T17:12:17Z",
+    "source": "leaderboard/raw/20261224T170350Z/h3/noble-tls_chrome_146.json",
+    "tested_at": "2026-12-24T17:07:24Z",
     "endpoint": "local capture/lib/server.py QUICServer (aioquic) on UDP 28544, SNI localhost",
     "client": {
      "ok": true,
@@ -3404,11 +3404,11 @@
     }
    },
    "version": "0.1.9",
-   "tested_at": "2026-12-23T17:06:06Z",
+   "tested_at": "2026-12-24T17:03:50Z",
    "endpoint": "https://tls.peet.ws/api/all",
    "sources": {
-    "fresh": "leaderboard/raw/20261223T170606Z/py/noble-tls_chrome_146.json",
-    "http3": "leaderboard/raw/20261223T170606Z/h3/noble-tls_chrome_146.json"
+    "fresh": "leaderboard/raw/20261224T170350Z/py/noble-tls_chrome_146.json",
+    "http3": "leaderboard/raw/20261224T170350Z/h3/noble-tls_chrome_146.json"
    },
    "fingerprint": {
     "ja4_fresh": "t13d1517h2_8daaf6152771_dcad5a053991",
@@ -3783,8 +3783,8 @@
    "profile": "Chrome",
    "note": null,
    "http3": {
-    "source": "leaderboard/raw/20261223T170606Z/h3/azuretls_Chrome.json",
-    "tested_at": "2026-12-23T17:12:11Z",
+    "source": "leaderboard/raw/20261224T170350Z/h3/azuretls_Chrome.json",
+    "tested_at": "2026-12-24T17:07:18Z",
     "endpoint": "local capture/lib/server.py QUICServer (aioquic) on UDP 28544, SNI localhost",
     "client": {
      "case": "azuretls:Chrome",
@@ -3806,20 +3806,20 @@
      "accept-encoding"
     ],
     "transport_params": [
-     "max_idle_timeout",
-     "initial_source_connection_id",
-     "initial_max_stream_data_uni",
-     "grease",
-     "google_user_agent_id",
-     "initial_max_stream_data_bidi_remote",
-     "initial_max_streams_uni",
-     "max_datagram_frame_size",
-     "version_information",
-     "initial_max_data",
-     "max_udp_payload_size",
-     "google_connection_options",
      "initial_max_streams_bidi",
-     "initial_max_stream_data_bidi_local"
+     "initial_source_connection_id",
+     "initial_max_stream_data_bidi_remote",
+     "max_udp_payload_size",
+     "initial_max_data",
+     "grease",
+     "version_information",
+     "initial_max_stream_data_bidi_local",
+     "initial_max_stream_data_uni",
+     "google_user_agent_id",
+     "google_connection_options",
+     "max_idle_timeout",
+     "initial_max_streams_uni",
+     "max_datagram_frame_size"
     ],
     "ja4_matches": {
      "default": false,
@@ -4048,11 +4048,11 @@
     }
    },
    "version": "v1.13.2",
-   "tested_at": "2026-12-23T17:06:06Z",
+   "tested_at": "2026-12-24T17:03:50Z",
    "endpoint": "https://tls.peet.ws/api/all",
    "sources": {
-    "fresh": "leaderboard/raw/20261223T170606Z/go/out/azuretls_Chrome.json",
-    "http3": "leaderboard/raw/20261223T170606Z/h3/azuretls_Chrome.json"
+    "fresh": "leaderboard/raw/20261224T170350Z/go/out/azuretls_Chrome.json",
+    "http3": "leaderboard/raw/20261224T170350Z/h3/azuretls_Chrome.json"
    },
    "fingerprint": {
     "ja4_fresh": "t13d1516h2_8daaf6152771_d8a2da3f94cd",
@@ -4453,8 +4453,8 @@
    "profile": "chrome136",
    "note": "binds curl-impersonate (C/BoringSSL)",
    "http3": {
-    "source": "leaderboard/raw/20261223T170606Z/h3/curl_cffi_chrome136.json",
-    "tested_at": "2026-12-23T17:12:16Z",
+    "source": "leaderboard/raw/20261224T170350Z/h3/curl_cffi_chrome136.json",
+    "tested_at": "2026-12-24T17:07:23Z",
     "endpoint": "local capture/lib/server.py QUICServer (aioquic) on UDP 28544, SNI localhost",
     "client": {
      "ok": true,
@@ -4731,11 +4731,11 @@
     }
    },
    "version": "0.16.3",
-   "tested_at": "2026-12-23T17:06:06Z",
+   "tested_at": "2026-12-24T17:03:50Z",
    "endpoint": "https://tls.peet.ws/api/all",
    "sources": {
-    "fresh": "leaderboard/raw/20261223T170606Z/py/curl_cffi_chrome136.json",
-    "http3": "leaderboard/raw/20261223T170606Z/h3/curl_cffi_chrome136.json"
+    "fresh": "leaderboard/raw/20261224T170350Z/py/curl_cffi_chrome136.json",
+    "http3": "leaderboard/raw/20261224T170350Z/h3/curl_cffi_chrome136.json"
    },
    "fingerprint": {
     "ja4_fresh": "t13d1516h2_8daaf6152771_d8a2da3f94cd",
@@ -5144,8 +5144,8 @@
    "profile": "chrome146",
    "note": "binds curl-impersonate (C/BoringSSL)",
    "http3": {
-    "source": "leaderboard/raw/20261223T170606Z/h3/curl_cffi_chrome146.json",
-    "tested_at": "2026-12-23T17:12:14Z",
+    "source": "leaderboard/raw/20261224T170350Z/h3/curl_cffi_chrome146.json",
+    "tested_at": "2026-12-24T17:07:21Z",
     "endpoint": "local capture/lib/server.py QUICServer (aioquic) on UDP 28544, SNI localhost",
     "client": {
      "ok": true,
@@ -5183,20 +5183,20 @@
      "priority"
     ],
     "transport_params": [
-     "initial_max_streams_uni",
-     "initial_source_connection_id",
-     "version_information",
-     "google_connection_options",
-     "google_initial_rtt",
      "initial_max_streams_bidi",
-     "initial_max_stream_data_uni",
-     "max_udp_payload_size",
+     "version_information",
      "initial_max_stream_data_bidi_local",
-     "initial_max_data",
-     "initial_max_stream_data_bidi_remote",
      "grease",
+     "initial_max_stream_data_uni",
+     "max_datagram_frame_size",
+     "initial_max_stream_data_bidi_remote",
+     "google_initial_rtt",
+     "google_connection_options",
      "max_idle_timeout",
-     "max_datagram_frame_size"
+     "initial_max_streams_uni",
+     "max_udp_payload_size",
+     "initial_max_data",
+     "initial_source_connection_id"
     ],
     "ja4_matches": {
      "default": false,
@@ -5381,7 +5381,7 @@
       },
       "library": {
        "google_connection_options": "ORIG",
-       "google_initial_rtt": 301879,
+       "google_initial_rtt": 341089,
        "initial_max_data": 15728640,
        "initial_max_stream_data_bidi_local": 6291456,
        "initial_max_stream_data_bidi_remote": 6291456,
@@ -5429,11 +5429,11 @@
     }
    },
    "version": "0.16.3",
-   "tested_at": "2026-12-23T17:06:06Z",
+   "tested_at": "2026-12-24T17:03:50Z",
    "endpoint": "https://tls.peet.ws/api/all",
    "sources": {
-    "fresh": "leaderboard/raw/20261223T170606Z/py/curl_cffi_chrome146.json",
-    "http3": "leaderboard/raw/20261223T170606Z/h3/curl_cffi_chrome146.json"
+    "fresh": "leaderboard/raw/20261224T170350Z/py/curl_cffi_chrome146.json",
+    "http3": "leaderboard/raw/20261224T170350Z/h3/curl_cffi_chrome146.json"
    },
    "fingerprint": {
     "ja4_fresh": "t13d1516h2_8daaf6152771_d8a2da3f94cd",
@@ -5846,10 +5846,10 @@
     "reason": "primp 2.0.1 has no HTTP/3 option and its binary contains no HTTP/3 stack"
    },
    "version": "2.0.1",
-   "tested_at": "2026-12-23T17:06:06Z",
+   "tested_at": "2026-12-24T17:03:50Z",
    "endpoint": "https://tls.peet.ws/api/all",
    "sources": {
-    "fresh": "leaderboard/raw/20261223T170606Z/py/primp_chrome_146.json"
+    "fresh": "leaderboard/raw/20261224T170350Z/py/primp_chrome_146.json"
    },
    "fingerprint": {
     "ja4_fresh": "t13d1516h2_8daaf6152771_d8a2da3f94cd",
@@ -5857,7 +5857,7 @@
     "ja4_resumed": null,
     "http2_akamai": "1:65536;2:0;4:6291456;6:262144|15663105|0|m,a,s,p",
     "http3_ja4": null,
-    "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/146.0.0.0 Mobile/15E148 Safari/604.1",
     "sends_ca34": false,
     "sends_12e0": false
    },
@@ -6254,10 +6254,10 @@
     "reason": "rnet 3.0.0rc22 has no HTTP/3 option and its binary contains no HTTP/3 stack"
    },
    "version": "3.0.0rc22",
-   "tested_at": "2026-12-23T17:06:06Z",
+   "tested_at": "2026-12-24T17:03:50Z",
    "endpoint": "https://tls.peet.ws/api/all",
    "sources": {
-    "fresh": "leaderboard/raw/20261223T170606Z/py/rnet_Chrome137.json"
+    "fresh": "leaderboard/raw/20261224T170350Z/py/rnet_Chrome137.json"
    },
    "fingerprint": {
     "ja4_fresh": "t13d1516h2_8daaf6152771_d8a2da3f94cd",
@@ -6663,10 +6663,10 @@
     "reason": "rnet 3.0.0rc22 has no HTTP/3 option and its binary contains no HTTP/3 stack"
    },
    "version": "3.0.0rc22",
-   "tested_at": "2026-12-23T17:06:06Z",
+   "tested_at": "2026-12-24T17:03:50Z",
    "endpoint": "https://tls.peet.ws/api/all",
    "sources": {
-    "fresh": "leaderboard/raw/20261223T170606Z/py/rnet_Chrome145.json"
+    "fresh": "leaderboard/raw/20261224T170350Z/py/rnet_Chrome145.json"
    },
    "fingerprint": {
     "ja4_fresh": "t13d1516h2_8daaf6152771_d8a2da3f94cd",
@@ -7070,10 +7070,10 @@
     "reason": "no HTTP/3 case in the harness"
    },
    "version": "0.16.1",
-   "tested_at": "2026-12-23T17:06:06Z",
+   "tested_at": "2026-12-24T17:03:50Z",
    "endpoint": "https://tls.peet.ws/api/all",
    "sources": {
-    "fresh": "leaderboard/raw/20261223T170606Z/ext/wreq_Chrome149.json"
+    "fresh": "leaderboard/raw/20261224T170350Z/ext/wreq_Chrome149.json"
    },
    "fingerprint": {
     "ja4_fresh": "t13d1516h2_8daaf6152771_d8a2da3f94cd",
@@ -7477,10 +7477,10 @@
     "reason": "uTLS is a TLS-only library (no QUIC/HTTP/3 client); the harness pairs it with golang.org/x/net/http2"
    },
    "version": "v1.8.2",
-   "tested_at": "2026-12-23T17:06:06Z",
+   "tested_at": "2026-12-24T17:03:50Z",
    "endpoint": "https://tls.peet.ws/api/all",
    "sources": {
-    "fresh": "leaderboard/raw/20261223T170606Z/go/out/utls_HelloChrome_Auto.json"
+    "fresh": "leaderboard/raw/20261224T170350Z/go/out/utls_HelloChrome_Auto.json"
    },
    "fingerprint": {
     "ja4_fresh": "t13d1516h2_8daaf6152771_d8a2da3f94cd",
@@ -7769,17 +7769,17 @@
       ":scheme",
       "sec-fetch-mode",
       "sec-fetch-dest",
-      "accept-encoding",
-      "sec-ch-ua-mobile",
-      "sec-ch-ua-platform",
       "upgrade-insecure-requests",
-      "accept",
-      "sec-fetch-site",
       "sec-fetch-user",
+      "accept-encoding",
       "accept-language",
       "priority",
       "sec-ch-ua",
-      "user-agent"
+      "sec-ch-ua-mobile",
+      "sec-ch-ua-platform",
+      "user-agent",
+      "accept",
+      "sec-fetch-site"
      ],
      "missing": [],
      "extra": [],
@@ -7847,19 +7847,19 @@
     "fair": false,
     "unfair_reason": "the header order changed from request to request (8 different orders in 8 requests), so the caller can't control it",
     "sent": [
-     "sec-fetch-site",
-     "accept-encoding",
-     "priority",
      "sec-ch-ua",
      "sec-ch-ua-mobile",
-     "sec-ch-ua-platform",
+     "user-agent",
      "accept",
      "sec-fetch-mode",
+     "accept-language",
+     "priority",
+     "sec-ch-ua-platform",
+     "upgrade-insecure-requests",
+     "sec-fetch-site",
      "sec-fetch-user",
      "sec-fetch-dest",
-     "accept-language",
-     "upgrade-insecure-requests",
-     "user-agent"
+     "accept-encoding"
     ],
     "browser": [
      "sec-ch-ua",
@@ -7901,10 +7901,10 @@
     "reason": "no HTTP/3 case in the harness"
    },
    "version": "0.9.2",
-   "tested_at": "2026-12-23T17:06:06Z",
+   "tested_at": "2026-12-24T17:03:50Z",
    "endpoint": "https://tls.peet.ws/api/all",
    "sources": {
-    "fresh": "leaderboard/raw/20261223T170606Z/ext/hrequests_chrome131.json"
+    "fresh": "leaderboard/raw/20261224T170350Z/ext/hrequests_chrome131.json"
    },
    "fingerprint": {
     "ja4_fresh": "t13d1516h2_8daaf6152771_02713d6af862",
@@ -7912,7 +7912,7 @@
     "ja4_resumed": null,
     "http2_akamai": "1:65536;2:0;4:6291456;6:262144|15663105|0|m,a,s,p",
     "http3_ja4": null,
-    "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
     "sends_ca34": false,
     "sends_12e0": false
    },
@@ -8322,10 +8322,10 @@
     "reason": "no HTTP/3 case in the harness"
    },
    "version": "2.0.5",
-   "tested_at": "2026-12-23T17:06:06Z",
+   "tested_at": "2026-12-24T17:03:50Z",
    "endpoint": "https://tls.peet.ws/api/all",
    "sources": {
-    "fresh": "leaderboard/raw/20261223T170606Z/ext/cycletls_chrome.json"
+    "fresh": "leaderboard/raw/20261224T170350Z/ext/cycletls_chrome.json"
    },
    "fingerprint": {
     "ja4_fresh": "t13d1516h2_8daaf6152771_d8a2da3f94cd",
@@ -8733,6 +8733,476 @@
    "release_update": null
   },
   {
+   "id": "got-scraping|chrome-(header-generator)",
+   "library": "got-scraping",
+   "maintainer": "apify",
+   "language": "Node.js",
+   "profile": "chrome (header-generator)",
+   "note": "Node's own TLS (OpenSSL) with got-scraping's Chrome cipher/sigalg/curve lists; headers from header-generator",
+   "http3": {
+    "status": "not_tested",
+    "reason": "no HTTP/3 case in the harness"
+   },
+   "version": "4.2.2",
+   "tested_at": "2026-12-24T17:03:50Z",
+   "endpoint": "https://tls.peet.ws/api/all",
+   "sources": {
+    "fresh": "leaderboard/raw/20261224T170350Z/ext/got-scraping_chrome.json"
+   },
+   "fingerprint": {
+    "ja4_fresh": "t13d1513h2_8daaf6152771_ff9cead5a15b",
+    "ja4_r_fresh": "t13d1513h2_002f,0035,009c,009d,1301,1302,1303,c013,c014,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0016,0017,0023,002b,002d,0033,ff01_0403,0804,0401,0503,0805,0501,0806,0601",
+    "ja4_resumed": null,
+    "http2_akamai": "2:0;4:33554432|4128769|0|m,p,a,s",
+    "http3_ja4": null,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+    "sends_ca34": false,
+    "sends_12e0": false
+   },
+   "resumption": {
+    "tested": false,
+    "resumed": null,
+    "ja4": null,
+    "ja4s": null
+   },
+   "matches": {
+    "variants": {
+     "default": {
+      "ja4_fresh": false,
+      "ja4_resumed": null,
+      "fields_exact": false,
+      "counted_mismatches": [
+       "extensions",
+       "signature_algorithms",
+       "supported_groups",
+       "key_shares",
+       "http2_akamai"
+      ],
+      "quic_ja4": null
+     },
+     "no_ca34": {
+      "ja4_fresh": false,
+      "ja4_resumed": null,
+      "fields_exact": false,
+      "counted_mismatches": [
+       "extensions",
+       "signature_algorithms",
+       "supported_groups",
+       "key_shares",
+       "http2_akamai"
+      ],
+      "quic_ja4": null
+     },
+     "pq": {
+      "ja4_fresh": false,
+      "ja4_resumed": null,
+      "fields_exact": false,
+      "counted_mismatches": [
+       "extensions",
+       "signature_algorithms",
+       "supported_groups",
+       "key_shares",
+       "http2_akamai"
+      ],
+      "quic_ja4": null
+     }
+    },
+    "http2": false,
+    "http3": "not_tested"
+   },
+   "matched_variant": null,
+   "verdict": "behind",
+   "verdict_reason": "5 counted fields differ from Chrome's default fingerprint: extensions, signature_algorithms, supported_groups, key_shares, http2_akamai.",
+   "counted_mismatches": [
+    "extensions",
+    "signature_algorithms",
+    "supported_groups",
+    "key_shares",
+    "http2_akamai",
+    "header_order"
+   ],
+   "missing": [
+    {
+     "id": "ml-dsa",
+     "label": "ML-DSA signature algorithms (0x0904-0906)",
+     "kind": "missing"
+    },
+    {
+     "id": "mlkem",
+     "label": "X25519MLKEM768 (MLKEM) key share",
+     "kind": "missing"
+    },
+    {
+     "id": "ext-0012",
+     "label": "Extension 0012 signed_certificate_timestamp",
+     "kind": "missing"
+    },
+    {
+     "id": "ext-001b",
+     "label": "Extension 001b compress_certificate",
+     "kind": "missing"
+    },
+    {
+     "id": "ext-ca34",
+     "label": "ca34 trust anchors (Chrome's default sends it)",
+     "kind": "missing"
+    },
+    {
+     "id": "ext-fe0d",
+     "label": "Extension fe0d encrypted_client_hello",
+     "kind": "missing"
+    },
+    {
+     "id": "extra-0016",
+     "label": "Extra extension 0016",
+     "kind": "extra"
+    },
+    {
+     "id": "h2",
+     "label": "Chrome HTTP/2 SETTINGS / WINDOW_UPDATE",
+     "kind": "different"
+    }
+   ],
+   "diff": [
+    {
+     "field": "ciphers",
+     "label": "Cipher suites (JA4 b)",
+     "status": "match",
+     "counts_toward_verdict": true,
+     "chrome": [
+      "002f",
+      "0035",
+      "009c",
+      "009d",
+      "1301",
+      "1302",
+      "1303",
+      "c013",
+      "c014",
+      "c02b",
+      "c02c",
+      "c02f",
+      "c030",
+      "cca8",
+      "cca9"
+     ],
+     "library": [
+      "002f",
+      "0035",
+      "009c",
+      "009d",
+      "1301",
+      "1302",
+      "1303",
+      "c013",
+      "c014",
+      "c02b",
+      "c02c",
+      "c02f",
+      "c030",
+      "cca8",
+      "cca9"
+     ]
+    },
+    {
+     "field": "extensions",
+     "label": "Extension set (incl. ca34 / 0x12e0; ALPS listed separately)",
+     "status": "mismatch",
+     "counts_toward_verdict": true,
+     "chrome": [
+      "0005 status_request",
+      "000a supported_groups",
+      "000b ec_point_formats",
+      "000d signature_algorithms",
+      "0012 signed_certificate_timestamp",
+      "0017 extended_master_secret",
+      "001b compress_certificate",
+      "0023 session_ticket",
+      "002b supported_versions",
+      "002d psk_key_exchange_modes",
+      "0033 key_share",
+      "ca34 trust_anchors (ca34)",
+      "fe0d encrypted_client_hello",
+      "ff01 renegotiation_info"
+     ],
+     "library": [
+      "0005 status_request",
+      "000a supported_groups",
+      "000b ec_point_formats",
+      "000d signature_algorithms",
+      "0016",
+      "0017 extended_master_secret",
+      "0023 session_ticket",
+      "002b supported_versions",
+      "002d psk_key_exchange_modes",
+      "0033 key_share",
+      "ff01 renegotiation_info"
+     ],
+     "missing": [
+      "0012",
+      "001b",
+      "ca34",
+      "fe0d"
+     ],
+     "extra": [
+      "0016"
+     ]
+    },
+    {
+     "field": "signature_algorithms",
+     "label": "Signature algorithms",
+     "status": "mismatch",
+     "counts_toward_verdict": true,
+     "chrome": [
+      "0904 ML-DSA-44",
+      "0905 ML-DSA-65",
+      "0906 ML-DSA-87",
+      "0403 ecdsa_secp256r1_sha256",
+      "0804 rsa_pss_rsae_sha256",
+      "0401 rsa_pkcs1_sha256",
+      "0503 ecdsa_secp384r1_sha384",
+      "0805 rsa_pss_rsae_sha384",
+      "0501 rsa_pkcs1_sha384",
+      "0806 rsa_pss_rsae_sha512",
+      "0601 rsa_pkcs1_sha512"
+     ],
+     "library": [
+      "0403 ecdsa_secp256r1_sha256",
+      "0804 rsa_pss_rsae_sha256",
+      "0401 rsa_pkcs1_sha256",
+      "0503 ecdsa_secp384r1_sha384",
+      "0805 rsa_pss_rsae_sha384",
+      "0501 rsa_pkcs1_sha384",
+      "0806 rsa_pss_rsae_sha512",
+      "0601 rsa_pkcs1_sha512"
+     ],
+     "missing": [
+      "0904",
+      "0905",
+      "0906"
+     ],
+     "extra": []
+    },
+    {
+     "field": "supported_groups",
+     "label": "Supported groups",
+     "status": "mismatch",
+     "counts_toward_verdict": true,
+     "chrome": [
+      "11ec X25519MLKEM768",
+      "001d X25519",
+      "0017 P-256",
+      "0018 P-384"
+     ],
+     "library": [
+      "001d X25519",
+      "0017 P-256",
+      "0018 P-384"
+     ],
+     "missing": [
+      "11ec"
+     ],
+     "extra": []
+    },
+    {
+     "field": "key_shares",
+     "label": "Key shares",
+     "status": "mismatch",
+     "counts_toward_verdict": true,
+     "chrome": [
+      "11ec X25519MLKEM768",
+      "001d X25519"
+     ],
+     "library": [
+      "001d X25519"
+     ],
+     "missing": [
+      "11ec"
+     ],
+     "extra": []
+    },
+    {
+     "field": "alps",
+     "label": "ALPS codepoint",
+     "status": "not_tested",
+     "counts_toward_verdict": true,
+     "chrome": "44cd",
+     "library": null
+    },
+    {
+     "field": "cert_compression",
+     "label": "Certificate compression",
+     "status": "not_tested",
+     "counts_toward_verdict": true,
+     "chrome": [
+      "brotli"
+     ],
+     "library": null
+    },
+    {
+     "field": "http2_akamai",
+     "label": "HTTP/2 fingerprint (Akamai)",
+     "status": "mismatch",
+     "counts_toward_verdict": true,
+     "chrome": "1:65536;2:0;4:6291456;6:262144|15663105|0|m,a,s,p",
+     "library": "2:0;4:33554432|4128769|0|m,p,a,s"
+    },
+    {
+     "field": "header_order",
+     "label": "HTTP/2 header order (headers both send)",
+     "status": "mismatch",
+     "counts_toward_verdict": false,
+     "chrome": [
+      ":method",
+      ":authority",
+      ":scheme",
+      ":path",
+      "sec-ch-ua",
+      "sec-ch-ua-mobile",
+      "sec-ch-ua-platform",
+      "upgrade-insecure-requests",
+      "user-agent",
+      "accept",
+      "sec-fetch-site",
+      "sec-fetch-mode",
+      "sec-fetch-user",
+      "sec-fetch-dest",
+      "accept-encoding",
+      "accept-language"
+     ],
+     "library": [
+      ":method",
+      ":path",
+      ":authority",
+      ":scheme",
+      "sec-ch-ua",
+      "sec-ch-ua-mobile",
+      "sec-ch-ua-platform",
+      "upgrade-insecure-requests",
+      "user-agent",
+      "accept",
+      "sec-fetch-site",
+      "sec-fetch-mode",
+      "sec-fetch-user",
+      "sec-fetch-dest",
+      "accept-encoding",
+      "accept-language"
+     ],
+     "missing": [],
+     "extra": [],
+     "note": "same items, different order Informational: depends on which headers the caller sets."
+    }
+   ],
+   "not_tested": [
+    "HTTP/3 (QUIC) fingerprint",
+    "TLS resumption (resumed JA4)"
+   ],
+   "profile_chrome_major": null,
+   "versions_behind_by_platform": {
+    "linux": null,
+    "win": null,
+    "mac": null
+   },
+   "versions_behind": null,
+   "versions_behind_uniform": true,
+   "is_newest_profile": true,
+   "behind_text": "The profile name doesn't say which Chrome version it copies; 5 counted fields differ from current Chrome.",
+   "why": [
+    "Doesn't offer the ML-DSA post-quantum signature algorithms (0x0904-0906); Chrome already sent them in 151, the oldest version we've captured.",
+    "Doesn't send the X25519MLKEM768 post-quantum key share; Chrome already sent it in 151, the oldest version we've captured.",
+    "Missing 1 extension: signed certificate timestamp (0012); Chrome already sent it in 151, the oldest version we've captured.",
+    "Missing 1 extension: compress certificate (001b); Chrome already sent it in 151, the oldest version we've captured.",
+    "Missing 1 extension: trust anchors (ca34); Chrome added it in 154.",
+    "Missing 1 extension: encrypted client hello (fe0d); Chrome already sent it in 151, the oldest version we've captured.",
+    "Sends extension 0016, which Chrome doesn't send.",
+    "HTTP/2 settings differ: Chrome sends 1:65536;2:0;4:6291456;6:262144|15663105|0|m,a,s,p, this library sends 2:0;4:33554432|4128769|0|m,p,a,s.",
+    "HTTP/2 header order differs (not counted in the verdict; it depends partly on which headers the caller sets): this library sends :path before :authority; Chrome sends :authority first."
+   ],
+   "http2_grade": {
+    "grade": "settings_differ",
+    "settings": false,
+    "header_order": false
+   },
+   "recent_match": null,
+   "notes": [],
+   "base_verdict": "behind",
+   "base_counted": [
+    "extensions",
+    "signature_algorithms",
+    "supported_groups",
+    "key_shares",
+    "http2_akamai"
+   ],
+   "behaviour": [
+    "Reconnecting: never resumed the TLS session in 8 connections, and no profile of this library resumed in our test; Chrome resumes.",
+    "Extension order: Chrome varies on every connection; this library's stayed the same in all 8 connections, which doesn't match.",
+    "Header order (counted): sent the same headers in a different order than Chrome."
+   ],
+   "resumption_probe": {
+    "status": "no_resume",
+    "resuming_profile": null,
+    "connections": 8,
+    "resumed_connections": 0,
+    "offered_psk": 0,
+    "resumed_ja4": null,
+    "browser_resumed_ja4": "t13d1518h2_8daaf6152771_e2d80978ab2e",
+    "matches_browser": null,
+    "matches_browser_variant": null
+   },
+   "shuffle": {
+    "connections": 8,
+    "distinct_orders": 1,
+    "varies": false,
+    "browser_varies": true,
+    "match": false
+   },
+   "header_order_probe": {
+    "fair": true,
+    "unfair_reason": null,
+    "sent": [
+     "user-agent",
+     "sec-ch-ua",
+     "sec-ch-ua-mobile",
+     "sec-ch-ua-platform",
+     "upgrade-insecure-requests",
+     "accept",
+     "sec-fetch-site",
+     "sec-fetch-mode",
+     "sec-fetch-user",
+     "sec-fetch-dest",
+     "accept-encoding",
+     "accept-language",
+     "priority"
+    ],
+    "browser": [
+     "sec-ch-ua",
+     "sec-ch-ua-mobile",
+     "sec-ch-ua-platform",
+     "upgrade-insecure-requests",
+     "user-agent",
+     "accept",
+     "sec-fetch-site",
+     "sec-fetch-mode",
+     "sec-fetch-user",
+     "sec-fetch-dest",
+     "accept-encoding",
+     "accept-language",
+     "priority"
+    ],
+    "match": false,
+    "counted": true,
+    "pseudo_order": [
+     ":method",
+     ":path",
+     ":authority",
+     ":scheme"
+    ]
+   },
+   "resumed_status": "unsupported",
+   "fix": null,
+   "release_update": null
+  },
+  {
    "id": "tls-client-(python)|chrome_120",
    "library": "tls-client (Python)",
    "maintainer": "FlorianREGAZ",
@@ -8744,10 +9214,10 @@
     "reason": "tls-client (Python) 1.0.1 bundles Go tls-client v1.7.2, which has no HTTP/3 support"
    },
    "version": "2.0.0",
-   "tested_at": "2026-12-23T17:06:06Z",
+   "tested_at": "2026-12-24T17:03:50Z",
    "endpoint": "https://tls.peet.ws/api/all",
    "sources": {
-    "fresh": "leaderboard/raw/20261223T170606Z/py/tls-client(py)_chrome_120.json"
+    "fresh": "leaderboard/raw/20261224T170350Z/py/tls-client(py)_chrome_120.json"
    },
    "fingerprint": {
     "ja4_fresh": "t13d1516h2_8daaf6152771_02713d6af862",
@@ -9162,118 +9632,6 @@
     "retested_at": "2026-10-16T00:17:28Z",
     "text": "Updated to 2.0.0 on Oct 16, 2026: still 39 versions behind."
    }
-  },
-  {
-   "id": "got-scraping|chrome-(header-generator)",
-   "library": "got-scraping",
-   "maintainer": "apify",
-   "language": "Node.js",
-   "profile": "chrome (header-generator)",
-   "note": "Node's own TLS (OpenSSL) with got-scraping's Chrome cipher/sigalg/curve lists; headers from header-generator",
-   "http3": {
-    "status": "not_tested",
-    "reason": "no HTTP/3 case in the harness"
-   },
-   "verdict": "not tested",
-   "tested_at": null,
-   "version": null,
-   "fingerprint": null,
-   "diff": [],
-   "missing": [],
-   "not_tested": [
-    "everything: the newest harness run failed: Timeout awaiting 'request' for 30000ms"
-   ],
-   "profile_chrome_major": null,
-   "versions_behind_by_platform": {
-    "linux": null,
-    "win": null,
-    "mac": null
-   },
-   "versions_behind": null,
-   "versions_behind_uniform": true,
-   "is_newest_profile": true,
-   "behind_text": "Not tested yet.",
-   "why": [],
-   "http2_grade": {
-    "grade": "not_tested",
-    "settings": null,
-    "header_order": null
-   },
-   "recent_match": null,
-   "notes": [],
-   "base_verdict": "not tested",
-   "base_counted": [],
-   "counted_mismatches": [
-    "header_order"
-   ],
-   "behaviour": [
-    "Reconnecting: never resumed the TLS session in 8 connections, and no profile of this library resumed in our test; Chrome resumes.",
-    "Extension order: Chrome varies on every connection; this library's stayed the same in all 8 connections, which doesn't match.",
-    "Header order (counted): sent the same headers in a different order than Chrome."
-   ],
-   "resumption_probe": {
-    "status": "no_resume",
-    "resuming_profile": null,
-    "connections": 8,
-    "resumed_connections": 0,
-    "offered_psk": 0,
-    "resumed_ja4": null,
-    "browser_resumed_ja4": "t13d1518h2_8daaf6152771_e2d80978ab2e",
-    "matches_browser": null,
-    "matches_browser_variant": null
-   },
-   "shuffle": {
-    "connections": 8,
-    "distinct_orders": 1,
-    "varies": false,
-    "browser_varies": true,
-    "match": false
-   },
-   "header_order_probe": {
-    "fair": true,
-    "unfair_reason": null,
-    "sent": [
-     "user-agent",
-     "sec-ch-ua",
-     "sec-ch-ua-mobile",
-     "sec-ch-ua-platform",
-     "upgrade-insecure-requests",
-     "accept",
-     "sec-fetch-site",
-     "sec-fetch-mode",
-     "sec-fetch-user",
-     "sec-fetch-dest",
-     "accept-encoding",
-     "accept-language",
-     "priority"
-    ],
-    "browser": [
-     "sec-ch-ua",
-     "sec-ch-ua-mobile",
-     "sec-ch-ua-platform",
-     "upgrade-insecure-requests",
-     "user-agent",
-     "accept",
-     "sec-fetch-site",
-     "sec-fetch-mode",
-     "sec-fetch-user",
-     "sec-fetch-dest",
-     "accept-encoding",
-     "accept-language",
-     "priority"
-    ],
-    "match": false,
-    "counted": true,
-    "pseudo_order": [
-     ":method",
-     ":path",
-     ":authority",
-     ":scheme"
-    ]
-   },
-   "resumed_status": "unsupported",
-   "fix": null,
-   "release_update": null
   }
  ],
  "probe_reference": {
@@ -9302,7 +9660,7 @@
    "priority"
   ],
   "connections_per_row": 8,
-  "generated_at": "2026-12-23T17:12:06Z",
+  "generated_at": "2026-12-24T17:07:13Z",
   "endpoint": "local capture/lib/server.py TCPServer (closes each connection after one response; TLS 1.3 session tickets on)",
   "requested_headers": [
    "sec-ch-ua",
@@ -9356,7 +9714,7 @@
    "status": "captured",
    "version": "161.0.8219.4",
    "major": 161,
-   "captured_at": "2026-12-23T10:50:20-06:00",
+   "captured_at": "2026-12-24T10:48:54-06:00",
    "stable_version": "159.0.8154.112",
    "same_as_stable": false,
    "differences": [
@@ -9391,7 +9749,7 @@
    "status": "captured",
    "version": "162.0.8222.0",
    "major": 162,
-   "captured_at": "2026-12-23T10:50:25-06:00",
+   "captured_at": "2026-12-24T10:48:41-06:00",
    "stable_version": "159.0.8154.112",
    "same_as_stable": false,
    "differences": [
@@ -9424,9 +9782,9 @@
   {
    "channel": "canary",
    "status": "captured",
-   "version": "162.0.8234.0",
+   "version": "162.0.8236.0",
    "major": 162,
-   "captured_at": "2026-12-23T10:50:35-06:00",
+   "captured_at": "2026-12-24T10:48:51-06:00",
    "stable_version": "159.0.8154.112",
    "same_as_stable": false,
    "differences": [
@@ -9459,7 +9817,7 @@
  ],
  "catchup": {
   "tracking_since": "2026-10-02",
-  "days_logged": 80,
+  "days_logged": 81,
   "fingerprint_changes": [],
   "enough_data": false,
   "libraries": [
