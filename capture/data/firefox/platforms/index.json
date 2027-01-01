@@ -3,7 +3,7 @@
   "linux": {
    "status": "captured",
    "version": "162.0.2",
-   "captured_at": "2026-12-31T11:37:34-06:00",
+   "captured_at": "2027-01-01T11:49:17-06:00",
    "os": "Linux x86_64 (Ubuntu 24.04.5 LTS, kernel 7.0.0-1020-azure)",
    "ja4": "t13d1517h2_8daaf6152771_3cbfd9057e0d",
    "ja4_resumed": "t13d1517h2_8daaf6152771_e6dcd7ae0a9e",
@@ -15,7 +15,7 @@
   "windows": {
    "status": "captured",
    "version": "162.0.2",
-   "captured_at": "2026-12-31T11:39:23-06:00",
+   "captured_at": "2027-01-01T11:51:05-06:00",
    "os": "Windows 2025Server (AMD64, build 10.0.26100)",
    "ja4": "t13d1517h2_8daaf6152771_3cbfd9057e0d",
    "ja4_resumed": "t13d1517h2_8daaf6152771_e6dcd7ae0a9e",
